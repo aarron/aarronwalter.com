@@ -47,7 +47,7 @@ export default async function MakingPage() {
     <>
       <article className="page-article">
         <CommitClockCanvas data={times} className="page-hero-canvas" />
-        <span className="viz-credit" style={{ bottom: 'auto', top: 'calc(clamp(700px, 95vh, 1200px) * 0.42 + min(27vw, clamp(700px, 95vh, 1200px) * 0.36) + 16px)' }}>
+        <span className="viz-credit" style={{ bottom: 'auto', top: 'min(calc(31vw + 230px), 676px)' }}>
           Data source: <a href="https://github.com/aarron" target="_blank" rel="noopener noreferrer">my commits on GitHub</a> · {times.points.length.toLocaleString()} commits since {since} · each mark at the hour it was made
         </span>
         <header className="page-header">
