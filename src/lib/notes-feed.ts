@@ -20,6 +20,19 @@ function decodeEntities(str: string): string {
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(Number(n)))
 }
 
+// Trim an excerpt to a clean length — ending on a full sentence when one falls in
+// range, otherwise on a whole word, never mid-word, and add an ellipsis.
+function clampText(str: string, max = 180): string {
+  const t = str.replace(/\s+/g, ' ').trim()
+  if (t.length <= max) return t
+  const window = t.slice(0, max)
+  const sentenceEnd = Math.max(window.lastIndexOf('. '), window.lastIndexOf('! '), window.lastIndexOf('? '))
+  if (sentenceEnd > max * 0.55) return window.slice(0, sentenceEnd + 1)
+  const lastSpace = window.lastIndexOf(' ')
+  const base = lastSpace > max * 0.5 ? window.slice(0, lastSpace) : window
+  return base.replace(/[\s,;:–—-]+$/, '') + '…'
+}
+
 export interface Note {
   type:      NoteType
   title:     string
@@ -93,7 +106,7 @@ async function fetchSubstackNotes(): Promise<Note[]> {
         headers: { 'User-Agent': 'aarronwalter.com/1.0 (feed reader)' },
       })
       // Degrade gracefully rather than failing the build: a Substack API change
-      // or hiccup should never crash the /notes page. Return what we have.
+      // or hiccup should never crash the /feed page. Return what we have.
       if (!res.ok) {
         console.warn(`Substack API returned ${res.status}; using ${notes.length} notes so far`)
         break
@@ -117,7 +130,7 @@ async function fetchSubstackNotes(): Promise<Note[]> {
       const type    = classifyType(post.type, title)
       const link    = post.canonical_url ?? ''
       const pubDate = post.post_date ? new Date(post.post_date).toISOString() : post.post_date
-      const excerpt = decodeEntities((post.subtitle || post.truncated_body_text || post.description || '').slice(0, 200))
+      const excerpt = clampText(decodeEntities(post.subtitle || post.truncated_body_text || post.description || ''))
       // Podcast posts: cover_image is the per-episode guest thumbnail (substack-video S3).
       // podcast_episode_image_url is the generic DB square artwork — not useful.
       const thumb   = post.cover_image ?? null
@@ -171,7 +184,7 @@ async function fetchYouTubeVideos(): Promise<Note[]> {
     title:    decodeEntities(item.title),
     link:     item.url,
     pubDate:  item.publishedAt ?? new Date(0).toISOString(),
-    excerpt:  decodeEntities(item.excerpt.slice(0, 200)),
+    excerpt:  clampText(decodeEntities(item.excerpt)),
     thumb:    item.imageUrl,
     audioUrl: null,
   }))
@@ -186,7 +199,7 @@ async function fetchBriefPosts(): Promise<Note[]> {
       title:    decodeEntities(item.title),
       link:     item.url,
       pubDate:  item.publishedAt ?? new Date(0).toISOString(),
-      excerpt:  decodeEntities(item.excerpt.slice(0, 200)),
+      excerpt:  clampText(decodeEntities(item.excerpt)),
       thumb:    item.imageUrl,
       audioUrl: null,
     }))

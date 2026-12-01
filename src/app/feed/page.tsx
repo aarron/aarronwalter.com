@@ -15,11 +15,11 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Feed — Aarron Walter',
     description: 'Writing, roundups, and podcast episodes by Aarron Walter.',
-    url: 'https://aarronwalter.com/notes',
+    url: 'https://aarronwalter.com/feed',
     images: ogImage('Feed', 'Writing, roundups, and podcast episodes.'),
   },
   alternates: {
-    canonical: 'https://aarronwalter.com/notes',
+    canonical: 'https://aarronwalter.com/feed',
     types: {
       'application/rss+xml': 'https://db-corpus.vercel.app/api/feed',
     },

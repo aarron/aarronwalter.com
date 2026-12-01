@@ -1,53 +1,111 @@
 'use client'
 
-import { useState, useEffect, useCallback } from 'react'
+import { useState, useEffect, useCallback, useMemo, useRef } from 'react'
 import { createPortal } from 'react-dom'
 import BookCard, { type BookMeta } from './BookCard'
+import BookModal from './BookModal'
 import type { Book } from '@/data/books'
+import { authors } from '@/data/authors'
 
 type BookWithMeta = Book & { meta: BookMeta }
 
 interface Props {
   booksByYear: Record<number, BookWithMeta[]>
   years: number[]
+  /** Open this book's page on load (from /reading/{slug}). */
+  initialSlug?: string
 }
 
-interface ModalState {
-  book: Book
-  meta: BookMeta
-}
-
-export default function ReadingGrid({ booksByYear, years }: Props) {
-  const [modal, setModal] = useState<ModalState | null>(null)
+export default function ReadingGrid({ booksByYear, years, initialSlug }: Props) {
+  const [modal, setModal] = useState<{ slug: string; nav: string[] } | null>(null)
   const [activeYear, setActiveYear] = useState<number | null>(null)
   const [favOnly, setFavOnly] = useState(false)
   const [mounted, setMounted] = useState(false)
 
   useEffect(() => { setMounted(true) }, [])
 
+  const visibleYears = activeYear ? [activeYear] : years
+
+  // Sections, in on-screen order, after the favorites / year filters.
+  const sections = useMemo(() => visibleYears
+    .map(year => [year, booksByYear[year].filter(b => (favOnly ? b.favorite : true))] as const)
+    .filter(([, list]) => list.length > 0),
+    [visibleYears, booksByYear, favOnly])
+
+  // Flat list of every book currently shown, in order — used for prev/next.
+  const ordered = useMemo(() => sections.flatMap(([, list]) => list), [sections])
+  const bySlug = useMemo(() => {
+    const m = new Map<string, BookWithMeta>()
+    for (const y of years) for (const b of booksByYear[y]) if (b.meta.slug) m.set(b.meta.slug, b)
+    return m
+  }, [booksByYear, years])
+
+  const navSlugs = useCallback(() => ordered.map(b => b.meta.slug!).filter(Boolean), [ordered])
+
+  const openBook = useCallback((book: Book, meta: BookMeta) => {
+    if (!meta.slug) return
+    setModal({ slug: meta.slug, nav: navSlugs() })
+  }, [navSlugs])
+
+  const step = useCallback((dir: 1 | -1) => {
+    setModal(m => {
+      if (!m) return m
+      const i = m.nav.indexOf(m.slug)
+      const next = m.nav[i + dir]
+      return next == null ? m : { ...m, slug: next }
+    })
+  }, [])
+
+  // ── Landing on a book's URL opens it ──
+  const opened = useRef(false)
+  useEffect(() => {
+    if (opened.current || !initialSlug) return
+    opened.current = true
+    if (bySlug.has(initialSlug)) setModal({ slug: initialSlug, nav: navSlugs() })
+  }, [initialSlug, bySlug, navSlugs])
+
+  // ── Keep the address bar in step with the open book ──
+  const wasOpen = useRef(false)
+  useEffect(() => {
+    if (!mounted) return
+    const path = modal ? `/reading/${modal.slug}` : '/reading'
+    if (window.location.pathname !== path) {
+      if (modal && !wasOpen.current) window.history.pushState(null, '', path)
+      else window.history.replaceState(null, '', path)
+    }
+    wasOpen.current = !!modal
+  }, [modal, mounted])
+
+  // Back/forward buttons open or close books to match the URL.
+  useEffect(() => {
+    const onPop = () => {
+      const m = window.location.pathname.match(/^\/reading\/([^/]+)\/?$/)
+      const slug = m ? decodeURIComponent(m[1]) : null
+      if (slug && bySlug.has(slug)) setModal(prev => ({ slug, nav: prev?.nav ?? navSlugs() }))
+      else setModal(null)
+    }
+    window.addEventListener('popstate', onPop)
+    return () => window.removeEventListener('popstate', onPop)
+  }, [bySlug, navSlugs])
+
+  // ── Keyboard: Esc closes, arrows browse ──
   useEffect(() => {
     if (!modal) return
-    const handler = (e: KeyboardEvent) => { if (e.key === 'Escape') setModal(null) }
+    const handler = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setModal(null)
+      else if (e.key === 'ArrowRight') step(1)
+      else if (e.key === 'ArrowLeft') step(-1)
+    }
     window.addEventListener('keydown', handler)
     document.body.style.overflow = 'hidden'
     return () => {
       window.removeEventListener('keydown', handler)
       document.body.style.overflow = ''
     }
-  }, [modal])
+  }, [modal, step])
 
-  const handleOpen = useCallback((book: Book, meta: BookMeta) => {
-    setModal({ book, meta })
-  }, [])
-
-  const visibleYears = activeYear ? [activeYear] : years
-
-  function indieboundUrl(book: Book) {
-    return `https://www.indiebound.org/search/book?keys=${encodeURIComponent(`${book.title} ${book.author ?? ''}`)}`
-  }
-  function libroUrl(book: Book) {
-    return `https://libro.fm/search?q=${encodeURIComponent(`${book.title} ${book.author ?? ''}`)}`
-  }
+  const current = modal ? bySlug.get(modal.slug) : undefined
+  const navIndex = modal ? modal.nav.indexOf(modal.slug) : -1
 
   return (
     <>
@@ -80,92 +138,35 @@ export default function ReadingGrid({ booksByYear, years }: Props) {
       </div>
 
       {/* ── Grids by year ── */}
-      {visibleYears.map(year => {
-        const booksInYear = booksByYear[year].filter(b => favOnly ? b.favorite : true)
-        if (booksInYear.length === 0) return null
-        return (
-          <section key={year} className="page-section">
-            <h2 className="page-section-heading">{year}</h2>
-            <div className="book-grid">
-              {booksInYear.map((book, i) => (
-                <BookCard
-                  key={`${year}-${i}`}
-                  book={book}
-                  meta={book.meta}
-                  onOpen={handleOpen}
-                />
-              ))}
-            </div>
-          </section>
-        )
-      })}
-
-      {/* ── Modal ── */}
-      {mounted && modal && createPortal(
-        <div
-          className="content-modal-overlay"
-          onClick={() => setModal(null)}
-          role="dialog"
-          aria-modal="true"
-          aria-label={modal.book.title}
-        >
-          <div className="content-modal" onClick={e => e.stopPropagation()}>
-            <button className="content-modal-close" onClick={() => setModal(null)} aria-label="Close">×</button>
-            <div className="content-modal-inner">
-
-              <div className="content-modal-cover-wrap">
-                {modal.meta.coverUrl ? (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img
-                    src={modal.meta.coverUrl.replace('-M.jpg', '-L.jpg')}
-                    alt={modal.book.title}
-                    className="content-modal-cover"
-                  />
-                ) : (
-                  <div className="content-modal-cover-placeholder">
-                    {modal.book.title.replace(/^(The|A|An) /, '').charAt(0)}
-                  </div>
-                )}
-                {modal.book.favorite && (
-                  <div className="content-modal-badge">★ Favorite</div>
-                )}
-              </div>
-
-              <div className="content-modal-details">
-                {modal.meta.firstPublished && (
-                  <p className="content-modal-eyebrow">First published {modal.meta.firstPublished}</p>
-                )}
-                <h2 className="content-modal-title">{modal.book.title}</h2>
-                {modal.book.author && (
-                  <p className="content-modal-author">{modal.book.author}</p>
-                )}
-                {modal.meta.description && (
-                  <p className="content-modal-description">{modal.meta.description}</p>
-                )}
-                {modal.meta.subjects && modal.meta.subjects.length > 0 && (
-                  <div className="content-modal-tags">
-                    {modal.meta.subjects.map(s => (
-                      <span key={s} className="content-modal-tag">{s}</span>
-                    ))}
-                  </div>
-                )}
-
-                <div className="content-modal-buy-links">
-                  <p className="content-modal-buy-label">Find this book</p>
-                  <div className="content-modal-buy-row">
-                    <a href={indieboundUrl(modal.book)} target="_blank" rel="noopener noreferrer" className="content-modal-buy-btn">
-                      Print — IndieBound
-                    </a>
-                    <a href={libroUrl(modal.book)} target="_blank" rel="noopener noreferrer" className="content-modal-buy-btn">
-                      Audio — Libro.fm
-                    </a>
-                  </div>
-                </div>
-              </div>
-
-            </div>
+      {sections.map(([year, booksInYear]) => (
+        <section key={year} className="page-section">
+          <h2 className="page-section-heading">{year}</h2>
+          <div className="book-grid">
+            {booksInYear.map((book, i) => (
+              <BookCard
+                key={`${year}-${i}`}
+                book={book}
+                meta={book.meta}
+                onOpen={openBook}
+              />
+            ))}
           </div>
-        </div>,
+        </section>
+      ))}
+
+      {/* ── Detail (portal to body) ── */}
+      {mounted && current && modal && createPortal(
+        <BookModal
+          book={current}
+          meta={current.meta}
+          author={authors[current.author] ?? null}
+          position={`${navIndex + 1} of ${modal.nav.length}`}
+          hasPrev={navIndex > 0}
+          hasNext={navIndex < modal.nav.length - 1}
+          onPrev={() => step(-1)}
+          onNext={() => step(1)}
+          onClose={() => setModal(null)}
+        />,
         document.body
       )}
     </>

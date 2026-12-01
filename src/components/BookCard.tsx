@@ -7,8 +7,11 @@ export interface BookMeta {
   found: boolean
   coverUrl?: string | null
   firstPublished?: number
+  pageCount?: number | null
   subjects?: string[]
   description?: string | null
+  /** URL name: /reading/{slug} */
+  slug?: string
 }
 
 interface Props {
@@ -42,7 +45,6 @@ export default function BookCard({ book, meta, onOpen }: Props) {
             onLoad={e => {
               const img = e.currentTarget
               // OL serves a 1×1 GIF for missing covers — reject those specifically.
-              // SVGs and all other real images are accepted on successful load.
               setImgValid(!(img.naturalWidth === 1 && img.naturalHeight === 1))
             }}
             onError={() => setImgValid(false)}
@@ -56,7 +58,7 @@ export default function BookCard({ book, meta, onOpen }: Props) {
           </div>
         )}
         {book.favorite && (
-          <span className="book-fav-badge" aria-hidden>★ Fav</span>
+          <span className="book-fav-star" aria-label="Favorite" title="Favorite">★</span>
         )}
       </div>
       <p className="book-card-title">{book.title}</p>

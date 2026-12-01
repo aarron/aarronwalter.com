@@ -42,6 +42,13 @@ const nextConfig: NextConfig = {
     ],
   },
 
+  async redirects() {
+    return [
+      // The feed moved from /notes to /feed; keep old links, bookmarks and RSS working.
+      { source: '/notes', destination: '/feed', permanent: true },
+    ]
+  },
+
   async headers() {
     return [
       {

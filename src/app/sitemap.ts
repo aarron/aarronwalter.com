@@ -47,7 +47,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
-      url: `${BASE}/notes`,
+      url: `${BASE}/feed`,
       lastModified: new Date(),
       changeFrequency: 'daily',
       priority: 0.8,
