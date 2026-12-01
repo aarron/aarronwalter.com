@@ -8,8 +8,8 @@ const PORTFOLIO_LINKS = [
   { label: 'Mailchimp',              href: '/portfolio/mailchimp' },
   { label: 'InVision',               href: '/portfolio/invision' },
   { label: 'Resolve to Save Lives',  href: '/portfolio/rtsl' },
-  { label: 'Consulting',             href: '/portfolio/other' },
   { label: 'My Books',               href: '/portfolio/books' },
+  { label: 'Consulting',             href: '/portfolio/other' },
   { label: 'Making',                 href: '/making' },
 ]
 
