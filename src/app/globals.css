@@ -5525,7 +5525,7 @@ body {
 }
 
 /* Activity grid */
-.activity { display: grid; gap: 1rem; min-width: 0; }
+.activity { display: grid; gap: 1rem; min-width: 0; position: relative; }
 /* Stats: a bordered table, matching the Design Better stats on the home page */
 .activity-stats {
   display: grid;
@@ -5593,7 +5593,6 @@ body {
 
 .activity-tip {
   position: absolute;
-  transform: translate(-50%, calc(-100% - 8px));
   z-index: 5;
   pointer-events: none;
   background: var(--ink);
