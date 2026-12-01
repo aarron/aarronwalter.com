@@ -21,6 +21,23 @@ function searchQuery(book: Book) {
   return encodeURIComponent(`${book.title} ${book.author ?? ''}`.trim())
 }
 
+function ShareIcon() {
+  return (
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <circle cx="18" cy="5" r="3" /><circle cx="6" cy="12" r="3" /><circle cx="18" cy="19" r="3" />
+      <line x1="8.59" y1="13.51" x2="15.42" y2="17.49" /><line x1="15.41" y1="6.51" x2="8.59" y2="10.49" />
+    </svg>
+  )
+}
+
+function CheckIcon() {
+  return (
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <polyline points="20 6 9 17 4 12" />
+    </svg>
+  )
+}
+
 export default function BookModal({ book, meta, author, position, hasPrev, hasNext, onPrev, onNext, onClose }: Props) {
   const [copied, setCopied] = useState(false)
   const [coverOk, setCoverOk] = useState(true)
@@ -79,7 +96,20 @@ export default function BookModal({ book, meta, author, position, hasPrev, hasNe
         <div className="bm-panel">
           {eyebrow && <p className="bm-eyebrow">{eyebrow}</p>}
           <h1 className="bm-title">{book.title}</h1>
-          {book.author && <p className="bm-author">{book.author}</p>}
+          <div className="bm-byline">
+            {book.author && <p className="bm-author">{book.author}</p>}
+            {meta.slug && (
+              <button
+                type="button"
+                className={`bm-share${copied ? ' is-copied' : ''}`}
+                onClick={copyLink}
+                aria-label={copied ? 'Link copied' : 'Copy link to this book'}
+                title={copied ? 'Link copied' : 'Copy link to this book'}
+              >
+                {copied ? <CheckIcon /> : <ShareIcon />}
+              </button>
+            )}
+          </div>
 
           {meta.description
             ? <p className="bm-overview">{meta.description}</p>
@@ -120,15 +150,13 @@ export default function BookModal({ book, meta, author, position, hasPrev, hasNe
             </section>
           )}
 
-          <div className="bm-links">
-            {meta.slug && (
-              <button type="button" className="bm-copy" onClick={copyLink}>
-                {copied ? 'Link copied ✓' : 'Copy link to this book'}
-              </button>
-            )}
-            <a href={`https://bookshop.org/search?keywords=${searchQuery(book)}`} target="_blank" rel="noopener noreferrer">Print — Bookshop.org →</a>
-            <a href={`https://libro.fm/search?q=${searchQuery(book)}`} target="_blank" rel="noopener noreferrer">Audio — Libro.fm →</a>
-          </div>
+          <section className="bm-section bm-buy">
+            <h3>Buy the book</h3>
+            <div className="bm-buy-btns">
+              <a className="bm-btn bm-btn--ghost" href={`https://bookshop.org/search?keywords=${searchQuery(book)}`} target="_blank" rel="noopener noreferrer">Print — Bookshop.org</a>
+              <a className="bm-btn bm-btn--ghost" href={`https://libro.fm/search?q=${searchQuery(book)}`} target="_blank" rel="noopener noreferrer">Audio — Libro.fm</a>
+            </div>
+          </section>
 
           <p className="bm-position">{position} · ← → to browse</p>
         </div>

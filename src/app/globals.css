@@ -4204,7 +4204,7 @@ body {
 .bm-author-row { display: flex; gap: 1.15rem; align-items: flex-start; }
 .bm-author-photo {
   width: 92px;
-  height: 92px;
+  height: 124px;
   border-radius: 4px;
   object-fit: cover;
   object-position: top;
@@ -4219,19 +4219,46 @@ body {
 .bm-author-link:hover { text-decoration: underline; }
 .bm-muted { color: var(--bm-muted); font-weight: 400; }
 
-.bm-links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; margin-top: 2rem; align-items: center; }
-.bm-links a { color: var(--bm-fg); font-weight: 700; font-size: 0.875rem; text-decoration: none; border-bottom: 1px solid var(--bm-line); padding-bottom: 1px; }
-.bm-links a:hover { border-color: var(--bm-fg); }
-.bm-copy {
-  background: none;
-  border: none;
-  padding: 0;
+/* Byline: author name with a share icon beside it */
+.bm-byline { display: flex; align-items: center; gap: 0.75rem; margin-top: 0.7rem; }
+.bm-byline .bm-author { margin: 0; }
+.bm-share {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: rgb(255 255 255 / 0.08);
+  border: 1px solid var(--bm-line);
+  color: var(--bm-fg);
   cursor: pointer;
-  color: var(--bm-accent);
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+.bm-share:hover { background: rgb(255 255 255 / 0.16); color: var(--bm-accent); border-color: var(--bm-accent); }
+.bm-share.is-copied { color: var(--bm-accent); border-color: var(--bm-accent); }
+
+/* Buy the book — ghost buttons */
+.bm-buy-btns { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.bm-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   font-family: "aktiv-grotesk", sans-serif;
   font-weight: 700;
   font-size: 0.875rem;
+  padding: 0.6rem 1.1rem;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
+.bm-btn--ghost {
+  background: transparent;
+  color: var(--bm-fg);
+  border: 1px solid rgb(242 239 232 / 0.3);
+}
+.bm-btn--ghost:hover { border-color: var(--bm-accent); color: var(--bm-accent); }
+
 .bm-position { margin-top: 1.75rem; font-size: 0.75rem; color: var(--bm-muted); }
 
 .bm-close,
