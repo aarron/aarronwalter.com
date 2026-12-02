@@ -113,12 +113,17 @@ async function fetchAuthor(authorString: string): Promise<AuthorInfo> {
   }
 }
 
+// Split a co-authored credit ("A and B") into individual authors.
+const splitAuthors = (s: string) => s.split(/\s+and\s+|\s*&\s*|,\s+/).map(x => x.trim()).filter(Boolean)
+
 async function main() {
-  // Unique author strings in books.ts order.
+  // Every individual author, in books.ts order (co-authored books credit each).
   const authors: string[] = []
   const seen = new Set<string>()
   for (const b of books) {
-    if (!seen.has(b.author)) { seen.add(b.author); authors.push(b.author) }
+    for (const name of splitAuthors(b.author)) {
+      if (!seen.has(name)) { seen.add(name); authors.push(name) }
+    }
   }
 
   const results: Record<string, AuthorInfo> = { ...existing }

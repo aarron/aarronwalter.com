@@ -5,7 +5,7 @@ import { createPortal } from 'react-dom'
 import BookCard, { type BookMeta } from './BookCard'
 import BookModal from './BookModal'
 import type { Book } from '@/data/books'
-import { authors } from '@/data/authors'
+import { authorsForBook } from '@/data/authors'
 
 type BookWithMeta = Book & { meta: BookMeta }
 
@@ -159,7 +159,7 @@ export default function ReadingGrid({ booksByYear, years, initialSlug }: Props) 
         <BookModal
           book={current}
           meta={current.meta}
-          author={authors[current.author] ?? null}
+          authors={authorsForBook(current.author)}
           position={`${navIndex + 1} of ${modal.nav.length}`}
           hasPrev={navIndex > 0}
           hasNext={navIndex < modal.nav.length - 1}

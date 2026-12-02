@@ -8,7 +8,7 @@
     "olUrl": "https://openlibrary.org/authors/OL16029277A",
     "wikiUrl": "https://en.wikipedia.org/wiki/Liu_Cixin"
   },
-  "George Orwell and Fido Nesti": {
+  "George Orwell": {
     "name": "George Orwell",
     "bio": "George Orwell, originally born as Eric Arthur Blair, was an English novelist and journalist. His work is marked by keen intelligence and wit, a profound awareness of social injustice, an intense, revolutionary opposition to totalitarianism, a passion for clarity in language and a belief in democratic socialism.",
     "photoUrl": "https://covers.openlibrary.org/a/id/9160343-L.jpg",
@@ -16,7 +16,15 @@
     "olKey": "OL118077A",
     "olUrl": "https://openlibrary.org/authors/OL118077A"
   },
-  "Brad Tolinski and Alan di Perna": {
+  "Fido Nesti": {
+    "name": "Fido Nesti",
+    "bio": "Fido Nesti (born 1971) is a Brazilian illustrator and comic book artist.",
+    "photoUrl": null,
+    "birthYear": "1971",
+    "olKey": "OL8362974A",
+    "olUrl": "https://openlibrary.org/authors/OL8362974A"
+  },
+  "Brad Tolinski": {
     "name": "Brad Tolinski",
     "bio": "Brad Tolinski is an American journalist who was the editor-in-chief of Guitar World Magazine for 25 years (1989–2015). He also served as editorial director of NewBay Media's music division, which also includes Guitar Aficionado and Revolver magazines.",
     "photoUrl": null,
@@ -24,6 +32,14 @@
     "olKey": "OL7022051A",
     "olUrl": "https://openlibrary.org/authors/OL7022051A",
     "wikiUrl": "https://en.wikipedia.org/wiki/Brad_Tolinski"
+  },
+  "Alan di Perna": {
+    "name": "Alan di Perna",
+    "bio": null,
+    "photoUrl": null,
+    "birthYear": null,
+    "olKey": "OL2786122A",
+    "olUrl": "https://openlibrary.org/authors/OL2786122A"
   },
   "Peter Ames Carlin": {
     "name": "Peter Ames Carlin",
@@ -187,7 +203,7 @@
     "olUrl": "https://openlibrary.org/authors/OL2094989A",
     "wikiUrl": "https://en.wikipedia.org/wiki/Patrick_Ryan_(American_author)"
   },
-  "Maggie Haberman and Jonathan Swan": {
+  "Maggie Haberman": {
     "name": "Maggie Haberman",
     "bio": "American journalist",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Pulitzer2018-maggie-haberman-20180530-wp.jpg/330px-Pulitzer2018-maggie-haberman-20180530-wp.jpg",
@@ -195,6 +211,15 @@
     "olKey": "OL1397630A",
     "olUrl": "https://openlibrary.org/authors/OL1397630A",
     "wikiUrl": "https://en.wikipedia.org/wiki/Maggie_Haberman"
+  },
+  "Jonathan Swan": {
+    "name": "Jonathan Swan",
+    "bio": "Jonathan Swan is an Australian and American investigative journalist at The New York Times. Raised in Sydney, Swan started out in journalism with Australian papers before immigrating to the United States. In 2016, he joined the newly founded media outlet Axios, covering US President Donald Trump's first administration.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Jonathan_Swan_-_MSNBC%2C_2018.jpg/330px-Jonathan_Swan_-_MSNBC%2C_2018.jpg",
+    "birthYear": "1985",
+    "olKey": null,
+    "olUrl": null,
+    "wikiUrl": "https://en.wikipedia.org/wiki/Jonathan_Swan"
   },
   "Ted Gioia": {
     "name": "Ted Gioia",
@@ -820,7 +845,7 @@
     "olKey": "OL1428806A",
     "olUrl": "https://openlibrary.org/authors/OL1428806A"
   },
-  "Kai Bird and Martin J. Sherwin": {
+  "Kai Bird": {
     "name": "Kai Bird",
     "bio": "American author and columnist, best known for his works on the atomic bombings of Hiroshima and Nagasaki, United States-Middle East political relations, and his biographies of political figures.",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Kai_Bird_with_Oppenheimer.jpg/330px-Kai_Bird_with_Oppenheimer.jpg",
@@ -829,7 +854,16 @@
     "olUrl": "https://openlibrary.org/authors/OL228106A",
     "wikiUrl": "https://en.wikipedia.org/wiki/Kai_Bird"
   },
-  "Ivy Ross and Susan Magsamen": {
+  "Martin J. Sherwin": {
+    "name": "Martin J. Sherwin",
+    "bio": "Martin Jay Sherwin was an American historian. His scholarship mostly concerned the history of nuclear weapons and nuclear proliferation. He served on the faculty at Princeton University, the University of Pennsylvania, the University of California, Berkeley, and as the Walter S.",
+    "photoUrl": "https://upload.wikimedia.org/wikipedia/en/b/ba/Martin_Sherwin.jpg",
+    "birthYear": null,
+    "olKey": null,
+    "olUrl": null,
+    "wikiUrl": "https://en.wikipedia.org/wiki/Martin_J._Sherwin"
+  },
+  "Ivy Ross": {
     "name": "Ivy Ross",
     "bio": "Ivy Ross is an American business executive, designer, and the Chief Design Officer for Consumer Devices at Google. She has worked at Google since May 2014; prior to being appointed Chief Design Officer, she led the Google Glass team at Google X.",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/IvyRoss2014.jpg/330px-IvyRoss2014.jpg",
@@ -837,6 +871,14 @@
     "olKey": "OL8151877A",
     "olUrl": "https://openlibrary.org/authors/OL8151877A",
     "wikiUrl": "https://en.wikipedia.org/wiki/Ivy_Ross"
+  },
+  "Susan Magsamen": {
+    "name": "Susan Magsamen",
+    "bio": null,
+    "photoUrl": null,
+    "birthYear": null,
+    "olKey": "OL3690591A",
+    "olUrl": "https://openlibrary.org/authors/OL3690591A"
   },
   "Isak Dinesen": {
     "name": "Isak Dinesen",
@@ -1110,7 +1152,7 @@
     "olUrl": "https://openlibrary.org/authors/OL4359245A",
     "wikiUrl": "https://en.wikipedia.org/wiki/Miles_Davis"
   },
-  "Marjorie Ingall and Susan McCarthy": {
+  "Marjorie Ingall": {
     "name": "Marjorie Ingall",
     "bio": "Marjorie Ingall is an American writer of non-fiction. Her work has focused on topics including parenting, Jewish culture, women's health, and humor.",
     "photoUrl": null,
@@ -1118,6 +1160,15 @@
     "olKey": "OL536387A",
     "olUrl": "https://openlibrary.org/authors/OL536387A",
     "wikiUrl": "https://en.wikipedia.org/wiki/Marjorie_Ingall"
+  },
+  "Susan McCarthy": {
+    "name": "Susan McCarthy",
+    "bio": "Melissa Ann McCarthy is an American actress, comedian, and producer. She is the recipient of numerous accolades, including two Primetime Emmy Awards, and nominations for two Academy Awards and two Golden Globe Awards.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Melissa_McCarthy_in_2018_%28cropped%29.jpg/330px-Melissa_McCarthy_in_2018_%28cropped%29.jpg",
+    "birthYear": "1970",
+    "olKey": null,
+    "olUrl": null,
+    "wikiUrl": "https://en.wikipedia.org/wiki/Melissa_McCarthy"
   },
   "Gary Marcus": {
     "name": "Gary Marcus",
@@ -1174,11 +1225,12 @@
   },
   "Jon Meacham": {
     "name": "Jon Meacham",
-    "bio": null,
-    "photoUrl": null,
-    "birthYear": null,
+    "bio": "Jon Ellis Meacham is an American writer, reviewer, historian and presidential biographer who is serving as the Canon Historian of the Washington National Cathedral since November 7, 2021.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Jon_meacham_2014.jpg/330px-Jon_meacham_2014.jpg",
+    "birthYear": "1969",
     "olKey": "OL1516333A",
-    "olUrl": "https://openlibrary.org/authors/OL1516333A"
+    "olUrl": "https://openlibrary.org/authors/OL1516333A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Jon_Meacham"
   },
   "Mary Shelley": {
     "name": "Mary Shelley",
@@ -1205,14 +1257,14 @@
     "olUrl": "https://openlibrary.org/authors/OL2747599A",
     "wikiUrl": "https://en.wikipedia.org/wiki/Gretchen_Rubin"
   },
-  "Gary Marcus and Ernest Davis": {
-    "name": "Gary Marcus",
-    "bio": "Gary Fred Marcus is an American psychologist, cognitive scientist, and author, known for his research on the intersection of cognitive psychology, neuroscience, and artificial intelligence (AI).",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Gary_Marcus_at_Web_Summit_2022.jpeg/330px-Gary_Marcus_at_Web_Summit_2022.jpeg",
-    "birthYear": "1970",
-    "olKey": "OL3525849A",
-    "olUrl": "https://openlibrary.org/authors/OL3525849A",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Gary_Marcus"
+  "Ernest Davis": {
+    "name": "Ernest Davis",
+    "bio": "Annabel Davis-Goff is an Irish novelist, academic, screenwriter and advocate, active in the United States.",
+    "photoUrl": null,
+    "birthYear": null,
+    "olKey": null,
+    "olUrl": null,
+    "wikiUrl": "https://en.wikipedia.org/wiki/Annabel_Davis-Goff"
   },
   "Ted Chiang": {
     "name": "Ted Chiang",
@@ -1643,11 +1695,11 @@
   "David Brooks": {
     "name": "David Brooks",
     "bio": "David Gordon Brooks is an Australian poet, novelist, short-fiction writer, and essayist. He is the author of four published novels, four collections of short stories, and five collections of poetry, and his work has won or been shortlisted for major prizes.",
-    "photoUrl": null,
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Geraldine_Brooks_at_National_Book_Festival_2025.jpg/330px-Geraldine_Brooks_at_National_Book_Festival_2025.jpg",
     "birthYear": "1953",
     "olKey": "OL7064952A",
     "olUrl": "https://openlibrary.org/authors/OL7064952A",
-    "wikiUrl": "https://en.wikipedia.org/wiki/David_Brooks_(author)"
+    "wikiUrl": "https://en.wikipedia.org/wiki/Geraldine_Brooks_(writer)"
   },
   "Isaac Asimov": {
     "name": "Isaac Asimov",
@@ -1656,14 +1708,6 @@
     "birthYear": "1920",
     "olKey": "OL34221A",
     "olUrl": "https://openlibrary.org/authors/OL34221A"
-  },
-  "George Orwell": {
-    "name": "George Orwell",
-    "bio": "George Orwell, originally born as Eric Arthur Blair, was an English novelist and journalist. His work is marked by keen intelligence and wit, a profound awareness of social injustice, an intense, revolutionary opposition to totalitarianism, a passion for clarity in language and a belief in democratic socialism.",
-    "photoUrl": "https://covers.openlibrary.org/a/id/9160343-L.jpg",
-    "birthYear": "1903",
-    "olKey": "OL118077A",
-    "olUrl": "https://openlibrary.org/authors/OL118077A"
   },
   "Aldous Huxley": {
     "name": "Aldous Huxley",
@@ -1723,13 +1767,22 @@
     "olUrl": "https://openlibrary.org/authors/OL7346411A",
     "wikiUrl": "https://en.wikipedia.org/wiki/Dorie_Clark"
   },
-  "David Graeber and David Wengrow": {
+  "David Graeber": {
     "name": "David Graeber",
     "bio": "**David Rolfe Graeber** (/ˈɡreɪbər/; February 12, 1961 – September 2, 2020) was an American anthropologist, anarchist activist and author known for his books *Debt: The First 5000 Years* (2011), *The Utopia of Rules* (2015) and *Bullshit Jobs: A Theory* (2018).",
     "photoUrl": "https://covers.openlibrary.org/a/id/8030191-L.jpg",
     "birthYear": "1961",
     "olKey": "OL1395062A",
     "olUrl": "https://openlibrary.org/authors/OL1395062A"
+  },
+  "David Wengrow": {
+    "name": "David Wengrow",
+    "bio": "David Wengrow FSA is a British archaeologist and Professor of Comparative Archaeology at the Institute of Archaeology, University College London. He co-authored the New York Times bestseller The Dawn of Everything: A New History of Humanity, which won the J.I.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/David_Wengrow_no_Fronteiras_do_Pensamento_2023_em_S%C3%A3o_Paulo_%2853235359260%29_%28cropped%29.jpg/330px-David_Wengrow_no_Fronteiras_do_Pensamento_2023_em_S%C3%A3o_Paulo_%2853235359260%29_%28cropped%29.jpg",
+    "birthYear": null,
+    "olKey": null,
+    "olUrl": null,
+    "wikiUrl": "https://en.wikipedia.org/wiki/David_Wengrow"
   },
   "Bill Gates": {
     "name": "Bill Gates",

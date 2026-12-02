@@ -3,12 +3,12 @@
 import { useEffect, useState } from 'react'
 import type { Book } from '@/data/books'
 import type { BookMeta } from './BookCard'
-import type { AuthorInfo } from '@/data/authors'
+import { splitAuthors, type AuthorInfo } from '@/data/authors'
 
 interface Props {
   book:     Book
   meta:     BookMeta
-  author:   AuthorInfo | null
+  authors:  AuthorInfo[]
   position: string
   hasPrev:  boolean
   hasNext:  boolean
@@ -38,19 +38,44 @@ function CheckIcon() {
   )
 }
 
-export default function BookModal({ book, meta, author, position, hasPrev, hasNext, onPrev, onNext, onClose }: Props) {
+function AuthorCard({ author, fallbackName }: { author: AuthorInfo; fallbackName?: string }) {
+  const [photoOk, setPhotoOk] = useState(true)
+  const name = author.name ?? fallbackName ?? null
+  const link = author.wikiUrl ?? author.olUrl ?? null
+  return (
+    <div className="bm-author-row">
+      {author.photoUrl && photoOk && (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img className="bm-author-photo" src={author.photoUrl} alt={name ?? ''} loading="lazy" onError={() => setPhotoOk(false)} />
+      )}
+      <div className="bm-author-body">
+        <p className="bm-author-name">
+          {name}{author.birthYear ? <span className="bm-muted"> · b. {author.birthYear}</span> : null}
+        </p>
+        {author.bio && <p className="bm-author-bio">{author.bio}</p>}
+        {link && (
+          <a href={link} target="_blank" rel="noopener noreferrer" className="bm-author-link">
+            {author.wikiUrl ? 'More on Wikipedia →' : 'More on Open Library →'}
+          </a>
+        )}
+      </div>
+    </div>
+  )
+}
+
+export default function BookModal({ book, meta, authors, position, hasPrev, hasNext, onPrev, onNext, onClose }: Props) {
   const [copied, setCopied] = useState(false)
   const [coverOk, setCoverOk] = useState(true)
-  const [photoOk, setPhotoOk] = useState(true)
-  useEffect(() => { setCopied(false); setCoverOk(true); setPhotoOk(true) }, [meta.slug])
+  useEffect(() => { setCopied(false); setCoverOk(true) }, [meta.slug])
 
   const cover = meta.coverUrl ?? null
   const showCover = cover && coverOk
   const initial = book.title.replace(/^(The|A|An) /, '').charAt(0)
   const eyebrow = [meta.firstPublished ?? null, meta.subjects?.[0] ?? null].filter(Boolean).join(' · ')
 
-  const authorName = author?.name ?? book.author
-  const hasAuthorCard = !!(author && (author.bio || (author.photoUrl && photoOk)))
+  // One card per author of the book (co-authored titles show all of them).
+  const authorNames = splitAuthors(book.author ?? '')
+  const hasAuthorCard = authors.length > 0
 
   const copyLink = async () => {
     if (!meta.slug) return
@@ -131,24 +156,10 @@ export default function BookModal({ book, meta, author, position, hasPrev, hasNe
 
           {hasAuthorCard && (
             <section className="bm-section bm-author-card">
-              <h3>About the author</h3>
-              <div className="bm-author-row">
-                {author!.photoUrl && photoOk && (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img className="bm-author-photo" src={author!.photoUrl} alt={authorName ?? ''} loading="lazy" onError={() => setPhotoOk(false)} />
-                )}
-                <div className="bm-author-body">
-                  <p className="bm-author-name">
-                    {authorName}{author!.birthYear ? <span className="bm-muted"> · b. {author!.birthYear}</span> : null}
-                  </p>
-                  {author!.bio && <p className="bm-author-bio">{author!.bio}</p>}
-                  {author!.wikiUrl ? (
-                    <a href={author!.wikiUrl} target="_blank" rel="noopener noreferrer" className="bm-author-link">More on Wikipedia →</a>
-                  ) : author!.olUrl ? (
-                    <a href={author!.olUrl} target="_blank" rel="noopener noreferrer" className="bm-author-link">More on Open Library →</a>
-                  ) : null}
-                </div>
-              </div>
+              <h3>{authors.length > 1 ? 'About the authors' : 'About the author'}</h3>
+              {authors.map((a, i) => (
+                <AuthorCard key={a.name ?? authorNames[i] ?? i} author={a} fallbackName={authorNames[i]} />
+              ))}
             </section>
           )}
 
