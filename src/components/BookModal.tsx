@@ -51,7 +51,7 @@ function AuthorCard({ author, fallbackName }: { author: AuthorInfo; fallbackName
   const link = author.wikiUrl ?? author.olUrl ?? null
   const dates = authorDates(author)
   return (
-    <div className="bm-author">
+    <div className="bm-author-entry">
       <p className="bm-author-name">
         {name}{dates ? <span className="bm-muted"> · {dates}</span> : null}
       </p>

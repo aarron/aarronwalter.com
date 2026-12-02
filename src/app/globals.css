@@ -4210,7 +4210,7 @@ body {
 .bm-facts dd { margin: 0; }
 
 .bm-author-row { display: flex; gap: 1.15rem; align-items: flex-start; }
-.bm-author + .bm-author { margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--bm-line); }
+.bm-author-entry + .bm-author-entry { margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--bm-line); }
 .bm-author-photo {
   width: 92px;
   height: 124px;
