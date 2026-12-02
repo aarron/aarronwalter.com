@@ -1,0 +1,49 @@
+name: Update GitHub activity
+
+# Refreshes src/data/github-activity.json (the /making activity grid + swimlanes)
+# once a day. The refreshed commit is pushed to master, which triggers a Vercel
+# redeploy so the grid stays current without any manual steps.
+#
+# Needs a repo secret ACTIVITY_GH_TOKEN: a token that can (a) search commits
+# across every repo whose activity should count (incl. private org repos) and
+# (b) push to this repo. The built-in GITHUB_TOKEN is scoped to this repo only,
+# so it cannot see cross-repo commit activity — hence the dedicated secret.
+
+on:
+  schedule:
+    - cron: '17 8 * * *' # daily, ~08:17 UTC (~3am ET); off the hour to dodge load spikes
+  workflow_dispatch: {} # allow manual runs from the Actions tab
+
+concurrency:
+  group: github-activity
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.ACTIVITY_GH_TOKEN }}
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Fetch latest commit activity
+        env:
+          GITHUB_TOKEN: ${{ secrets.ACTIVITY_GH_TOKEN }}
+          GITHUB_AUTHOR: aarron
+        run: npm run fetch-github-activity
+
+      - name: Commit and push if changed
+        run: |
+          if git diff --quiet -- src/data/github-activity.json; then
+            echo "No activity changes today."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/github-activity.json
+          git commit -m "Making: refresh GitHub activity data [skip ci]"
+          git push
