@@ -8,6 +8,7 @@ export interface AuthorInfo {
   birthYear: string | null
   olKey: string | null
   olUrl: string | null
+  wikiUrl?: string | null
 }
 
 // Keyed by the exact author string used in books.ts.

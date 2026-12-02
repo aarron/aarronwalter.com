@@ -1,11 +1,12 @@
 {
   "Cixin Liu": {
     "name": "Cixin Liu",
-    "bio": null,
+    "bio": "Liu Cixin is a Chinese computer engineer and science fiction writer. In English translations of his works, his name is given as Cixin Liu. He is sometimes called \"Da Liu\" by his fellow science fiction writers in China.",
     "photoUrl": "https://covers.openlibrary.org/a/id/15248797-L.jpg",
-    "birthYear": null,
+    "birthYear": "1963",
     "olKey": "OL16029277A",
-    "olUrl": "https://openlibrary.org/authors/OL16029277A"
+    "olUrl": "https://openlibrary.org/authors/OL16029277A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Liu_Cixin"
   },
   "George Orwell and Fido Nesti": {
     "name": "George Orwell",
@@ -17,11 +18,12 @@
   },
   "Brad Tolinski and Alan di Perna": {
     "name": "Brad Tolinski",
-    "bio": null,
+    "bio": "Brad Tolinski is an American journalist who was the editor-in-chief of Guitar World Magazine for 25 years (1989–2015). He also served as editorial director of NewBay Media's music division, which also includes Guitar Aficionado and Revolver magazines.",
     "photoUrl": null,
     "birthYear": null,
     "olKey": "OL7022051A",
-    "olUrl": "https://openlibrary.org/authors/OL7022051A"
+    "olUrl": "https://openlibrary.org/authors/OL7022051A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Brad_Tolinski"
   },
   "Peter Ames Carlin": {
     "name": "Peter Ames Carlin",
@@ -29,7 +31,8 @@
     "photoUrl": null,
     "birthYear": "1963",
     "olKey": "OL2956079A",
-    "olUrl": "https://openlibrary.org/authors/OL2956079A"
+    "olUrl": "https://openlibrary.org/authors/OL2956079A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Peter_Ames_Carlin"
   },
   "Greg Rucka": {
     "name": "Greg Rucka",
@@ -41,11 +44,12 @@
   },
   "Eric Clapton": {
     "name": "Eric Clapton",
-    "bio": null,
-    "photoUrl": null,
-    "birthYear": null,
+    "bio": "Eric Patrick Clapton is an English rock and blues guitarist, singer, and songwriter. He is regarded as one of the most successful and influential guitarists in rock music. Clapton ranked second in Rolling Stone's list of the \"100 Greatest Guitarists of All Time\" and fourth in Gibson's \"Top 50 Guitarists of All Time\".",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/ClaptonGingerEventim170220-38_%28cropped%29.jpg/330px-ClaptonGingerEventim170220-38_%28cropped%29.jpg",
+    "birthYear": "1945",
     "olKey": "OL506800A",
-    "olUrl": "https://openlibrary.org/authors/OL506800A"
+    "olUrl": "https://openlibrary.org/authors/OL506800A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Eric_Clapton"
   },
   "John Steinbeck": {
     "name": "John Steinbeck",
@@ -57,27 +61,30 @@
   },
   "Bob Spitz": {
     "name": "Bob Spitz",
-    "bio": null,
+    "bio": "Bob Spitz is an American journalist and author best known for biographies of major cultural figures, including Reagan: An American Journey, the New York Times bestsellers The Beatles: The Biography and Dearie: The Remarkable Life of Julia Child, as well as books about Bob Dylan and the Woodstock festival.",
     "photoUrl": null,
     "birthYear": null,
     "olKey": "OL581376A",
-    "olUrl": "https://openlibrary.org/authors/OL581376A"
+    "olUrl": "https://openlibrary.org/authors/OL581376A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Bob_Spitz"
   },
   "Bono": {
     "name": "Bono",
-    "bio": null,
-    "photoUrl": null,
-    "birthYear": null,
+    "bio": "Paul David Hewson, known by the nickname Bono, is an Irish singer-songwriter and activist. He is a founding member, the lead vocalist, and primary lyricist of the rock band U2. Bono is known for his impassioned vocal style as well as his grandiose songwriting and performance style.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Bono_singing_in_Indianapolis_on_Joshua_Tree_Tour_2017_9-10-17.jpg/330px-Bono_singing_in_Indianapolis_on_Joshua_Tree_Tour_2017_9-10-17.jpg",
+    "birthYear": "1960",
     "olKey": "OL2883890A",
-    "olUrl": "https://openlibrary.org/authors/OL2883890A"
+    "olUrl": "https://openlibrary.org/authors/OL2883890A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Bono"
   },
   "Aravind Adiga": {
     "name": "Aravind Adiga",
-    "bio": null,
+    "bio": "Aravind Adiga is an Indian-born Australian writer and journalist. His debut novel, The White Tiger, won the 2008 Man Booker Prize.",
     "photoUrl": "https://covers.openlibrary.org/a/id/6906678-L.jpg",
     "birthYear": "1974",
     "olKey": "OL3732231A",
-    "olUrl": "https://openlibrary.org/authors/OL3732231A"
+    "olUrl": "https://openlibrary.org/authors/OL3732231A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Aravind_Adiga"
   },
   "Arthur Conan Doyle": {
     "name": "Arthur Conan Doyle",
@@ -105,11 +112,12 @@
   },
   "May Sarton": {
     "name": "May Sarton",
-    "bio": null,
+    "bio": "Eleanore Marie Sarton, known by the pen name May Sarton, was a Belgian and American novelist, poet, and memoirist. Notably, Sarton came out as a lesbian in her writing in 1965, a time when it was highly unusual to do so.",
     "photoUrl": "https://covers.openlibrary.org/a/id/7320259-L.jpg",
     "birthYear": "1912",
     "olKey": "OL40097A",
-    "olUrl": "https://openlibrary.org/authors/OL40097A"
+    "olUrl": "https://openlibrary.org/authors/OL40097A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/May_Sarton"
   },
   "Christopher Buehlman": {
     "name": "Christopher Buehlman",
@@ -129,19 +137,21 @@
   },
   "Keith Richards": {
     "name": "Keith Richards",
-    "bio": null,
-    "photoUrl": null,
-    "birthYear": null,
+    "bio": "Keith Richards is an English musician, songwriter, singer and record producer who is an original member, guitarist, secondary vocalist, and co-principal songwriter of the Rolling Stones. His songwriting partnership with the band's lead vocalist Mick Jagger is one of the most successful in history.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/RStonesHydePark030722_%2863_of_125%29_%28Keith_Richards%29.jpg/330px-RStonesHydePark030722_%2863_of_125%29_%28Keith_Richards%29.jpg",
+    "birthYear": "1943",
     "olKey": "OL289691A",
-    "olUrl": "https://openlibrary.org/authors/OL289691A"
+    "olUrl": "https://openlibrary.org/authors/OL289691A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Keith_Richards"
   },
   "Eric Cline": {
     "name": "Eric Cline",
-    "bio": null,
-    "photoUrl": null,
-    "birthYear": null,
+    "bio": "Eric H. Cline is an American author, historian, archaeologist, and professor of ancient history and archaeology at The George Washington University (GWU) in Washington, D.C., where he is a Professor of Classics and Anthropology and the former Chair of the Department of Classical and Near Eastern Languages and Civilizations, as well as…",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Eric_cline_3119.JPG/330px-Eric_cline_3119.JPG",
+    "birthYear": "1960",
     "olKey": "OL7554755A",
-    "olUrl": "https://openlibrary.org/authors/OL7554755A"
+    "olUrl": "https://openlibrary.org/authors/OL7554755A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Eric_H._Cline"
   },
   "Michael Pollan": {
     "name": "Michael Pollan",
@@ -153,11 +163,12 @@
   },
   "Maggie O'Farrell": {
     "name": "Maggie O'Farrell",
-    "bio": null,
+    "bio": "Maggie O'Farrell FRSL is an Irish-British novelist. Her acclaimed first novel, After You'd Gone, won the Betty Trask Award and a later one, The Hand That First Held Mine, the 2010 Costa Novel Award. She has twice been shortlisted since for the Costa Novel Award for Instructions for a Heatwave in 2014 and This Must Be The Place in 2017.",
     "photoUrl": "https://covers.openlibrary.org/a/id/15207823-L.jpg",
     "birthYear": "1972",
     "olKey": "OL1412763A",
-    "olUrl": "https://openlibrary.org/authors/OL1412763A"
+    "olUrl": "https://openlibrary.org/authors/OL1412763A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Maggie_O'Farrell"
   },
   "Robert M. Pirsig": {
     "name": "Robert M. Pirsig",
@@ -169,27 +180,30 @@
   },
   "Patrick Ryan": {
     "name": "Patrick Ryan",
-    "bio": null,
+    "bio": "Patrick Eugene Ryan is an American novelist and short story writer. His books include short stories collections Send Me (2006) and The Dream Life of Astronauts, as well as three novels for young adults: Saints of Augustine (2008), In Mike We Trust (2009), Gemini Bites (2011), and his latest novel for adults Buckeye (2025).",
     "photoUrl": null,
-    "birthYear": null,
+    "birthYear": "1965",
     "olKey": "OL2094989A",
-    "olUrl": "https://openlibrary.org/authors/OL2094989A"
+    "olUrl": "https://openlibrary.org/authors/OL2094989A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Patrick_Ryan_(American_author)"
   },
   "Maggie Haberman and Jonathan Swan": {
     "name": "Maggie Haberman",
     "bio": "American journalist",
-    "photoUrl": null,
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Pulitzer2018-maggie-haberman-20180530-wp.jpg/330px-Pulitzer2018-maggie-haberman-20180530-wp.jpg",
     "birthYear": "1973",
     "olKey": "OL1397630A",
-    "olUrl": "https://openlibrary.org/authors/OL1397630A"
+    "olUrl": "https://openlibrary.org/authors/OL1397630A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Maggie_Haberman"
   },
   "Ted Gioia": {
     "name": "Ted Gioia",
-    "bio": null,
-    "photoUrl": null,
-    "birthYear": null,
+    "bio": "Ted Gioia is an American jazz critic and music historian. He is author of 12 books, including Music: A Subversive History, The Jazz Standards: A Guide to the Repertoire, The History of Jazz, and Delta Blues. He is also a jazz musician and one of the founders of Stanford University's jazz studies program.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/A_photo_of_Ted_Gioia_at_Stanford_University_1991.png/330px-A_photo_of_Ted_Gioia_at_Stanford_University_1991.png",
+    "birthYear": "1957",
     "olKey": "OL223656A",
-    "olUrl": "https://openlibrary.org/authors/OL223656A"
+    "olUrl": "https://openlibrary.org/authors/OL223656A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Ted_Gioia"
   },
   "Aidan Levy": {
     "name": "Aidan Levy",
@@ -209,35 +223,39 @@
   },
   "Sebastian Mallaby": {
     "name": "Sebastian Mallaby",
-    "bio": null,
+    "bio": "Sebastian Christopher Peter Mallaby is an English journalist and author, Paul A. Volcker senior fellow for international economics at the Council on Foreign Relations (CFR), and contributing columnist at The Washington Post.",
     "photoUrl": null,
-    "birthYear": null,
+    "birthYear": "1964",
     "olKey": "OL609423A",
-    "olUrl": "https://openlibrary.org/authors/OL609423A"
+    "olUrl": "https://openlibrary.org/authors/OL609423A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Sebastian_Mallaby"
   },
   "Stewart Brand": {
     "name": "Stewart Brand",
-    "bio": null,
+    "bio": "Stewart Brand is an American project developer and writer, best known as the co-founder and editor of the Whole Earth Catalog. Other organizations he has founded include the WELL, the Global Business Network, and the Long Now Foundation.",
     "photoUrl": "https://covers.openlibrary.org/a/id/15215001-L.jpg",
     "birthYear": "1938",
     "olKey": "OL69677A",
-    "olUrl": "https://openlibrary.org/authors/OL69677A"
+    "olUrl": "https://openlibrary.org/authors/OL69677A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Stewart_Brand"
   },
   "Mustafa Suleyman": {
     "name": "Mustafa Suleyman",
-    "bio": null,
-    "photoUrl": null,
-    "birthYear": null,
+    "bio": "Mustafa Suleyman is a British artificial intelligence (AI) entrepreneur. He is the CEO of Microsoft AI, and the co-founder and former head of applied AI at DeepMind, an AI company which was acquired by Google. After leaving DeepMind, he co-founded Inflection AI, a machine learning and generative AI company, in 2022.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Mustafa_Suleyman_photo_%28cropped%29.jpg/330px-Mustafa_Suleyman_photo_%28cropped%29.jpg",
+    "birthYear": "1984",
     "olKey": "OL12427989A",
-    "olUrl": "https://openlibrary.org/authors/OL12427989A"
+    "olUrl": "https://openlibrary.org/authors/OL12427989A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Mustafa_Suleyman"
   },
   "Charles Portis": {
     "name": "Charles Portis",
-    "bio": null,
-    "photoUrl": null,
+    "bio": "Charles McColl Portis was an American author best known for his novels Norwood (1966) and the classic Western True Grit (1968). Both Norwood and True Grit were adapted as films, released in 1970 and 1969, respectively. True Grit also inspired a film sequel and a made-for-TV movie sequel.",
+    "photoUrl": "https://upload.wikimedia.org/wikipedia/en/a/a0/Charles_Portis.jpg",
     "birthYear": null,
     "olKey": "OL18901A",
-    "olUrl": "https://openlibrary.org/authors/OL18901A"
+    "olUrl": "https://openlibrary.org/authors/OL18901A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Charles_Portis"
   },
   "Jane Austen": {
     "name": "Jane Austen",
@@ -257,11 +275,12 @@
   },
   "Erik Larson": {
     "name": "Erik Larson",
-    "bio": null,
-    "photoUrl": null,
+    "bio": "Erik Larson is an American journalist and author of mostly historical nonfiction books. His books include Isaac's Storm (1999), The Devil in the White City (2003), In the Garden of Beasts (2011), and Dead Wake (2015). The Devil in the White City won the 2004 Edgar Award in the Best Fact Crime category, among other awards.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Erik_Larson_03B.jpg/330px-Erik_Larson_03B.jpg",
     "birthYear": null,
     "olKey": "OL9967843A",
-    "olUrl": "https://openlibrary.org/authors/OL9967843A"
+    "olUrl": "https://openlibrary.org/authors/OL9967843A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Erik_Larson_(author)"
   },
   "Tom Wolfe": {
     "name": "Tom Wolfe",
@@ -281,35 +300,39 @@
   },
   "Miguel de Cervantes": {
     "name": "Miguel De Cervantes",
-    "bio": null,
-    "photoUrl": null,
+    "bio": "Miguel de Cervantes Saavedra was a Spanish writer widely regarded as the greatest writer in the Spanish language and one of the world's pre-eminent novelists. He is best known for his two-part novel Don Quixote, a work considered to be the first modern novel.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Cervantes_J%C3%A1uregui.jpg/330px-Cervantes_J%C3%A1uregui.jpg",
     "birthYear": null,
     "olKey": "OL15266562A",
-    "olUrl": "https://openlibrary.org/authors/OL15266562A"
+    "olUrl": "https://openlibrary.org/authors/OL15266562A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Miguel_de_Cervantes"
   },
   "Larry McMurtry": {
     "name": "Larry McMurtry",
-    "bio": null,
+    "bio": "Larry Jeff McMurtry was an American novelist, essayist, and screenwriter whose work was predominantly set in either the Old West or contemporary Texas. During a career spanning six decades, he wrote more than thirty novels, numerous essays and memoirs, and approximately fifty screenplays.",
     "photoUrl": "https://covers.openlibrary.org/a/id/15148125-L.jpg",
     "birthYear": "1936",
     "olKey": "OL22012A",
-    "olUrl": "https://openlibrary.org/authors/OL22012A"
+    "olUrl": "https://openlibrary.org/authors/OL22012A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Larry_McMurtry"
   },
   "Dan Jones": {
     "name": "Dan Jones",
     "bio": "British historian and journalist",
-    "photoUrl": null,
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Dan_Jones%2C_Waterstones%2C_Piccadilly%2C_London%2C_4_December_2025.jpg/330px-Dan_Jones%2C_Waterstones%2C_Piccadilly%2C_London%2C_4_December_2025.jpg",
     "birthYear": "1981",
     "olKey": "OL7163768A",
-    "olUrl": "https://openlibrary.org/authors/OL7163768A"
+    "olUrl": "https://openlibrary.org/authors/OL7163768A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Dan_Jones_(writer)"
   },
   "Jesmyn Ward": {
     "name": "Jesmyn Ward",
-    "bio": null,
-    "photoUrl": null,
+    "bio": "Jesmyn Ward is an American novelist and a professor of English at Tulane University, where she holds the Andrew W. Mellon Professorship in the Humanities. She won the 2011 National Book Award for Fiction for her second novel Salvage the Bones, a story about familial love and community in facing Hurricane Katrina.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Jesmyn_Ward.jpeg/330px-Jesmyn_Ward.jpeg",
     "birthYear": "1977",
     "olKey": "OL5148378A",
-    "olUrl": "https://openlibrary.org/authors/OL5148378A"
+    "olUrl": "https://openlibrary.org/authors/OL5148378A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Jesmyn_Ward"
   },
   "Kaveh Akbar": {
     "name": "Kaveh Akbar",
@@ -329,11 +352,12 @@
   },
   "Hampton Sides": {
     "name": "Hampton Sides",
-    "bio": null,
-    "photoUrl": null,
+    "bio": "Wade Hampton Sides is an American historian, author and journalist. He is the author of Hellhound on His Trail, Ghost Soldiers, Blood and Thunder, On Desperate Ground, and other bestselling works of narrative history and literary non-fiction.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/NBF2024-hampton-sides.jpg/330px-NBF2024-hampton-sides.jpg",
     "birthYear": null,
     "olKey": "OL834226A",
-    "olUrl": "https://openlibrary.org/authors/OL834226A"
+    "olUrl": "https://openlibrary.org/authors/OL834226A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Hampton_Sides"
   },
   "Camille Peri": {
     "name": "Camille Peri",
@@ -361,11 +385,12 @@
   },
   "Richard Cockett": {
     "name": "Richard Cockett",
-    "bio": null,
+    "bio": "Richard Cockett is a British historian, journalist and author.",
     "photoUrl": null,
-    "birthYear": null,
+    "birthYear": "1961",
     "olKey": "OL508779A",
-    "olUrl": "https://openlibrary.org/authors/OL508779A"
+    "olUrl": "https://openlibrary.org/authors/OL508779A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Richard_Cockett"
   },
   "Salman Rushdie": {
     "name": "Salman Rushdie",
@@ -377,19 +402,21 @@
   },
   "Evelyn Waugh": {
     "name": "Evelyn Waugh",
-    "bio": null,
+    "bio": "Arthur Evelyn St. John Waugh was an English writer of novels, biographies, and travel books; he was also a prolific journalist and book reviewer. His most famous works include the early satires Decline and Fall (1928) and A Handful of Dust (1934), the novel Brideshead Revisited (1945), and the Second World War trilogy Sword of Honour…",
     "photoUrl": "https://covers.openlibrary.org/a/id/15108230-L.jpg",
     "birthYear": "1903",
     "olKey": "OL1391432A",
-    "olUrl": "https://openlibrary.org/authors/OL1391432A"
+    "olUrl": "https://openlibrary.org/authors/OL1391432A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Evelyn_Waugh"
   },
   "Annaka Harris": {
     "name": "Annaka Harris",
-    "bio": null,
+    "bio": "Annaka Harris is an American writer. Her work touches on neuroscience, meditation, philosophy of mind and consciousness. She is the author of the New York Times bestseller Conscious: A Brief Guide to the Fundamental Mystery of the Mind (2019) and the children's book I Wonder (2013).",
     "photoUrl": null,
     "birthYear": null,
     "olKey": "OL7416672A",
-    "olUrl": "https://openlibrary.org/authors/OL7416672A"
+    "olUrl": "https://openlibrary.org/authors/OL7416672A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Annaka_Harris"
   },
   "Stephen Chbosky": {
     "name": "Stephen Chbosky",
@@ -401,19 +428,21 @@
   },
   "Lev Grossman": {
     "name": "Lev Grossman",
-    "bio": null,
-    "photoUrl": null,
-    "birthYear": null,
+    "bio": "Lev Grossman is an American novelist and journalist who wrote the Magicians trilogy: The Magicians (2009), The Magician King (2011), and The Magician's Land (2014). He was the book critic and lead technology writer at Time magazine from 2002 to 2016.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Lev_grossman_2011.jpg/330px-Lev_grossman_2011.jpg",
+    "birthYear": "1969",
     "olKey": "OL391079A",
-    "olUrl": "https://openlibrary.org/authors/OL391079A"
+    "olUrl": "https://openlibrary.org/authors/OL391079A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Lev_Grossman"
   },
   "Doris Kearns Goodwin": {
     "name": "Doris Kearns Goodwin",
-    "bio": null,
-    "photoUrl": null,
-    "birthYear": null,
+    "bio": "Doris Helen Kearns Goodwin is an American biographer, historian, former sports journalist, and political commentator. She has written biographies of numerous U.S. presidents. Goodwin's book No Ordinary Time: Franklin and Eleanor Roosevelt: The Home Front in World War II won the Pulitzer Prize for History in 1995.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/NBF2024-doris-kearns-goodwin.jpg/330px-NBF2024-doris-kearns-goodwin.jpg",
+    "birthYear": "1943",
     "olKey": "OL9310463A",
-    "olUrl": "https://openlibrary.org/authors/OL9310463A"
+    "olUrl": "https://openlibrary.org/authors/OL9310463A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Doris_Kearns_Goodwin"
   },
   "Philip Roth": {
     "name": "Philip Roth",
@@ -433,11 +462,12 @@
   },
   "Percival Everett": {
     "name": "Percival Everett",
-    "bio": null,
-    "photoUrl": null,
-    "birthYear": null,
+    "bio": "Percival Leonard Everett II is an American author and Distinguished Professor of English at the University of Southern California. He has described himself as \"pathologically ironic\" and has explored numerous genres such as western fiction, mysteries, thrillers, satire and philosophical fiction.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Percival_Everett%2C_author%2C_at_the_2024_National_Book_Awards_finalist_reading_2_%28cropped%29.jpg/330px-Percival_Everett%2C_author%2C_at_the_2024_National_Book_Awards_finalist_reading_2_%28cropped%29.jpg",
+    "birthYear": "1956",
     "olKey": "OL16028469A",
-    "olUrl": "https://openlibrary.org/authors/OL16028469A"
+    "olUrl": "https://openlibrary.org/authors/OL16028469A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Percival_Everett"
   },
   "Allison Pugh": {
     "name": "Allison J. Pugh",
@@ -449,11 +479,12 @@
   },
   "Jack Carr": {
     "name": "Jack Carr",
-    "bio": null,
+    "bio": "George Petersen, better known by his pen name Jack Carr, is an American novelist, screenwriter, producer, podcaster, and former Navy SEAL sniper. He is the #1 New York Times bestselling author of the James Reece series. His books now include non-fiction with the release of Targeted: Beirut and a new co-written thriller series with M.P.",
     "photoUrl": "https://covers.openlibrary.org/a/id/14839966-L.jpg",
-    "birthYear": null,
+    "birthYear": "1975",
     "olKey": "OL1706955A",
-    "olUrl": "https://openlibrary.org/authors/OL1706955A"
+    "olUrl": "https://openlibrary.org/authors/OL1706955A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Jack_Carr_(writer)"
   },
   "J.R.R. Tolkien": {
     "name": "J.R.R. Tolkien",
@@ -465,19 +496,21 @@
   },
   "Robert Ludlum": {
     "name": "Robert Ludlum",
-    "bio": null,
-    "photoUrl": null,
+    "bio": "Robert Ludlum was an American author of 27 thriller novels, best known as the creator of Jason Bourne from the original The Bourne Trilogy series. The number of copies of his books in print is estimated between 300 million and 500 million. They have been published in 33 languages and 40 countries.",
+    "photoUrl": "https://upload.wikimedia.org/wikipedia/en/a/a2/Robert_Ludlum_%281927-2001%29.jpg",
     "birthYear": null,
     "olKey": "OL13591455A",
-    "olUrl": "https://openlibrary.org/authors/OL13591455A"
+    "olUrl": "https://openlibrary.org/authors/OL13591455A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Robert_Ludlum"
   },
   "Mo Gawdat": {
     "name": "Mo Gawdat",
-    "bio": null,
-    "photoUrl": null,
-    "birthYear": null,
+    "bio": "Mohammad Gawdat is an Egyptian author and former technology executive. He previously served as chief business officer for Google X and is the author of the books Solve for Happy and Scary Smart.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Mo_Gawdat_2022.png/330px-Mo_Gawdat_2022.png",
+    "birthYear": "1967",
     "olKey": "OL7613105A",
-    "olUrl": "https://openlibrary.org/authors/OL7613105A"
+    "olUrl": "https://openlibrary.org/authors/OL7613105A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Mo_Gawdat"
   },
   "Michael Chabon": {
     "name": "Michael Chabon",
@@ -497,19 +530,21 @@
   },
   "David Quammen": {
     "name": "David Quammen",
-    "bio": null,
+    "bio": "David Quammen is an American writer focusing on science, nature, and travel. He is the author of fifteen books. Quammen's articles have appeared in Outside, National Geographic, Harper's Magazine, Rolling Stone, The New York Times Book Review, The New Yorker, and other periodicals. He is also a science communicator.",
     "photoUrl": "https://covers.openlibrary.org/a/id/13156115-L.jpg",
     "birthYear": "1948",
     "olKey": "OL394487A",
-    "olUrl": "https://openlibrary.org/authors/OL394487A"
+    "olUrl": "https://openlibrary.org/authors/OL394487A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/David_Quammen"
   },
   "Mary Beard": {
     "name": "Mary Beard",
     "bio": "Winifred Mary Beard was born on 1 January 1955 in Much Wenlock, Shropshire, the only child of architect Roy Whitlock Beard and junior school headmistress Joyce Emily Beard",
-    "photoUrl": null,
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Mary_Beard_UC3M_2017_%28cropped%29.JPG/330px-Mary_Beard_UC3M_2017_%28cropped%29.JPG",
     "birthYear": "1955",
     "olKey": "OL39017A",
-    "olUrl": "https://openlibrary.org/authors/OL39017A"
+    "olUrl": "https://openlibrary.org/authors/OL39017A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Mary_Beard"
   },
   "Andy Weir": {
     "name": "Andy Weir",
@@ -521,19 +556,21 @@
   },
   "Michael Finkel": {
     "name": "Michael Finkel",
-    "bio": null,
+    "bio": "Michael Finkel is a journalist and memoirist, who has written non-fiction books about criminals and marginals.",
     "photoUrl": null,
     "birthYear": null,
     "olKey": "OL1394530A",
-    "olUrl": "https://openlibrary.org/authors/OL1394530A"
+    "olUrl": "https://openlibrary.org/authors/OL1394530A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Michael_Finkel"
   },
   "Kevin Barry": {
     "name": "Kevin Barry",
-    "bio": null,
-    "photoUrl": null,
+    "bio": "Kevin Barry is an Irish writer. He is the author of three collections of short stories and four novels. City of Bohane (2011) was the winner of the 2013 International Dublin Literary Award, the world's most valuable annual literary fiction prize for books published in English.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Kevin_Barry%2C_November_2024.jpg/330px-Kevin_Barry%2C_November_2024.jpg",
     "birthYear": null,
     "olKey": "OL5518783A",
-    "olUrl": "https://openlibrary.org/authors/OL5518783A"
+    "olUrl": "https://openlibrary.org/authors/OL5518783A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Kevin_Barry_(writer)"
   },
   "Annalee Newitz": {
     "name": "Annalee Newitz",
@@ -561,27 +598,30 @@
   },
   "Jeff Tweedy": {
     "name": "Jeff Tweedy",
-    "bio": null,
-    "photoUrl": null,
-    "birthYear": null,
+    "bio": "Jeffrey Scot Tweedy is an American musician, author, and record producer, best known as the lead vocalist and guitarist of the band Wilco. Tweedy, originally from Belleville, Illinois, began his music career in high school with his band The Plebes along with Jay Farrar, also in the band.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Jeff_Tweedy_20120122-00075_%2833423676505%29.jpg/330px-Jeff_Tweedy_20120122-00075_%2833423676505%29.jpg",
+    "birthYear": "1967",
     "olKey": "OL7944181A",
-    "olUrl": "https://openlibrary.org/authors/OL7944181A"
+    "olUrl": "https://openlibrary.org/authors/OL7944181A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Jeff_Tweedy"
   },
   "Johnny Marr": {
     "name": "Johnny Marr",
-    "bio": null,
-    "photoUrl": null,
-    "birthYear": null,
+    "bio": "John Martin Marr is an English-born Irish musician, singer and songwriter. He first achieved fame as the guitarist and co-songwriter of the Smiths, who were active from 1982 to 1987. He has since performed with numerous other bands and embarked on a solo career.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/SuedeAudleyEnd010824_%2835_of_122%29_%2853898504675%29_%28cropped%29.jpg/330px-SuedeAudleyEnd010824_%2835_of_122%29_%2853898504675%29_%28cropped%29.jpg",
+    "birthYear": "1963",
     "olKey": "OL2926094A",
-    "olUrl": "https://openlibrary.org/authors/OL2926094A"
+    "olUrl": "https://openlibrary.org/authors/OL2926094A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Johnny_Marr"
   },
   "Larry Tye": {
     "name": "Larry Tye",
-    "bio": null,
-    "photoUrl": null,
+    "bio": "Larry Tye is an American journalist and non-fiction author, known for his biographies of notable Americans including Edward Bernays (1999), Satchel Paige (2009), Robert F. Kennedy (2016) and Joseph McCarthy (2020).",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Tyephoto.jpg/330px-Tyephoto.jpg",
     "birthYear": null,
     "olKey": "OL401601A",
-    "olUrl": "https://openlibrary.org/authors/OL401601A"
+    "olUrl": "https://openlibrary.org/authors/OL401601A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Larry_Tye"
   },
   "Ernest Hemingway": {
     "name": "Ernest Hemingway",
@@ -617,19 +657,21 @@
   },
   "Ilyon Woo": {
     "name": "Ilyon Woo",
-    "bio": null,
-    "photoUrl": null,
+    "bio": "Ilyon Woo is an American author of Korean descent. She won the 2024 Pulitzer Prize for Biography.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Ilyon_Woo_on_The_Pursuit_of_History.jpg/330px-Ilyon_Woo_on_The_Pursuit_of_History.jpg",
     "birthYear": null,
     "olKey": "OL7028150A",
-    "olUrl": "https://openlibrary.org/authors/OL7028150A"
+    "olUrl": "https://openlibrary.org/authors/OL7028150A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Ilyon_Woo"
   },
   "Sarah Bakewell": {
     "name": "Sarah Bakewell",
-    "bio": null,
-    "photoUrl": null,
+    "bio": "Sarah Bakewell is a British author and professor. She lives in London. She received the Windham–Campbell Literature Prize in Non-Fiction.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Sarah_Bakewell_NBCC_2011_Shankbone_%28cropped%29.jpg/330px-Sarah_Bakewell_NBCC_2011_Shankbone_%28cropped%29.jpg",
     "birthYear": "1963",
     "olKey": "OL1469137A",
-    "olUrl": "https://openlibrary.org/authors/OL1469137A"
+    "olUrl": "https://openlibrary.org/authors/OL1469137A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Sarah_Bakewell"
   },
   "Bertrand Russell": {
     "name": "Bertrand Russell",
@@ -641,43 +683,48 @@
   },
   "Rebecca Struthers": {
     "name": "Rebecca Struthers",
-    "bio": null,
+    "bio": "Rebecca Struthers is an English watchmaker, historian, author, engineer, and gemmologist. She works with her husband, Craig, who is a master watchmaker. She won the Heritage Crafts award in 2021, presented by King Charles III. She is the only practising watchmaker in the United Kingdom with a PhD in horology.",
     "photoUrl": "https://covers.openlibrary.org/a/id/15098312-L.jpg",
     "birthYear": null,
     "olKey": "OL10791293A",
-    "olUrl": "https://openlibrary.org/authors/OL10791293A"
+    "olUrl": "https://openlibrary.org/authors/OL10791293A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Rebecca_Struthers"
   },
   "Charlotte Brontë": {
     "name": "Charlotte Brontë",
-    "bio": null,
-    "photoUrl": null,
+    "bio": "Charlotte Nicholls, commonly known by her maiden name Charlotte Brontë, was an English novelist and poet, and was the elder sister of Emily, Anne and Branwell Brontë. She is best known for her novel Jane Eyre, which was first published under the pseudonym Currer Bell.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Charlotte_Bront%C3%AB_by_Patrick_Branwell_Bront%C3%AB_restored.jpg/330px-Charlotte_Bront%C3%AB_by_Patrick_Branwell_Bront%C3%AB_restored.jpg",
     "birthYear": null,
     "olKey": "OL16461381A",
-    "olUrl": "https://openlibrary.org/authors/OL16461381A"
+    "olUrl": "https://openlibrary.org/authors/OL16461381A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Charlotte_Bront%C3%AB"
   },
   "Kara Swisher": {
     "name": "Kara Swisher",
     "bio": "American journalist who has covered the business of the internet since 1994.",
-    "photoUrl": null,
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Kara_Swisher_crop.jpg/330px-Kara_Swisher_crop.jpg",
     "birthYear": "1962",
     "olKey": "OL401194A",
-    "olUrl": "https://openlibrary.org/authors/OL401194A"
+    "olUrl": "https://openlibrary.org/authors/OL401194A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Kara_Swisher"
   },
   "Dava Sobel": {
     "name": "Dava Sobel",
-    "bio": null,
+    "bio": "Dava Sobel is an American writer of popular expositions of scientific topics. Her books include Longitude, about English clockmaker John Harrison; Galileo's Daughter, about Galileo's daughter Maria Celeste; and The Glass Universe: How the Ladies of the Harvard Observatory Took the Measure of the Stars about the Harvard Computers.",
     "photoUrl": "https://covers.openlibrary.org/a/id/7280182-L.jpg",
     "birthYear": null,
     "olKey": "OL225521A",
-    "olUrl": "https://openlibrary.org/authors/OL225521A"
+    "olUrl": "https://openlibrary.org/authors/OL225521A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Dava_Sobel"
   },
   "Chris Kyle": {
     "name": "Chris Kyle",
-    "bio": null,
-    "photoUrl": null,
+    "bio": "Christopher Scott Kyle was a United States Navy SEAL sniper and author. Kyle served four tours in the Iraq War. With a claim of 160 confirmed kills in combat, he is one of the most prolific snipers in military history.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Chris_Kyle_January_2012.jpg/330px-Chris_Kyle_January_2012.jpg",
     "birthYear": null,
     "olKey": "OL7442689A",
-    "olUrl": "https://openlibrary.org/authors/OL7442689A"
+    "olUrl": "https://openlibrary.org/authors/OL7442689A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Chris_Kyle"
   },
   "Gary Paulsen": {
     "name": "Gary Paulsen",
@@ -697,43 +744,48 @@
   },
   "Emily Brontë": {
     "name": "Emily Brontë",
-    "bio": null,
-    "photoUrl": null,
+    "bio": "Emily Jane Brontë was an English writer best known for her 1847 novel Wuthering Heights. She also co-authored a book of poetry with her sisters Charlotte and Anne entitled Poems by Currer, Ellis, and Acton Bell.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Emily_Bront%C3%AB_by_Patrick_Branwell_Bront%C3%AB_restored.jpg/330px-Emily_Bront%C3%AB_by_Patrick_Branwell_Bront%C3%AB_restored.jpg",
     "birthYear": "1818",
     "olKey": "OL15108810A",
-    "olUrl": "https://openlibrary.org/authors/OL15108810A"
+    "olUrl": "https://openlibrary.org/authors/OL15108810A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Emily_Bront%C3%AB"
   },
   "Michael Spitzer": {
     "name": "Michael Spitzer",
-    "bio": null,
+    "bio": "Michael Spitzer is a British musicologist and academic.",
     "photoUrl": null,
     "birthYear": null,
     "olKey": "OL5209610A",
-    "olUrl": "https://openlibrary.org/authors/OL5209610A"
+    "olUrl": "https://openlibrary.org/authors/OL5209610A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Michael_Spitzer"
   },
   "Fareed Zakaria": {
     "name": "Fareed Zakaria",
-    "bio": null,
-    "photoUrl": null,
-    "birthYear": null,
+    "bio": "Fareed Rafiq Zakaria is an Indian-born American journalist, political commentator, and author. He is the host of CNN's Fareed Zakaria GPS and writes a weekly column for The Washington Post. He has been a columnist for Newsweek, editor of Newsweek International, and an editor at large of Time.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Fareed_Zakaria%2C_Peabody_Awards_%282012%29_%28cropped%29.jpg/330px-Fareed_Zakaria%2C_Peabody_Awards_%282012%29_%28cropped%29.jpg",
+    "birthYear": "1964",
     "olKey": "OL396765A",
-    "olUrl": "https://openlibrary.org/authors/OL396765A"
+    "olUrl": "https://openlibrary.org/authors/OL396765A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Fareed_Zakaria"
   },
   "Steve Brusatte": {
     "name": "Steve Brusatte",
-    "bio": null,
-    "photoUrl": null,
-    "birthYear": null,
+    "bio": "Stephen Louis Brusatte FRSE is an American evolutionary biologist and science popularizer who specializes in the anatomy and evolution of dinosaurs. He was educated at the University of Chicago for his Bachelor's degree, at the University of Bristol for his Master's of Science on a Marshall Scholarship, and finally at the Columbia…",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Stephen_Brusatte.tif/lossy-page1-330px-Stephen_Brusatte.tif.jpg",
+    "birthYear": "1984",
     "olKey": "OL7329857A",
-    "olUrl": "https://openlibrary.org/authors/OL7329857A"
+    "olUrl": "https://openlibrary.org/authors/OL7329857A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Stephen_L._Brusatte"
   },
   "Sy Montgomery": {
     "name": "Sy Montgomery",
-    "bio": null,
+    "bio": "Sy Montgomery is an American naturalist, author, and scriptwriter who writes for children as well as adults.",
     "photoUrl": null,
-    "birthYear": null,
+    "birthYear": "1958",
     "olKey": "OL218131A",
-    "olUrl": "https://openlibrary.org/authors/OL218131A"
+    "olUrl": "https://openlibrary.org/authors/OL218131A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Sy_Montgomery"
   },
   "Suzanne Collins": {
     "name": "Suzanne Collins",
@@ -753,11 +805,12 @@
   },
   "Tim Mackintosh-Smith": {
     "name": "Tim Mackintosh-Smith",
-    "bio": null,
+    "bio": "Tim Mackintosh-Smith is a British Arabist, writer, traveller, lecturer and translator. He has written numerous books on the Middle East, won several awards and has presented a major BBC television series.",
     "photoUrl": null,
     "birthYear": null,
     "olKey": "OL7393814A",
-    "olUrl": "https://openlibrary.org/authors/OL7393814A"
+    "olUrl": "https://openlibrary.org/authors/OL7393814A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Tim_Mackintosh-Smith"
   },
   "Jonathan Haidt": {
     "name": "Jonathan Haidt",
@@ -770,18 +823,20 @@
   "Kai Bird and Martin J. Sherwin": {
     "name": "Kai Bird",
     "bio": "American author and columnist, best known for his works on the atomic bombings of Hiroshima and Nagasaki, United States-Middle East political relations, and his biographies of political figures.",
-    "photoUrl": null,
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Kai_Bird_with_Oppenheimer.jpg/330px-Kai_Bird_with_Oppenheimer.jpg",
     "birthYear": "1951",
     "olKey": "OL228106A",
-    "olUrl": "https://openlibrary.org/authors/OL228106A"
+    "olUrl": "https://openlibrary.org/authors/OL228106A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Kai_Bird"
   },
   "Ivy Ross and Susan Magsamen": {
     "name": "Ivy Ross",
-    "bio": null,
-    "photoUrl": null,
+    "bio": "Ivy Ross is an American business executive, designer, and the Chief Design Officer for Consumer Devices at Google. She has worked at Google since May 2014; prior to being appointed Chief Design Officer, she led the Google Glass team at Google X.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/IvyRoss2014.jpg/330px-IvyRoss2014.jpg",
     "birthYear": null,
     "olKey": "OL8151877A",
-    "olUrl": "https://openlibrary.org/authors/OL8151877A"
+    "olUrl": "https://openlibrary.org/authors/OL8151877A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Ivy_Ross"
   },
   "Isak Dinesen": {
     "name": "Isak Dinesen",
@@ -801,19 +856,21 @@
   },
   "C.J. Chivers": {
     "name": "C.J. Chivers",
-    "bio": null,
-    "photoUrl": null,
-    "birthYear": null,
+    "bio": "Christopher John Chivers is an American journalist and author best known for his work with The New York Times and Esquire magazine. As of 2017 he is assigned to The New York Times Magazine and the newspaper's Investigations Desk as a long-form writer and investigative reporter.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/CJChivers.jpg/330px-CJChivers.jpg",
+    "birthYear": "1964",
     "olKey": "OL6830124A",
-    "olUrl": "https://openlibrary.org/authors/OL6830124A"
+    "olUrl": "https://openlibrary.org/authors/OL6830124A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/C._J._Chivers"
   },
   "Tom Clancy": {
     "name": "Tom Clancy",
-    "bio": null,
-    "photoUrl": null,
+    "bio": "Thomas Leo Clancy Jr. was an American writer. He was best known for his techno-thrillers, which feature technical details in espionage and military science settings. Originally an insurance agent, Clancy published his first novel, The Hunt for Red October, in 1984. Eighteen novels followed between 1986 and 2013.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Tom_Clancy_at_Burns_Library_cropped.jpg/330px-Tom_Clancy_at_Burns_Library_cropped.jpg",
     "birthYear": null,
     "olKey": "OL3127777A",
-    "olUrl": "https://openlibrary.org/authors/OL3127777A"
+    "olUrl": "https://openlibrary.org/authors/OL3127777A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Tom_Clancy"
   },
   "Joseph Campbell": {
     "name": "Joseph Campbell",
@@ -849,11 +906,12 @@
   },
   "Yuval Noah Harari": {
     "name": "Yuval Noah Harari",
-    "bio": null,
+    "bio": "Yuval Noah Harari is an Israeli medievalist, military historian, public intellectual, and popular science writer. He is a professor of history at the Hebrew University of Jerusalem. His first bestselling book, Sapiens: A Brief History of Humankind (2011) is based on his lectures to an undergraduate world history class.",
     "photoUrl": "https://covers.openlibrary.org/a/id/7914208-L.jpg",
     "birthYear": "1976",
     "olKey": "OL3778242A",
-    "olUrl": "https://openlibrary.org/authors/OL3778242A"
+    "olUrl": "https://openlibrary.org/authors/OL3778242A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Yuval_Noah_Harari"
   },
   "Ray Bradbury": {
     "name": "Ray Bradbury",
@@ -905,19 +963,21 @@
   },
   "Steven Rinella": {
     "name": "Steven Rinella",
-    "bio": null,
+    "bio": "Steven Rinella is an American outdoorsman, conservationist, writer, and television personality known for translating the hunting and fishing lifestyle to a wide variety of audiences.",
     "photoUrl": "https://covers.openlibrary.org/a/id/15247416-L.jpg",
     "birthYear": null,
     "olKey": "OL1436909A",
-    "olUrl": "https://openlibrary.org/authors/OL1436909A"
+    "olUrl": "https://openlibrary.org/authors/OL1436909A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Steven_Rinella"
   },
   "Carlo Rovelli": {
     "name": "Carlo Rovelli",
-    "bio": null,
+    "bio": "Carlo Rovelli is an Italian theoretical physicist and writer who has worked in Italy, the United States, France, and Canada. He is currently Emeritus Professor at the Centre de Physique Théorique of Marseille in France, a Distinguished Visiting Research Chair at the Perimeter Institute, core member of the Rotman Institute of Philosophy…",
     "photoUrl": "https://covers.openlibrary.org/a/id/7448532-L.jpg",
     "birthYear": "1956",
     "olKey": "OL5465670A",
-    "olUrl": "https://openlibrary.org/authors/OL5465670A"
+    "olUrl": "https://openlibrary.org/authors/OL5465670A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Carlo_Rovelli"
   },
   "Ursula K. Le Guin": {
     "name": "Ursula K. Le Guin",
@@ -945,11 +1005,12 @@
   },
   "Álvaro Enrigue": {
     "name": "Álvaro Enrigue",
-    "bio": null,
+    "bio": "Álvaro Enrigue is a Mexican novelist, short-story writer, essayist, and academic. He is the author of six novels, three books of short stories, and one book of essays.",
     "photoUrl": "https://covers.openlibrary.org/a/id/15226539-L.jpg",
     "birthYear": "1969",
     "olKey": "OL272541A",
-    "olUrl": "https://openlibrary.org/authors/OL272541A"
+    "olUrl": "https://openlibrary.org/authors/OL272541A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/%C3%81lvaro_Enrigue"
   },
   "Brené Brown": {
     "name": "Brené Brown",
@@ -969,11 +1030,12 @@
   },
   "Jan Swafford": {
     "name": "Jan Swafford",
-    "bio": null,
+    "bio": "Jan Swafford is an American author and composer. He earned his Bachelor of Arts magna cum laude from Harvard College and his M.M.A. and D.M.A. from the Yale School of Music. His teachers included Earl Kim at Harvard, Jacob Druckman at Yale, and Betsy Jolas at Tanglewood.",
     "photoUrl": null,
-    "birthYear": null,
+    "birthYear": "1946",
     "olKey": "OL394571A",
-    "olUrl": "https://openlibrary.org/authors/OL394571A"
+    "olUrl": "https://openlibrary.org/authors/OL394571A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Jan_Swafford"
   },
   "Viktor Frankl": {
     "name": "Viktor Emil Frankl",
@@ -1042,58 +1104,65 @@
   "Miles Davis": {
     "name": "Miles Davis",
     "bio": "Highly influential jazz trumpeter, bandleader, composer and innovator.",
-    "photoUrl": null,
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Miles_Davis_by_Palumbo_cropped.jpg/330px-Miles_Davis_by_Palumbo_cropped.jpg",
     "birthYear": "1926",
     "olKey": "OL4359245A",
-    "olUrl": "https://openlibrary.org/authors/OL4359245A"
+    "olUrl": "https://openlibrary.org/authors/OL4359245A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Miles_Davis"
   },
   "Marjorie Ingall and Susan McCarthy": {
     "name": "Marjorie Ingall",
-    "bio": null,
+    "bio": "Marjorie Ingall is an American writer of non-fiction. Her work has focused on topics including parenting, Jewish culture, women's health, and humor.",
     "photoUrl": null,
     "birthYear": null,
     "olKey": "OL536387A",
-    "olUrl": "https://openlibrary.org/authors/OL536387A"
+    "olUrl": "https://openlibrary.org/authors/OL536387A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Marjorie_Ingall"
   },
   "Gary Marcus": {
     "name": "Gary Marcus",
-    "bio": null,
-    "photoUrl": null,
-    "birthYear": null,
+    "bio": "Gary Fred Marcus is an American psychologist, cognitive scientist, and author, known for his research on the intersection of cognitive psychology, neuroscience, and artificial intelligence (AI).",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Gary_Marcus_at_Web_Summit_2022.jpeg/330px-Gary_Marcus_at_Web_Summit_2022.jpeg",
+    "birthYear": "1970",
     "olKey": "OL3525849A",
-    "olUrl": "https://openlibrary.org/authors/OL3525849A"
+    "olUrl": "https://openlibrary.org/authors/OL3525849A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Gary_Marcus"
   },
   "Stuart Russell": {
     "name": "Stuart Russell",
-    "bio": null,
-    "photoUrl": null,
+    "bio": "Stephen Russell Davies, known professionally as Russell T Davies, is a Welsh screenwriter and television producer. He is best known for being the original showrunner and head writer of the revival of the BBC sci-fi series Doctor Who, from 2005 to 2010 and 2023 to 2025.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Portrait_of_Russell_T._Davies%2C_2025.jpg/330px-Portrait_of_Russell_T._Davies%2C_2025.jpg",
     "birthYear": "1949",
     "olKey": "OL12000200A",
-    "olUrl": "https://openlibrary.org/authors/OL12000200A"
+    "olUrl": "https://openlibrary.org/authors/OL12000200A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Russell_T_Davies"
   },
   "Richard Wright": {
     "name": "Richard Wright",
-    "bio": null,
+    "bio": "Richard Nathaniel Wright was an American author of novels, short stories, poems, and non-fiction. Much of his literature concerns racial themes, especially related to the plight of African Americans during the late 19th to mid 20th centuries suffering discrimination and violence.",
     "photoUrl": "https://covers.openlibrary.org/a/id/7277121-L.jpg",
     "birthYear": "1908",
     "olKey": "OL33621A",
-    "olUrl": "https://openlibrary.org/authors/OL33621A"
+    "olUrl": "https://openlibrary.org/authors/OL33621A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Richard_Wright_(author)"
   },
   "Bram Stoker": {
     "name": "Bram Stoker",
-    "bio": null,
+    "bio": "Abraham Stoker was an Irish writer, barrister, literary critic, and theatre manager. He was the author of the Gothic horror novel Dracula (1897) and the creator of the fictional character Count Dracula. The work and its antagonist are regarded as milestones in the fields of Gothic and vampire literature.",
     "photoUrl": "https://covers.openlibrary.org/a/id/6209517-L.jpg",
     "birthYear": "1847",
     "olKey": "OL31727A",
-    "olUrl": "https://openlibrary.org/authors/OL31727A"
+    "olUrl": "https://openlibrary.org/authors/OL31727A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Bram_Stoker"
   },
   "Barry Katz": {
     "name": "Barry Katz",
-    "bio": null,
-    "photoUrl": null,
+    "bio": "Barry Katz is an American television producer, film producer and talent manager. He was the owner and founder of the Boston Comedy Club in New York City and helped launch the careers of many successful comedians, including Bill Burr, Dane Cook, Louis C.K., Kevin Brennan, Bert Kreischer, Wanda Sykes, Dave Chappelle, Whitney Cummings, as…",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Headsht.png/330px-Headsht.png",
     "birthYear": null,
     "olKey": "OL6935036A",
-    "olUrl": "https://openlibrary.org/authors/OL6935036A"
+    "olUrl": "https://openlibrary.org/authors/OL6935036A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Barry_Katz"
   },
   "Neil deGrasse Tyson": {
     "name": "Neil deGrasse Tyson",
@@ -1129,19 +1198,21 @@
   },
   "Gretchen Rubin": {
     "name": "Gretchen Rubin",
-    "bio": null,
-    "photoUrl": null,
-    "birthYear": null,
+    "bio": "Gretchen Craft Rubin is an American author, blogger and speaker.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/9.21.14GretchenRubinByLuigiNovi1.jpg/330px-9.21.14GretchenRubinByLuigiNovi1.jpg",
+    "birthYear": "1965",
     "olKey": "OL2747599A",
-    "olUrl": "https://openlibrary.org/authors/OL2747599A"
+    "olUrl": "https://openlibrary.org/authors/OL2747599A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Gretchen_Rubin"
   },
   "Gary Marcus and Ernest Davis": {
     "name": "Gary Marcus",
-    "bio": null,
-    "photoUrl": null,
-    "birthYear": null,
+    "bio": "Gary Fred Marcus is an American psychologist, cognitive scientist, and author, known for his research on the intersection of cognitive psychology, neuroscience, and artificial intelligence (AI).",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Gary_Marcus_at_Web_Summit_2022.jpeg/330px-Gary_Marcus_at_Web_Summit_2022.jpeg",
+    "birthYear": "1970",
     "olKey": "OL3525849A",
-    "olUrl": "https://openlibrary.org/authors/OL3525849A"
+    "olUrl": "https://openlibrary.org/authors/OL3525849A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Gary_Marcus"
   },
   "Ted Chiang": {
     "name": "Ted Chiang",
@@ -1161,19 +1232,21 @@
   },
   "Ed Catmull": {
     "name": "Ed Catmull",
-    "bio": null,
-    "photoUrl": null,
-    "birthYear": null,
+    "bio": "Edwin Earl Catmull is an American computer scientist and animator who is the co-founder of Pixar and was the president of Walt Disney Animation Studios. He has been recognized for his contributions to 3D computer graphics, including the 2019 ACM Turing Award.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Ed_Catmull_at_Web_Summit_2015_%28cropped%29.jpg/330px-Ed_Catmull_at_Web_Summit_2015_%28cropped%29.jpg",
+    "birthYear": "1945",
     "olKey": "OL7231394A",
-    "olUrl": "https://openlibrary.org/authors/OL7231394A"
+    "olUrl": "https://openlibrary.org/authors/OL7231394A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Edwin_Catmull"
   },
   "Herbie Hancock": {
     "name": "Herbie Hancock",
-    "bio": null,
-    "photoUrl": null,
-    "birthYear": null,
+    "bio": "Herbert Jeffrey Hancock is an American jazz musician, bandleader, and composer. He started his career with trumpeter Donald Byrd's group. Hancock soon joined the Miles Davis Quintet, where he helped to redefine the role of a jazz rhythm section and was one of the primary architects of the post-bop sound.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Herbie_Hancock_2023.jpg/330px-Herbie_Hancock_2023.jpg",
+    "birthYear": "1940",
     "olKey": "OL2786186A",
-    "olUrl": "https://openlibrary.org/authors/OL2786186A"
+    "olUrl": "https://openlibrary.org/authors/OL2786186A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Herbie_Hancock"
   },
   "Yaa Gyasi": {
     "name": "Yaa Gyasi",
@@ -1193,11 +1266,12 @@
   },
   "Rita Mae Brown": {
     "name": "Rita Mae Brown",
-    "bio": null,
+    "bio": "Rita Mae Brown is an American feminist writer, best known for her coming-of-age autobiographical novel, Rubyfruit Jungle. Brown was active in a number of civil rights campaigns and criticized the marginalization of lesbians within feminist groups.",
     "photoUrl": "https://covers.openlibrary.org/a/id/15123676-L.jpg",
     "birthYear": "1944",
     "olKey": "OL26602A",
-    "olUrl": "https://openlibrary.org/authors/OL26602A"
+    "olUrl": "https://openlibrary.org/authors/OL26602A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Rita_Mae_Brown"
   },
   "Toni Morrison": {
     "name": "Toni Morrison",
@@ -1209,19 +1283,21 @@
   },
   "Jordan Peterson": {
     "name": "Jordan Peterson",
-    "bio": null,
-    "photoUrl": null,
-    "birthYear": null,
+    "bio": "Jordan Bernt Peterson is a Canadian psychologist, author, and media commentator. He received widespread attention in the late 2010s for his views on cultural and political issues. Often described as conservative, Peterson self-identifies as a classical liberal and traditionalist.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Jordan_Peterson_in_2018_%283x4_cropped%29.jpg/330px-Jordan_Peterson_in_2018_%283x4_cropped%29.jpg",
+    "birthYear": "1962",
     "olKey": "OL13532537A",
-    "olUrl": "https://openlibrary.org/authors/OL13532537A"
+    "olUrl": "https://openlibrary.org/authors/OL13532537A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Jordan_Peterson"
   },
   "James Nestor": {
     "name": "James Nestor",
-    "bio": null,
-    "photoUrl": null,
+    "bio": "James Nestor is an American author and journalist who has written for Outside, Scientific American, Dwell, National Public Radio, The New York Times, The Atlantic, Men's Journal, the San Francisco Chronicle Magazine, and others.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Jamestalking.png/330px-Jamestalking.png",
     "birthYear": null,
     "olKey": "OL6704799A",
-    "olUrl": "https://openlibrary.org/authors/OL6704799A"
+    "olUrl": "https://openlibrary.org/authors/OL6704799A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/James_Nestor"
   },
   "Neil Howe": {
     "name": "Neil Howe",
@@ -1257,11 +1333,12 @@
   },
   "Fyodor Dostoevsky": {
     "name": "Fyodor Dostoevsky",
-    "bio": null,
-    "photoUrl": null,
+    "bio": "Fyodor Mikhailovich Dostoevsky was a Russian philosopher, novelist, short-story writer, essayist, and journalist. He is regarded as one of the greatest novelists in both Russian and world literature, and many of his works are considered highly influential masterpieces.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Vasily_Perov_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg/330px-Vasily_Perov_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg",
     "birthYear": null,
     "olKey": "OL16224933A",
-    "olUrl": "https://openlibrary.org/authors/OL16224933A"
+    "olUrl": "https://openlibrary.org/authors/OL16224933A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Fyodor_Dostoevsky"
   },
   "Arthur Schopenhauer": {
     "name": "Arthur Schopenhauer",
@@ -1273,11 +1350,12 @@
   },
   "Peter Turchin": {
     "name": "Peter Turchin",
-    "bio": null,
-    "photoUrl": null,
-    "birthYear": null,
+    "bio": "Peter Valentinovich Turchin is a Russian-American scientist who specializes in an area of study he and his colleagues developed called cliodynamics—mathematical modeling and statistical analysis of the dynamics of historical societies.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Peter_Turchin_2020.webp/330px-Peter_Turchin_2020.webp",
+    "birthYear": "1957",
     "olKey": "OL7877138A",
-    "olUrl": "https://openlibrary.org/authors/OL7877138A"
+    "olUrl": "https://openlibrary.org/authors/OL7877138A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Peter_Turchin"
   },
   "Priya Parker": {
     "name": "Priya Parker",
@@ -1289,11 +1367,12 @@
   },
   "Peter Attia": {
     "name": "Peter Attia",
-    "bio": null,
-    "photoUrl": null,
-    "birthYear": null,
+    "bio": "Peter Attia is a Canadian-American author, licensed physician and former researcher known for his work in longevity medicine. He is the author of Outlive: The Science and Art of Longevity.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Peter_Attia_4473.jpg/330px-Peter_Attia_4473.jpg",
+    "birthYear": "1973",
     "olKey": "OL16040689A",
-    "olUrl": "https://openlibrary.org/authors/OL16040689A"
+    "olUrl": "https://openlibrary.org/authors/OL16040689A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Peter_Attia"
   },
   "Walter Isaacson": {
     "name": "Walter Isaacson",
@@ -1313,11 +1392,12 @@
   },
   "Anderson Cooper": {
     "name": "Anderson Cooper",
-    "bio": null,
-    "photoUrl": null,
-    "birthYear": null,
+    "bio": "Anderson Hays Cooper is an American broadcast journalist and political commentator who anchors the CNN news broadcast show Anderson Cooper 360°. In addition to his duties at CNN, for two decades Cooper served as a correspondent for 60 Minutes, produced by CBS News.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Anderson_Cooper_%2844675408934%29_%28cropped%29.jpg/330px-Anderson_Cooper_%2844675408934%29_%28cropped%29.jpg",
+    "birthYear": "1967",
     "olKey": "OL2631823A",
-    "olUrl": "https://openlibrary.org/authors/OL2631823A"
+    "olUrl": "https://openlibrary.org/authors/OL2631823A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Anderson_Cooper"
   },
   "Malcolm Gladwell": {
     "name": "Malcolm Gladwell",
@@ -1329,11 +1409,12 @@
   },
   "Paul Newman": {
     "name": "Paul Newman",
-    "bio": null,
-    "photoUrl": null,
+    "bio": "Paul Leonard Newman was an American actor, filmmaker, racecar driver, philanthropist, and entrepreneur. He has been described as \"one of the last of the great 20th-century movie stars\".",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Paul_Newman_-_1958.jpg/330px-Paul_Newman_-_1958.jpg",
     "birthYear": "1937",
     "olKey": "OL32870A",
-    "olUrl": "https://openlibrary.org/authors/OL32870A"
+    "olUrl": "https://openlibrary.org/authors/OL32870A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Paul_Newman"
   },
   "Robert Wright": {
     "name": "Robert Wright",
@@ -1362,34 +1443,38 @@
   "Heather Morris": {
     "name": "Heather Morris",
     "bio": "New Zealand author, now living in Australia. Also worked as screenwriter",
-    "photoUrl": null,
-    "birthYear": null,
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Heather_Morris_by_Gage_Skidmore.jpg/330px-Heather_Morris_by_Gage_Skidmore.jpg",
+    "birthYear": "1953",
     "olKey": "OL7538938A",
-    "olUrl": "https://openlibrary.org/authors/OL7538938A"
+    "olUrl": "https://openlibrary.org/authors/OL7538938A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Heather_Morris"
   },
   "Adam Grant": {
     "name": "Adam Grant",
     "bio": "Playwright / Scholastic Press writer. Not sure if this is one or two authors, but definitely not the same as business writer who they were conflated with.",
-    "photoUrl": null,
-    "birthYear": null,
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Adam_Grant_at_the_2023_World_Economic_Forum_%2852693537938%29.jpg/330px-Adam_Grant_at_the_2023_World_Economic_Forum_%2852693537938%29.jpg",
+    "birthYear": "1981",
     "olKey": "OL7863819A",
-    "olUrl": "https://openlibrary.org/authors/OL7863819A"
+    "olUrl": "https://openlibrary.org/authors/OL7863819A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Adam_Grant"
   },
   "Suzanne Simard": {
     "name": "Suzanne Simard",
-    "bio": null,
-    "photoUrl": null,
-    "birthYear": null,
+    "bio": "Suzanne Simard is a Canadian forestry scientist and conservationist who is best known for her research on forest ecology and plant intelligence.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Suzanne_Simard_2.jpg/330px-Suzanne_Simard_2.jpg",
+    "birthYear": "1960",
     "olKey": "OL7883012A",
-    "olUrl": "https://openlibrary.org/authors/OL7883012A"
+    "olUrl": "https://openlibrary.org/authors/OL7883012A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Suzanne_Simard"
   },
   "Matt Abrahams": {
     "name": "Matt Abrahams",
-    "bio": null,
-    "photoUrl": null,
+    "bio": "Peter Henry Abrahams Deras, commonly known as Peter Abrahams, was a South African-born novelist, journalist and political commentator who in 1956 settled in Jamaica, where he lived for the rest of his life. His death at the age of 97 is considered to have been murder.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Portrait_of_Peter_Abrahams_LCCN2004662473_%28crop%29.jpg/330px-Portrait_of_Peter_Abrahams_LCCN2004662473_%28crop%29.jpg",
     "birthYear": null,
     "olKey": "OL7589159A",
-    "olUrl": "https://openlibrary.org/authors/OL7589159A"
+    "olUrl": "https://openlibrary.org/authors/OL7589159A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Peter_Abrahams"
   },
   "Ayn Rand": {
     "name": "Ayn Rand",
@@ -1401,59 +1486,66 @@
   },
   "Tony Fadell": {
     "name": "Tony Fadell",
-    "bio": null,
-    "photoUrl": null,
+    "bio": "Anthony Michael Fadell is an American engineer, designer, entrepreneur, and investor. He was senior vice president of the iPod division at Apple Inc. and founder and former CEO of Nest Labs.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Tony_Fadell_at_Web_Summit_2022_%28cropped%29.jpg/330px-Tony_Fadell_at_Web_Summit_2022_%28cropped%29.jpg",
     "birthYear": "1969",
     "olKey": "OL10024292A",
-    "olUrl": "https://openlibrary.org/authors/OL10024292A"
+    "olUrl": "https://openlibrary.org/authors/OL10024292A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Tony_Fadell"
   },
   "Oliver Burkeman": {
     "name": "Oliver Burkeman",
     "bio": "British author and journalist",
-    "photoUrl": null,
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Brainwash_Festival_2015_-_Oliver_Burkeman_%284%29.jpg/330px-Brainwash_Festival_2015_-_Oliver_Burkeman_%284%29.jpg",
     "birthYear": "1975",
     "olKey": "OL7143549A",
-    "olUrl": "https://openlibrary.org/authors/OL7143549A"
+    "olUrl": "https://openlibrary.org/authors/OL7143549A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Oliver_Burkeman"
   },
   "Tom Reiss": {
     "name": "Tom Reiss",
-    "bio": null,
-    "photoUrl": null,
-    "birthYear": null,
+    "bio": "Tom Reiss is an American author, historian, and journalist. He is the author of three nonfiction books, the latest of which is The Black Count: Glory, Revolution, Betrayal, and the Real Count of Monte Cristo (2012), which received the 2013 Pulitzer Prize for Biography or Autobiography.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Tom_Reiss_portrait_Paris.jpg/330px-Tom_Reiss_portrait_Paris.jpg",
+    "birthYear": "1964",
     "olKey": "OL2755441A",
-    "olUrl": "https://openlibrary.org/authors/OL2755441A"
+    "olUrl": "https://openlibrary.org/authors/OL2755441A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Tom_Reiss"
   },
   "Daniel H. Pink": {
     "name": "Daniel H. Pink",
-    "bio": null,
-    "photoUrl": null,
-    "birthYear": null,
+    "bio": "Daniel H. Pink is an American non-fiction writer who has authored seven New York Times bestsellers. He was host and a co-executive producer of the National Geographic Channel social science TV series Crowd Control. From 1995 to 1997, he was the chief speechwriter for Vice President Al Gore.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Daniel_H._Pink_%28cropped%29.jpg/330px-Daniel_H._Pink_%28cropped%29.jpg",
+    "birthYear": "1964",
     "olKey": "OL1509544A",
-    "olUrl": "https://openlibrary.org/authors/OL1509544A"
+    "olUrl": "https://openlibrary.org/authors/OL1509544A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Daniel_H._Pink"
   },
   "Jon Tyson": {
     "name": "Jon Tyson",
-    "bio": null,
-    "photoUrl": null,
-    "birthYear": null,
+    "bio": "Neil deGrasse Tyson is an American astrophysicist, author, and science communicator. Tyson studied at Harvard University, the University of Texas at Austin, and Columbia University. From 1991 to 1994, he was a postdoctoral research associate at Princeton University.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Neil_DeGrasse_Tyson_%282023%29.jpg/330px-Neil_DeGrasse_Tyson_%282023%29.jpg",
+    "birthYear": "1958",
     "olKey": "OL7325437A",
-    "olUrl": "https://openlibrary.org/authors/OL7325437A"
+    "olUrl": "https://openlibrary.org/authors/OL7325437A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Neil_deGrasse_Tyson"
   },
   "David Sinclair": {
     "name": "David Sinclair",
-    "bio": null,
+    "bio": "Clive John Sinclair was a British author who published several award-winning novels and collections of short stories, including Hearts of Gold (1979), Bedbugs (1982) and The Lady with the Laptop (1996).",
     "photoUrl": "https://covers.openlibrary.org/a/id/14596641-L.jpg",
     "birthYear": "1969",
     "olKey": "OL6805129A",
-    "olUrl": "https://openlibrary.org/authors/OL6805129A"
+    "olUrl": "https://openlibrary.org/authors/OL6805129A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Clive_Sinclair_(author)"
   },
   "Greg Hoffman": {
     "name": "Greg Hoffman",
-    "bio": null,
-    "photoUrl": null,
+    "bio": "Reid Garrett Hoffman is an American Internet entrepreneur, venture capitalist, podcaster, and author. Hoffman is the co-founder and former executive chairman of LinkedIn, a business-oriented social network used primarily for professional networking.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/2022_Reid_Hoffman_%28cropped%29.jpg/330px-2022_Reid_Hoffman_%28cropped%29.jpg",
     "birthYear": "1946",
     "olKey": "OL1806441A",
-    "olUrl": "https://openlibrary.org/authors/OL1806441A"
+    "olUrl": "https://openlibrary.org/authors/OL1806441A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Reid_Hoffman"
   },
   "Ray Dalio": {
     "name": "Ray Dalio",
@@ -1465,11 +1557,12 @@
   },
   "Anonymous": {
     "name": "Anonymous",
-    "bio": null,
-    "photoUrl": null,
+    "bio": "Anonymous works are creative works, such as art or literature, that have an anonymous, undisclosed, or unknown creator or author. In the case of very old works, the author's name may simply be lost over the course of history and time. There are a number of reasons anonymous works arise. Examples include Beowulf and The Arabian Nights.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Stroop_Report_-_Warsaw_Ghetto_Uprising_09.jpg/330px-Stroop_Report_-_Warsaw_Ghetto_Uprising_09.jpg",
     "birthYear": null,
     "olKey": "OL5911689A",
-    "olUrl": "https://openlibrary.org/authors/OL5911689A"
+    "olUrl": "https://openlibrary.org/authors/OL5911689A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Anonymous_work"
   },
   "Jenny Odell": {
     "name": "Jenny Odell",
@@ -1489,27 +1582,30 @@
   },
   "Nikole Hannah-Jones": {
     "name": "Nikole Hannah-Jones",
-    "bio": null,
-    "photoUrl": null,
-    "birthYear": null,
+    "bio": "Nikole Sheri Hannah-Jones is an American investigative journalist known for her coverage of racial discrimination in American schools and for her work on The 1619 Project, for which she won the 2020 Pulitzer Prize for Commentary.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Nikole_Hannah-Jones_%2842609588724%29_%28cropped%29.jpg/330px-Nikole_Hannah-Jones_%2842609588724%29_%28cropped%29.jpg",
+    "birthYear": "1976",
     "olKey": "OL8297333A",
-    "olUrl": "https://openlibrary.org/authors/OL8297333A"
+    "olUrl": "https://openlibrary.org/authors/OL8297333A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Nikole_Hannah-Jones"
   },
   "Kieran Setiya": {
     "name": "Kieran Setiya",
-    "bio": null,
+    "bio": "Kieran Setiya is a professor of philosophy at the Massachusetts Institute of Technology. He was born in Hull, UK and educated at Hymers College. He is known for his work in ethics, epistemology, and the philosophy of mind. Setiya is a co-editor of Philosophers' Imprint.",
     "photoUrl": null,
     "birthYear": null,
     "olKey": "OL2770165A",
-    "olUrl": "https://openlibrary.org/authors/OL2770165A"
+    "olUrl": "https://openlibrary.org/authors/OL2770165A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Kieran_Setiya"
   },
   "John Vaillant": {
     "name": "John Vaillant",
     "bio": "American-Canadian writer and journalist whose work includes both non-fiction and fiction books.",
-    "photoUrl": null,
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/John_Vaillant_2015.jpg/330px-John_Vaillant_2015.jpg",
     "birthYear": "1962",
     "olKey": "OL2685022A",
-    "olUrl": "https://openlibrary.org/authors/OL2685022A"
+    "olUrl": "https://openlibrary.org/authors/OL2685022A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/John_Vaillant"
   },
   "Oliver Roeder": {
     "name": "Oliver Roeder",
@@ -1529,11 +1625,12 @@
   },
   "BJ Miller": {
     "name": "BJ Miller",
-    "bio": null,
+    "bio": "Bruce L. Miller Jr. is an American physician, author, and speaker. He is a practicing hospice and palliative medicine physician and is best known for his 2015 TED Talk, \"What Really Matters at the End of Life\". Miller has been on the teaching faculty at UCSF School of Medicine since 2007.",
     "photoUrl": null,
     "birthYear": null,
     "olKey": "OL7498022A",
-    "olUrl": "https://openlibrary.org/authors/OL7498022A"
+    "olUrl": "https://openlibrary.org/authors/OL7498022A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/BJ_Miller"
   },
   "Ann Patchett": {
     "name": "Ann Patchett",
@@ -1545,11 +1642,12 @@
   },
   "David Brooks": {
     "name": "David Brooks",
-    "bio": null,
+    "bio": "David Gordon Brooks is an Australian poet, novelist, short-fiction writer, and essayist. He is the author of four published novels, four collections of short stories, and five collections of poetry, and his work has won or been shortlisted for major prizes.",
     "photoUrl": null,
-    "birthYear": null,
+    "birthYear": "1953",
     "olKey": "OL7064952A",
-    "olUrl": "https://openlibrary.org/authors/OL7064952A"
+    "olUrl": "https://openlibrary.org/authors/OL7064952A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/David_Brooks_(author)"
   },
   "Isaac Asimov": {
     "name": "Isaac Asimov",
@@ -1586,10 +1684,11 @@
   "Rutger Bregman": {
     "name": "Rutger Bregman",
     "bio": "Rutger C. Bregman is een Nederlands geschiedkundige, schrijver en opiniemaker. Hij publiceerde zes boeken: Met de kennis van toen (2012), De geschiedenis van de vooruitgang (2013), Gratis geld voor iedereen (2014), Waarom vuilnismannen meer verdienen dan bankiers (met Jesse Frederik, 2015), De meeste mensen deugen…",
-    "photoUrl": null,
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Rutger_Bregman_%282024%29-32_%282%29.jpg/330px-Rutger_Bregman_%282024%29-32_%282%29.jpg",
     "birthYear": "1988",
     "olKey": "OL7381348A",
-    "olUrl": "https://openlibrary.org/authors/OL7381348A"
+    "olUrl": "https://openlibrary.org/authors/OL7381348A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Rutger_Bregman"
   },
   "Jack London": {
     "name": "Jack London",
@@ -1617,11 +1716,12 @@
   },
   "Dorie Clark": {
     "name": "Dorie Clark",
-    "bio": null,
-    "photoUrl": null,
+    "bio": "Dorie Clark is an American author and executive education professor at Columbia University’s Columbia Business School.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Dorie_Clark_headshot.jpg/330px-Dorie_Clark_headshot.jpg",
     "birthYear": null,
     "olKey": "OL7346411A",
-    "olUrl": "https://openlibrary.org/authors/OL7346411A"
+    "olUrl": "https://openlibrary.org/authors/OL7346411A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Dorie_Clark"
   },
   "David Graeber and David Wengrow": {
     "name": "David Graeber",
@@ -1641,10 +1741,11 @@
   },
   "Jeremy Smith": {
     "name": "Jeremy Smith",
-    "bio": null,
+    "bio": "Jeremy Adam Smith is the editor of Greater Good magazine, which is published by the UC Berkeley Greater Good Science Center. He is also the author or co-editor of five books, founding editor of Shareable.net, and an investigative journalist and essayist whose work focuses on education, family, and community life.",
     "photoUrl": null,
     "birthYear": null,
     "olKey": "OL2642542A",
-    "olUrl": "https://openlibrary.org/authors/OL2642542A"
+    "olUrl": "https://openlibrary.org/authors/OL2642542A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Jeremy_Adam_Smith"
   }
 }

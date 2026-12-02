@@ -142,9 +142,11 @@ export default function BookModal({ book, meta, author, position, hasPrev, hasNe
                     {authorName}{author!.birthYear ? <span className="bm-muted"> · b. {author!.birthYear}</span> : null}
                   </p>
                   {author!.bio && <p className="bm-author-bio">{author!.bio}</p>}
-                  {author!.olUrl && (
+                  {author!.wikiUrl ? (
+                    <a href={author!.wikiUrl} target="_blank" rel="noopener noreferrer" className="bm-author-link">More on Wikipedia →</a>
+                  ) : author!.olUrl ? (
                     <a href={author!.olUrl} target="_blank" rel="noopener noreferrer" className="bm-author-link">More on Open Library →</a>
-                  )}
+                  ) : null}
                 </div>
               </div>
             </section>
