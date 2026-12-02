@@ -6,6 +6,7 @@ export interface AuthorInfo {
   bio: string | null
   photoUrl: string | null
   birthYear: string | null
+  deathYear?: string | null
   olKey: string | null
   olUrl: string | null
   wikiUrl?: string | null
@@ -22,6 +23,6 @@ export function splitAuthors(authorString: string): string[] {
 /** Every author of a book, with their profile (falling back to a name-only entry). */
 export function authorsForBook(authorString: string): AuthorInfo[] {
   return splitAuthors(authorString).map(
-    name => authors[name] ?? { name, bio: null, photoUrl: null, birthYear: null, olKey: null, olUrl: null, wikiUrl: null }
+    name => authors[name] ?? { name, bio: null, photoUrl: null, birthYear: null, deathYear: null, olKey: null, olUrl: null, wikiUrl: null }
   )
 }

@@ -14,7 +14,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/9160343-L.jpg",
     "birthYear": "1903",
     "olKey": "OL118077A",
-    "olUrl": "https://openlibrary.org/authors/OL118077A"
+    "olUrl": "https://openlibrary.org/authors/OL118077A",
+    "deathYear": "1950"
   },
   "Fido Nesti": {
     "name": "Fido Nesti",
@@ -35,7 +36,7 @@
   },
   "Alan di Perna": {
     "name": "Alan di Perna",
-    "bio": null,
+    "bio": "Alan di Perna is an American music journalist who has written about popular music and culture since 1980. A longtime contributing editor at Guitar World, he has also written for Billboard and Rolling Stone and authored several books on guitar and rock history, including Play It Loud.",
     "photoUrl": null,
     "birthYear": null,
     "olKey": "OL2786122A",
@@ -73,7 +74,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/15225730-L.jpg",
     "birthYear": "1902",
     "olKey": "OL25788A",
-    "olUrl": "https://openlibrary.org/authors/OL25788A"
+    "olUrl": "https://openlibrary.org/authors/OL25788A",
+    "deathYear": "1968"
   },
   "Bob Spitz": {
     "name": "Bob Spitz",
@@ -108,7 +110,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/5541405-L.jpg",
     "birthYear": "1859",
     "olKey": "OL161167A",
-    "olUrl": "https://openlibrary.org/authors/OL161167A"
+    "olUrl": "https://openlibrary.org/authors/OL161167A",
+    "deathYear": "1930"
   },
   "Bruce Springsteen": {
     "name": "Bruce Springsteen",
@@ -133,7 +136,8 @@
     "birthYear": "1912",
     "olKey": "OL40097A",
     "olUrl": "https://openlibrary.org/authors/OL40097A",
-    "wikiUrl": "https://en.wikipedia.org/wiki/May_Sarton"
+    "wikiUrl": "https://en.wikipedia.org/wiki/May_Sarton",
+    "deathYear": "1995"
   },
   "Christopher Buehlman": {
     "name": "Christopher Buehlman",
@@ -149,7 +153,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/14333158-L.jpg",
     "birthYear": "1933",
     "olKey": "OL28104A",
-    "olUrl": "https://openlibrary.org/authors/OL28104A"
+    "olUrl": "https://openlibrary.org/authors/OL28104A",
+    "deathYear": "2023"
   },
   "Keith Richards": {
     "name": "Keith Richards",
@@ -192,7 +197,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/7408309-L.jpg",
     "birthYear": "1928",
     "olKey": "OL70357A",
-    "olUrl": "https://openlibrary.org/authors/OL70357A"
+    "olUrl": "https://openlibrary.org/authors/OL70357A",
+    "deathYear": "2017"
   },
   "Patrick Ryan": {
     "name": "Patrick Ryan",
@@ -277,10 +283,11 @@
     "name": "Charles Portis",
     "bio": "Charles McColl Portis was an American author best known for his novels Norwood (1966) and the classic Western True Grit (1968). Both Norwood and True Grit were adapted as films, released in 1970 and 1969, respectively. True Grit also inspired a film sequel and a made-for-TV movie sequel.",
     "photoUrl": "https://upload.wikimedia.org/wikipedia/en/a/a0/Charles_Portis.jpg",
-    "birthYear": null,
+    "birthYear": "1933",
     "olKey": "OL18901A",
     "olUrl": "https://openlibrary.org/authors/OL18901A",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Charles_Portis"
+    "wikiUrl": "https://en.wikipedia.org/wiki/Charles_Portis",
+    "deathYear": "2020"
   },
   "Jane Austen": {
     "name": "Jane Austen",
@@ -288,7 +295,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/15214274-L.jpg",
     "birthYear": "1775",
     "olKey": "OL21594A",
-    "olUrl": "https://openlibrary.org/authors/OL21594A"
+    "olUrl": "https://openlibrary.org/authors/OL21594A",
+    "deathYear": "1817"
   },
   "Gareth Hinds": {
     "name": "Gareth Hinds",
@@ -313,7 +321,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/10548495-L.jpg",
     "birthYear": "1931",
     "olKey": "OL230834A",
-    "olUrl": "https://openlibrary.org/authors/OL230834A"
+    "olUrl": "https://openlibrary.org/authors/OL230834A",
+    "deathYear": "2018"
   },
   "Victor Hugo": {
     "name": "Victor Hugo",
@@ -321,16 +330,18 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/6388033-L.jpg",
     "birthYear": "1802",
     "olKey": "OL107571A",
-    "olUrl": "https://openlibrary.org/authors/OL107571A"
+    "olUrl": "https://openlibrary.org/authors/OL107571A",
+    "deathYear": "1885"
   },
   "Miguel de Cervantes": {
     "name": "Miguel De Cervantes",
     "bio": "Miguel de Cervantes Saavedra was a Spanish writer widely regarded as the greatest writer in the Spanish language and one of the world's pre-eminent novelists. He is best known for his two-part novel Don Quixote, a work considered to be the first modern novel.",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Cervantes_J%C3%A1uregui.jpg/330px-Cervantes_J%C3%A1uregui.jpg",
-    "birthYear": null,
+    "birthYear": "1547",
     "olKey": "OL15266562A",
     "olUrl": "https://openlibrary.org/authors/OL15266562A",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Miguel_de_Cervantes"
+    "wikiUrl": "https://en.wikipedia.org/wiki/Miguel_de_Cervantes",
+    "deathYear": "1616"
   },
   "Larry McMurtry": {
     "name": "Larry McMurtry",
@@ -339,7 +350,8 @@
     "birthYear": "1936",
     "olKey": "OL22012A",
     "olUrl": "https://openlibrary.org/authors/OL22012A",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Larry_McMurtry"
+    "wikiUrl": "https://en.wikipedia.org/wiki/Larry_McMurtry",
+    "deathYear": "2021"
   },
   "Dan Jones": {
     "name": "Dan Jones",
@@ -398,7 +410,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/6425003-L.jpg",
     "birthYear": "1908",
     "olKey": "OL19482A",
-    "olUrl": "https://openlibrary.org/authors/OL19482A"
+    "olUrl": "https://openlibrary.org/authors/OL19482A",
+    "deathYear": "1988"
   },
   "Louisa May Alcott": {
     "name": "Louisa May Alcott",
@@ -406,7 +419,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/6377476-L.jpg",
     "birthYear": "1832",
     "olKey": "OL26680A",
-    "olUrl": "https://openlibrary.org/authors/OL26680A"
+    "olUrl": "https://openlibrary.org/authors/OL26680A",
+    "deathYear": "1888"
   },
   "Richard Cockett": {
     "name": "Richard Cockett",
@@ -432,7 +446,8 @@
     "birthYear": "1903",
     "olKey": "OL1391432A",
     "olUrl": "https://openlibrary.org/authors/OL1391432A",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Evelyn_Waugh"
+    "wikiUrl": "https://en.wikipedia.org/wiki/Evelyn_Waugh",
+    "deathYear": "1966"
   },
   "Annaka Harris": {
     "name": "Annaka Harris",
@@ -475,7 +490,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/6462349-L.jpg",
     "birthYear": "1933",
     "olKey": "OL2444787A",
-    "olUrl": "https://openlibrary.org/authors/OL2444787A"
+    "olUrl": "https://openlibrary.org/authors/OL2444787A",
+    "deathYear": "2018"
   },
   "Carson McCullers": {
     "name": "Carson McCullers",
@@ -483,7 +499,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/6391949-L.jpg",
     "birthYear": "1917",
     "olKey": "OL22420A",
-    "olUrl": "https://openlibrary.org/authors/OL22420A"
+    "olUrl": "https://openlibrary.org/authors/OL22420A",
+    "deathYear": "1967"
   },
   "Percival Everett": {
     "name": "Percival Everett",
@@ -517,16 +534,18 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/6155606-L.jpg",
     "birthYear": "1892",
     "olKey": "OL26320A",
-    "olUrl": "https://openlibrary.org/authors/OL26320A"
+    "olUrl": "https://openlibrary.org/authors/OL26320A",
+    "deathYear": "1973"
   },
   "Robert Ludlum": {
     "name": "Robert Ludlum",
     "bio": "Robert Ludlum was an American author of 27 thriller novels, best known as the creator of Jason Bourne from the original The Bourne Trilogy series. The number of copies of his books in print is estimated between 300 million and 500 million. They have been published in 33 languages and 40 countries.",
     "photoUrl": "https://upload.wikimedia.org/wikipedia/en/a/a2/Robert_Ludlum_%281927-2001%29.jpg",
-    "birthYear": null,
+    "birthYear": "1927",
     "olKey": "OL13591455A",
     "olUrl": "https://openlibrary.org/authors/OL13591455A",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Robert_Ludlum"
+    "wikiUrl": "https://en.wikipedia.org/wiki/Robert_Ludlum",
+    "deathYear": "2001"
   },
   "Mo Gawdat": {
     "name": "Mo Gawdat",
@@ -551,7 +570,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/6742410-L.jpg",
     "birthYear": "1923",
     "olKey": "OL33512A",
-    "olUrl": "https://openlibrary.org/authors/OL33512A"
+    "olUrl": "https://openlibrary.org/authors/OL33512A",
+    "deathYear": "1999"
   },
   "David Quammen": {
     "name": "David Quammen",
@@ -654,7 +674,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/7236312-L.jpg",
     "birthYear": "1899",
     "olKey": "OL13640A",
-    "olUrl": "https://openlibrary.org/authors/OL13640A"
+    "olUrl": "https://openlibrary.org/authors/OL13640A",
+    "deathYear": "1961"
   },
   "Henry David Thoreau": {
     "name": "Henry David Thoreau",
@@ -662,7 +683,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/7273527-L.jpg",
     "birthYear": "1817",
     "olKey": "OL19690A",
-    "olUrl": "https://openlibrary.org/authors/OL19690A"
+    "olUrl": "https://openlibrary.org/authors/OL19690A",
+    "deathYear": "1862"
   },
   "Hermann Hesse": {
     "name": "Hermann Hesse",
@@ -670,7 +692,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/14575441-L.jpg",
     "birthYear": "1877",
     "olKey": "OL76437A",
-    "olUrl": "https://openlibrary.org/authors/OL76437A"
+    "olUrl": "https://openlibrary.org/authors/OL76437A",
+    "deathYear": "1962"
   },
   "Siddhartha Mukherjee": {
     "name": "Siddhartha Mukherjee",
@@ -704,7 +727,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/7236303-L.jpg",
     "birthYear": "1872",
     "olKey": "OL112912A",
-    "olUrl": "https://openlibrary.org/authors/OL112912A"
+    "olUrl": "https://openlibrary.org/authors/OL112912A",
+    "deathYear": "1970"
   },
   "Rebecca Struthers": {
     "name": "Rebecca Struthers",
@@ -719,10 +743,11 @@
     "name": "Charlotte Brontë",
     "bio": "Charlotte Nicholls, commonly known by her maiden name Charlotte Brontë, was an English novelist and poet, and was the elder sister of Emily, Anne and Branwell Brontë. She is best known for her novel Jane Eyre, which was first published under the pseudonym Currer Bell.",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Charlotte_Bront%C3%AB_by_Patrick_Branwell_Bront%C3%AB_restored.jpg/330px-Charlotte_Bront%C3%AB_by_Patrick_Branwell_Bront%C3%AB_restored.jpg",
-    "birthYear": null,
+    "birthYear": "1816",
     "olKey": "OL16461381A",
     "olUrl": "https://openlibrary.org/authors/OL16461381A",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Charlotte_Bront%C3%AB"
+    "wikiUrl": "https://en.wikipedia.org/wiki/Charlotte_Bront%C3%AB",
+    "deathYear": "1855"
   },
   "Kara Swisher": {
     "name": "Kara Swisher",
@@ -746,10 +771,11 @@
     "name": "Chris Kyle",
     "bio": "Christopher Scott Kyle was a United States Navy SEAL sniper and author. Kyle served four tours in the Iraq War. With a claim of 160 confirmed kills in combat, he is one of the most prolific snipers in military history.",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Chris_Kyle_January_2012.jpg/330px-Chris_Kyle_January_2012.jpg",
-    "birthYear": null,
+    "birthYear": "1974",
     "olKey": "OL7442689A",
     "olUrl": "https://openlibrary.org/authors/OL7442689A",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Chris_Kyle"
+    "wikiUrl": "https://en.wikipedia.org/wiki/Chris_Kyle",
+    "deathYear": "2013"
   },
   "Gary Paulsen": {
     "name": "Gary Paulsen",
@@ -757,7 +783,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/7277185-L.jpg",
     "birthYear": "1939",
     "olKey": "OL4452558A",
-    "olUrl": "https://openlibrary.org/authors/OL4452558A"
+    "olUrl": "https://openlibrary.org/authors/OL4452558A",
+    "deathYear": "2021"
   },
   "Madeline Miller": {
     "name": "Madeline Miller",
@@ -774,7 +801,8 @@
     "birthYear": "1818",
     "olKey": "OL15108810A",
     "olUrl": "https://openlibrary.org/authors/OL15108810A",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Emily_Bront%C3%AB"
+    "wikiUrl": "https://en.wikipedia.org/wiki/Emily_Bront%C3%AB",
+    "deathYear": "1848"
   },
   "Michael Spitzer": {
     "name": "Michael Spitzer",
@@ -858,10 +886,11 @@
     "name": "Martin J. Sherwin",
     "bio": "Martin Jay Sherwin was an American historian. His scholarship mostly concerned the history of nuclear weapons and nuclear proliferation. He served on the faculty at Princeton University, the University of Pennsylvania, the University of California, Berkeley, and as the Walter S.",
     "photoUrl": "https://upload.wikimedia.org/wikipedia/en/b/ba/Martin_Sherwin.jpg",
-    "birthYear": null,
+    "birthYear": "1937",
     "olKey": null,
     "olUrl": null,
-    "wikiUrl": "https://en.wikipedia.org/wiki/Martin_J._Sherwin"
+    "wikiUrl": "https://en.wikipedia.org/wiki/Martin_J._Sherwin",
+    "deathYear": "2021"
   },
   "Ivy Ross": {
     "name": "Ivy Ross",
@@ -874,7 +903,7 @@
   },
   "Susan Magsamen": {
     "name": "Susan Magsamen",
-    "bio": null,
+    "bio": "Susan Magsamen is the founder and director of the International Arts + Mind Lab, the Center for Applied Neuroaesthetics at Johns Hopkins University School of Medicine, and co-director of the NeuroArts Blueprint. Her work applies arts-based approaches to health, child development, education, and social equity.",
     "photoUrl": null,
     "birthYear": null,
     "olKey": "OL3690591A",
@@ -886,7 +915,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/7276755-L.jpg",
     "birthYear": "1885",
     "olKey": "OL135127A",
-    "olUrl": "https://openlibrary.org/authors/OL135127A"
+    "olUrl": "https://openlibrary.org/authors/OL135127A",
+    "deathYear": "1962"
   },
   "Rudyard Kipling": {
     "name": "Rudyard Kipling",
@@ -894,7 +924,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/6390046-L.jpg",
     "birthYear": "1865",
     "olKey": "OL24461A",
-    "olUrl": "https://openlibrary.org/authors/OL24461A"
+    "olUrl": "https://openlibrary.org/authors/OL24461A",
+    "deathYear": "1936"
   },
   "C.J. Chivers": {
     "name": "C.J. Chivers",
@@ -909,10 +940,11 @@
     "name": "Tom Clancy",
     "bio": "Thomas Leo Clancy Jr. was an American writer. He was best known for his techno-thrillers, which feature technical details in espionage and military science settings. Originally an insurance agent, Clancy published his first novel, The Hunt for Red October, in 1984. Eighteen novels followed between 1986 and 2013.",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Tom_Clancy_at_Burns_Library_cropped.jpg/330px-Tom_Clancy_at_Burns_Library_cropped.jpg",
-    "birthYear": null,
+    "birthYear": "1947",
     "olKey": "OL3127777A",
     "olUrl": "https://openlibrary.org/authors/OL3127777A",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Tom_Clancy"
+    "wikiUrl": "https://en.wikipedia.org/wiki/Tom_Clancy",
+    "deathYear": "2013"
   },
   "Joseph Campbell": {
     "name": "Joseph Campbell",
@@ -920,7 +952,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/7277080-L.jpg",
     "birthYear": "1904",
     "olKey": "OL350149A",
-    "olUrl": "https://openlibrary.org/authors/OL350149A"
+    "olUrl": "https://openlibrary.org/authors/OL350149A",
+    "deathYear": "1987"
   },
   "Nana Kwame Adjei-Brenyah": {
     "name": "Nana Kwame Adjei-Brenyah",
@@ -944,7 +977,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/11557828-L.jpg",
     "birthYear": "1841",
     "olKey": "OL112971A",
-    "olUrl": "https://openlibrary.org/authors/OL112971A"
+    "olUrl": "https://openlibrary.org/authors/OL112971A",
+    "deathYear": "1925"
   },
   "Yuval Noah Harari": {
     "name": "Yuval Noah Harari",
@@ -961,7 +995,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/14853852-L.jpg",
     "birthYear": "1920",
     "olKey": "OL24137A",
-    "olUrl": "https://openlibrary.org/authors/OL24137A"
+    "olUrl": "https://openlibrary.org/authors/OL24137A",
+    "deathYear": "2012"
   },
   "Nathaniel Hawthorne": {
     "name": "Nathaniel Hawthorne",
@@ -969,7 +1004,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/5728944-L.jpg",
     "birthYear": "1804",
     "olKey": "OL26681A",
-    "olUrl": "https://openlibrary.org/authors/OL26681A"
+    "olUrl": "https://openlibrary.org/authors/OL26681A",
+    "deathYear": "1864"
   },
   "Jack Kerouac": {
     "name": "Jack Kerouac",
@@ -977,7 +1013,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/6680566-L.jpg",
     "birthYear": "1922",
     "olKey": "OL21491A",
-    "olUrl": "https://openlibrary.org/authors/OL21491A"
+    "olUrl": "https://openlibrary.org/authors/OL21491A",
+    "deathYear": "1969"
   },
   "John Irving": {
     "name": "John Irving",
@@ -993,7 +1030,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/6390048-L.jpg",
     "birthYear": "1789",
     "olKey": "OL39524A",
-    "olUrl": "https://openlibrary.org/authors/OL39524A"
+    "olUrl": "https://openlibrary.org/authors/OL39524A",
+    "deathYear": "1851"
   },
   "Kazuo Ishiguro": {
     "name": "Kazuo Ishiguro",
@@ -1027,7 +1065,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/15165689-L.jpg",
     "birthYear": "1929",
     "olKey": "OL31353A",
-    "olUrl": "https://openlibrary.org/authors/OL31353A"
+    "olUrl": "https://openlibrary.org/authors/OL31353A",
+    "deathYear": "2018"
   },
   "David McCullough": {
     "name": "David McCullough",
@@ -1035,7 +1074,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/7277106-L.jpg",
     "birthYear": "1933",
     "olKey": "OL2652669A",
-    "olUrl": "https://openlibrary.org/authors/OL2652669A"
+    "olUrl": "https://openlibrary.org/authors/OL2652669A",
+    "deathYear": "2022"
   },
   "Ta-Nehisi Coates": {
     "name": "Ta-Nehisi Coates",
@@ -1068,7 +1108,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/13046222-L.jpg",
     "birthYear": "1891",
     "olKey": "OL226273A",
-    "olUrl": "https://openlibrary.org/authors/OL226273A"
+    "olUrl": "https://openlibrary.org/authors/OL226273A",
+    "deathYear": "1960"
   },
   "Jan Swafford": {
     "name": "Jan Swafford",
@@ -1085,7 +1126,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/7014426-L.jpg",
     "birthYear": "1905",
     "olKey": "OL128213A",
-    "olUrl": "https://openlibrary.org/authors/OL128213A"
+    "olUrl": "https://openlibrary.org/authors/OL128213A",
+    "deathYear": "1997"
   },
   "Marcus Aurelius": {
     "name": "Marcus Aurelius",
@@ -1101,7 +1143,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/9160344-L.jpg",
     "birthYear": "1888",
     "olKey": "OL107569A",
-    "olUrl": "https://openlibrary.org/authors/OL107569A"
+    "olUrl": "https://openlibrary.org/authors/OL107569A",
+    "deathYear": "1955"
   },
   "William Faulkner": {
     "name": "William Faulkner",
@@ -1109,7 +1152,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/8292258-L.jpg",
     "birthYear": "1897",
     "olKey": "OL21831A",
-    "olUrl": "https://openlibrary.org/authors/OL21831A"
+    "olUrl": "https://openlibrary.org/authors/OL21831A",
+    "deathYear": "1962"
   },
   "Katherine May": {
     "name": "Katherine May",
@@ -1125,7 +1169,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/6388138-L.jpg",
     "birthYear": "1879",
     "olKey": "OL6898863A",
-    "olUrl": "https://openlibrary.org/authors/OL6898863A"
+    "olUrl": "https://openlibrary.org/authors/OL6898863A",
+    "deathYear": "1970"
   },
   "Kevin Bethune": {
     "name": "Kevin G. Bethune",
@@ -1141,7 +1186,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/14421162-L.jpg",
     "birthYear": "1819",
     "olKey": "OL29497A",
-    "olUrl": "https://openlibrary.org/authors/OL29497A"
+    "olUrl": "https://openlibrary.org/authors/OL29497A",
+    "deathYear": "1891"
   },
   "Miles Davis": {
     "name": "Miles Davis",
@@ -1150,7 +1196,8 @@
     "birthYear": "1926",
     "olKey": "OL4359245A",
     "olUrl": "https://openlibrary.org/authors/OL4359245A",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Miles_Davis"
+    "wikiUrl": "https://en.wikipedia.org/wiki/Miles_Davis",
+    "deathYear": "1991"
   },
   "Marjorie Ingall": {
     "name": "Marjorie Ingall",
@@ -1195,7 +1242,8 @@
     "birthYear": "1908",
     "olKey": "OL33621A",
     "olUrl": "https://openlibrary.org/authors/OL33621A",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Richard_Wright_(author)"
+    "wikiUrl": "https://en.wikipedia.org/wiki/Richard_Wright_(author)",
+    "deathYear": "1960"
   },
   "Bram Stoker": {
     "name": "Bram Stoker",
@@ -1204,7 +1252,8 @@
     "birthYear": "1847",
     "olKey": "OL31727A",
     "olUrl": "https://openlibrary.org/authors/OL31727A",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Bram_Stoker"
+    "wikiUrl": "https://en.wikipedia.org/wiki/Bram_Stoker",
+    "deathYear": "1912"
   },
   "Barry Katz": {
     "name": "Barry Katz",
@@ -1238,7 +1287,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/6458168-L.jpg",
     "birthYear": "1797",
     "olKey": "OL25342A",
-    "olUrl": "https://openlibrary.org/authors/OL25342A"
+    "olUrl": "https://openlibrary.org/authors/OL25342A",
+    "deathYear": "1851"
   },
   "Kurt Vonnegut": {
     "name": "Kurt Vonnegut",
@@ -1246,7 +1296,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/6390595-L.jpg",
     "birthYear": "1922",
     "olKey": "OL20187A",
-    "olUrl": "https://openlibrary.org/authors/OL20187A"
+    "olUrl": "https://openlibrary.org/authors/OL20187A",
+    "deathYear": "2007"
   },
   "Gretchen Rubin": {
     "name": "Gretchen Rubin",
@@ -1314,7 +1365,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/7402358-L.jpg",
     "birthYear": "1928",
     "olKey": "OL28885A",
-    "olUrl": "https://openlibrary.org/authors/OL28885A"
+    "olUrl": "https://openlibrary.org/authors/OL28885A",
+    "deathYear": "2014"
   },
   "Rita Mae Brown": {
     "name": "Rita Mae Brown",
@@ -1331,7 +1383,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/6388126-L.jpg",
     "birthYear": "1931",
     "olKey": "OL31120A",
-    "olUrl": "https://openlibrary.org/authors/OL31120A"
+    "olUrl": "https://openlibrary.org/authors/OL31120A",
+    "deathYear": "2019"
   },
   "Jordan Peterson": {
     "name": "Jordan Peterson",
@@ -1365,7 +1418,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/8129862-L.jpg",
     "birthYear": "1882",
     "olKey": "OL19450A",
-    "olUrl": "https://openlibrary.org/authors/OL19450A"
+    "olUrl": "https://openlibrary.org/authors/OL19450A",
+    "deathYear": "1941"
   },
   "Sylvia Plath": {
     "name": "Sylvia Plath",
@@ -1373,7 +1427,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/15226387-L.jpg",
     "birthYear": "1932",
     "olKey": "OL4327652A",
-    "olUrl": "https://openlibrary.org/authors/OL4327652A"
+    "olUrl": "https://openlibrary.org/authors/OL4327652A",
+    "deathYear": "1963"
   },
   "Dr. Aziz Gazipura": {
     "name": "Aziz Gazipura",
@@ -1387,10 +1442,11 @@
     "name": "Fyodor Dostoevsky",
     "bio": "Fyodor Mikhailovich Dostoevsky was a Russian philosopher, novelist, short-story writer, essayist, and journalist. He is regarded as one of the greatest novelists in both Russian and world literature, and many of his works are considered highly influential masterpieces.",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Vasily_Perov_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg/330px-Vasily_Perov_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg",
-    "birthYear": null,
+    "birthYear": "1821",
     "olKey": "OL16224933A",
     "olUrl": "https://openlibrary.org/authors/OL16224933A",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Fyodor_Dostoevsky"
+    "wikiUrl": "https://en.wikipedia.org/wiki/Fyodor_Dostoevsky",
+    "deathYear": "1881"
   },
   "Arthur Schopenhauer": {
     "name": "Arthur Schopenhauer",
@@ -1398,7 +1454,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/6390496-L.jpg",
     "birthYear": "1788",
     "olKey": "OL119580A",
-    "olUrl": "https://openlibrary.org/authors/OL119580A"
+    "olUrl": "https://openlibrary.org/authors/OL119580A",
+    "deathYear": "1860"
   },
   "Peter Turchin": {
     "name": "Peter Turchin",
@@ -1440,7 +1497,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/6387387-L.jpg",
     "birthYear": "1952",
     "olKey": "OL272947A",
-    "olUrl": "https://openlibrary.org/authors/OL272947A"
+    "olUrl": "https://openlibrary.org/authors/OL272947A",
+    "deathYear": "2001"
   },
   "Anderson Cooper": {
     "name": "Anderson Cooper",
@@ -1466,7 +1524,8 @@
     "birthYear": "1937",
     "olKey": "OL32870A",
     "olUrl": "https://openlibrary.org/authors/OL32870A",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Paul_Newman"
+    "wikiUrl": "https://en.wikipedia.org/wiki/Paul_Newman",
+    "deathYear": "2008"
   },
   "Robert Wright": {
     "name": "Robert Wright",
@@ -1474,7 +1533,8 @@
     "photoUrl": null,
     "birthYear": null,
     "olKey": "OL2757469A",
-    "olUrl": "https://openlibrary.org/authors/OL2757469A"
+    "olUrl": "https://openlibrary.org/authors/OL2757469A",
+    "deathYear": "1626"
   },
   "Paulo Coelho": {
     "name": "Paulo Coelho",
@@ -1523,10 +1583,11 @@
     "name": "Matt Abrahams",
     "bio": "Peter Henry Abrahams Deras, commonly known as Peter Abrahams, was a South African-born novelist, journalist and political commentator who in 1956 settled in Jamaica, where he lived for the rest of his life. His death at the age of 97 is considered to have been murder.",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Portrait_of_Peter_Abrahams_LCCN2004662473_%28crop%29.jpg/330px-Portrait_of_Peter_Abrahams_LCCN2004662473_%28crop%29.jpg",
-    "birthYear": null,
+    "birthYear": "1919",
     "olKey": "OL7589159A",
     "olUrl": "https://openlibrary.org/authors/OL7589159A",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Peter_Abrahams"
+    "wikiUrl": "https://en.wikipedia.org/wiki/Peter_Abrahams",
+    "deathYear": "2017"
   },
   "Ayn Rand": {
     "name": "Ayn Rand",
@@ -1534,7 +1595,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/12015847-L.jpg",
     "birthYear": "1905",
     "olKey": "OL59188A",
-    "olUrl": "https://openlibrary.org/authors/OL59188A"
+    "olUrl": "https://openlibrary.org/authors/OL59188A",
+    "deathYear": "1982"
   },
   "Tony Fadell": {
     "name": "Tony Fadell",
@@ -1588,7 +1650,8 @@
     "birthYear": "1969",
     "olKey": "OL6805129A",
     "olUrl": "https://openlibrary.org/authors/OL6805129A",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Clive_Sinclair_(author)"
+    "wikiUrl": "https://en.wikipedia.org/wiki/Clive_Sinclair_(author)",
+    "deathYear": "2018"
   },
   "Greg Hoffman": {
     "name": "Greg Hoffman",
@@ -1630,7 +1693,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/14852808-L.jpg",
     "birthYear": "1920",
     "olKey": "OL79034A",
-    "olUrl": "https://openlibrary.org/authors/OL79034A"
+    "olUrl": "https://openlibrary.org/authors/OL79034A",
+    "deathYear": "1986"
   },
   "Nikole Hannah-Jones": {
     "name": "Nikole Hannah-Jones",
@@ -1673,7 +1737,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/6922669-L.jpg",
     "birthYear": "1723",
     "olKey": "OL39302A",
-    "olUrl": "https://openlibrary.org/authors/OL39302A"
+    "olUrl": "https://openlibrary.org/authors/OL39302A",
+    "deathYear": "1790"
   },
   "BJ Miller": {
     "name": "BJ Miller",
@@ -1707,7 +1772,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/7425151-L.jpg",
     "birthYear": "1920",
     "olKey": "OL34221A",
-    "olUrl": "https://openlibrary.org/authors/OL34221A"
+    "olUrl": "https://openlibrary.org/authors/OL34221A",
+    "deathYear": "1992"
   },
   "Aldous Huxley": {
     "name": "Aldous Huxley",
@@ -1715,7 +1781,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/6712758-L.jpg",
     "birthYear": "1894",
     "olKey": "OL19767A",
-    "olUrl": "https://openlibrary.org/authors/OL19767A"
+    "olUrl": "https://openlibrary.org/authors/OL19767A",
+    "deathYear": "1963"
   },
   "Michael Lewis": {
     "name": "Michael Lewis",
@@ -1740,7 +1807,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/14567113-L.jpg",
     "birthYear": "1876",
     "olKey": "OL44633A",
-    "olUrl": "https://openlibrary.org/authors/OL44633A"
+    "olUrl": "https://openlibrary.org/authors/OL44633A",
+    "deathYear": "1916"
   },
   "Joseph Conrad": {
     "name": "Joseph Conrad",
@@ -1748,7 +1816,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/14608214-L.jpg",
     "birthYear": "1857",
     "olKey": "OL19441A",
-    "olUrl": "https://openlibrary.org/authors/OL19441A"
+    "olUrl": "https://openlibrary.org/authors/OL19441A",
+    "deathYear": "1924"
   },
   "Brad Stulberg": {
     "name": "Brad Stulberg",
@@ -1773,7 +1842,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/8030191-L.jpg",
     "birthYear": "1961",
     "olKey": "OL1395062A",
-    "olUrl": "https://openlibrary.org/authors/OL1395062A"
+    "olUrl": "https://openlibrary.org/authors/OL1395062A",
+    "deathYear": "2020"
   },
   "David Wengrow": {
     "name": "David Wengrow",

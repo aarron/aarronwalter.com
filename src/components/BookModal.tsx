@@ -38,26 +38,36 @@ function CheckIcon() {
   )
 }
 
+function authorDates(a: AuthorInfo): string | null {
+  if (a.birthYear && a.deathYear) return `${a.birthYear}–${a.deathYear}`
+  if (a.birthYear) return `b. ${a.birthYear}`
+  if (a.deathYear) return `d. ${a.deathYear}`
+  return null
+}
+
 function AuthorCard({ author, fallbackName }: { author: AuthorInfo; fallbackName?: string }) {
   const [photoOk, setPhotoOk] = useState(true)
   const name = author.name ?? fallbackName ?? null
   const link = author.wikiUrl ?? author.olUrl ?? null
+  const dates = authorDates(author)
   return (
-    <div className="bm-author-row">
-      {author.photoUrl && photoOk && (
-        // eslint-disable-next-line @next/next/no-img-element
-        <img className="bm-author-photo" src={author.photoUrl} alt={name ?? ''} loading="lazy" onError={() => setPhotoOk(false)} />
-      )}
-      <div className="bm-author-body">
-        <p className="bm-author-name">
-          {name}{author.birthYear ? <span className="bm-muted"> · b. {author.birthYear}</span> : null}
-        </p>
-        {author.bio && <p className="bm-author-bio">{author.bio}</p>}
-        {link && (
-          <a href={link} target="_blank" rel="noopener noreferrer" className="bm-author-link">
-            {author.wikiUrl ? 'More on Wikipedia →' : 'More on Open Library →'}
-          </a>
+    <div className="bm-author">
+      <p className="bm-author-name">
+        {name}{dates ? <span className="bm-muted"> · {dates}</span> : null}
+      </p>
+      <div className="bm-author-row">
+        {author.photoUrl && photoOk && (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img className="bm-author-photo" src={author.photoUrl} alt={name ?? ''} loading="lazy" onError={() => setPhotoOk(false)} />
         )}
+        <div className="bm-author-body">
+          {author.bio && <p className="bm-author-bio">{author.bio}</p>}
+          {link && (
+            <a href={link} target="_blank" rel="noopener noreferrer" className="bm-author-link">
+              {author.wikiUrl ? 'More on Wikipedia →' : 'More on Open Library →'}
+            </a>
+          )}
+        </div>
       </div>
     </div>
   )

@@ -4210,7 +4210,7 @@ body {
 .bm-facts dd { margin: 0; }
 
 .bm-author-row { display: flex; gap: 1.15rem; align-items: flex-start; }
-.bm-author-row + .bm-author-row { margin-top: 1.4rem; padding-top: 1.4rem; border-top: 1px solid var(--bm-line); }
+.bm-author + .bm-author { margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--bm-line); }
 .bm-author-photo {
   width: 92px;
   height: 124px;
@@ -4222,7 +4222,7 @@ body {
   background: #1A1C21;
 }
 .bm-author-body { min-width: 0; }
-.bm-author-name { font-weight: 700; margin: 0; line-height: 1.25; color: var(--bm-fg); }
+.bm-author-name { font-weight: 700; margin: 0 0 0.85rem; line-height: 1.25; color: var(--bm-fg); }
 .bm-author-bio { font-size: 0.9375rem; line-height: 1.65; color: rgb(242 239 232 / 0.8); margin: 0.5rem 0 0; }
 .bm-author-link { display: inline-block; margin-top: 0.6rem; color: var(--bm-accent); font-size: 0.8125rem; font-weight: 700; text-decoration: none; }
 .bm-author-link:hover { text-decoration: underline; }
