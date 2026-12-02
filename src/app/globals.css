@@ -4071,16 +4071,16 @@ body {
   filter: drop-shadow(0 38px 46px rgb(0 0 0 / 0.55));
 }
 .bm-book {
-  --bm-thickness: clamp(26px, 3.2vw, 44px);
+  --bm-thickness: clamp(32px, 3.8vw, 52px);
   position: relative;
   width: min(80%, 58vh, 384px);
   aspect-ratio: 2 / 3;
-  transform: rotateY(-19deg) rotateX(2deg);
+  transform: rotateY(-25deg) rotateX(2deg);
   transform-style: preserve-3d;
   animation: bm-rise 0.75s cubic-bezier(0.2, 0.8, 0.2, 1) both;
   transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
-.bm-book:hover { transform: rotateY(-9deg) rotateX(1deg); }
+.bm-book:hover { transform: rotateY(-14deg) rotateX(1deg); }
 .bm-book-block {
   position: relative;
   width: 100%;
@@ -4088,6 +4088,9 @@ body {
   border-radius: 2px 6px 6px 2px;
   overflow: hidden;
   background: #1A1C21;
+  /* a defining seam at the right edge so the page block reads as separate
+     from the cover even when the cover art is light/cream */
+  box-shadow: inset -7px 0 9px -6px rgb(0 0 0 / 0.55);
 }
 .bm-book-block img { width: 100%; height: 100%; object-fit: cover; display: block; }
 /* the page block — a real extruded fore-edge of creamy paper, hinged at the cover's right edge */
@@ -4100,11 +4103,11 @@ body {
   width: var(--bm-thickness);
   transform-origin: left center;
   transform: rotateY(90deg);
-  border-radius: 0 2px 2px 0;
+  border-radius: 0 3px 3px 0;
   background:
-    repeating-linear-gradient(90deg, rgb(120 92 52 / 0) 0, rgb(120 92 52 / 0) 1.1px, rgb(108 82 44 / 0.32) 1.5px, rgb(120 92 52 / 0) 1.9px),
-    linear-gradient(90deg, #d8c9a4 0%, #f4ecd6 40%, #efe3c3 80%, #cdbd95 100%);
-  box-shadow: inset 0 0 10px rgb(86 62 28 / 0.26);
+    repeating-linear-gradient(90deg, rgb(110 82 44 / 0) 0, rgb(110 82 44 / 0) 1px, rgb(92 68 36 / 0.55) 1.35px, rgb(110 82 44 / 0) 1.75px),
+    linear-gradient(90deg, #b7a271 0%, #efe6cc 22%, #fff7e6 46%, #e9dcbb 72%, #b09a66 100%);
+  box-shadow: inset 2px 0 6px rgb(60 42 18 / 0.45), inset -3px 0 7px rgb(120 96 54 / 0.4);
   pointer-events: none;
 }
 /* spine shadow on the left, a wash of light across the cover */
@@ -4298,12 +4301,12 @@ body {
 @media (max-width: 900px) {
   .bm-layout { grid-template-columns: 1fr; gap: 2.25rem; padding-top: clamp(4rem, 10vh, 6rem); }
   .bm-stage { position: static; }
-  .bm-book { width: min(60%, 42vh, 260px); transform: rotateY(-8deg) rotateX(1deg); }
+  .bm-book { width: min(60%, 42vh, 260px); transform: rotateY(-16deg) rotateX(1deg); }
   .bm-step { top: auto; bottom: 1rem; margin-top: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
   .bm-overlay, .bm-backdrop, .bm-book, .bm-panel { animation: none; }
-  .bm-book, .bm-book:hover { transition: none; transform: rotateY(-19deg) rotateX(2deg); }
+  .bm-book, .bm-book:hover { transition: none; transform: rotateY(-25deg) rotateX(2deg); }
 }
 .rm-sleeve-wrap:hover .rm-disc { animation: none; transform: translateX(30%); }
 
