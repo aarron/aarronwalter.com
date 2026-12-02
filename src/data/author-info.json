@@ -20,7 +20,7 @@
   "Fido Nesti": {
     "name": "Fido Nesti",
     "bio": "Fido Nesti (born 1971) is a Brazilian illustrator and comic book artist.",
-    "photoUrl": null,
+    "photoUrl": "/authors/fido-nesti.jpg",
     "birthYear": "1971",
     "olKey": "OL8362974A",
     "olUrl": "https://openlibrary.org/authors/OL8362974A"
@@ -28,7 +28,7 @@
   "Brad Tolinski": {
     "name": "Brad Tolinski",
     "bio": "Brad Tolinski is an American journalist who was the editor-in-chief of Guitar World Magazine for 25 years (1989–2015). He also served as editorial director of NewBay Media's music division, which also includes Guitar Aficionado and Revolver magazines.",
-    "photoUrl": null,
+    "photoUrl": "/authors/brad-tolinski.jpg",
     "birthYear": null,
     "olKey": "OL7022051A",
     "olUrl": "https://openlibrary.org/authors/OL7022051A",
@@ -37,7 +37,7 @@
   "Alan di Perna": {
     "name": "Alan di Perna",
     "bio": "Alan di Perna is an American music journalist who has written about popular music and culture since 1980. A longtime contributing editor at Guitar World, he has also written for Billboard and Rolling Stone and authored several books on guitar and rock history, including Play It Loud.",
-    "photoUrl": null,
+    "photoUrl": "/authors/alan-di-perna.jpg",
     "birthYear": null,
     "olKey": "OL2786122A",
     "olUrl": "https://openlibrary.org/authors/OL2786122A"
@@ -45,7 +45,7 @@
   "Peter Ames Carlin": {
     "name": "Peter Ames Carlin",
     "bio": "Peter Ames Carlin is an American journalist, critic and biographer who has written for publications such as People magazine, The New York Times Magazine, The Los Angeles Times Magazine, and The Oregonian.",
-    "photoUrl": null,
+    "photoUrl": "/authors/peter-ames-carlin.jpg",
     "birthYear": "1963",
     "olKey": "OL2956079A",
     "olUrl": "https://openlibrary.org/authors/OL2956079A",
@@ -80,7 +80,7 @@
   "Bob Spitz": {
     "name": "Bob Spitz",
     "bio": "Bob Spitz is an American journalist and author best known for biographies of major cultural figures, including Reagan: An American Journey, the New York Times bestsellers The Beatles: The Biography and Dearie: The Remarkable Life of Julia Child, as well as books about Bob Dylan and the Woodstock festival.",
-    "photoUrl": null,
+    "photoUrl": "/authors/bob-spitz.jpg",
     "birthYear": null,
     "olKey": "OL581376A",
     "olUrl": "https://openlibrary.org/authors/OL581376A",
@@ -205,7 +205,7 @@
   "Patrick Ryan": {
     "name": "Patrick Ryan",
     "bio": "Patrick Eugene Ryan is an American novelist and short story writer. His books include short stories collections Send Me (2006) and The Dream Life of Astronauts, as well as three novels for young adults: Saints of Augustine (2008), In Mike We Trust (2009), Gemini Bites (2011), and his latest novel for adults Buckeye (2025).",
-    "photoUrl": null,
+    "photoUrl": "/authors/patrick-ryan.jpg",
     "birthYear": "1965",
     "olKey": "OL2094989A",
     "olUrl": "https://openlibrary.org/authors/OL2094989A",
@@ -258,7 +258,7 @@
   "Sebastian Mallaby": {
     "name": "Sebastian Mallaby",
     "bio": "Sebastian Christopher Peter Mallaby is an English journalist and author, Paul A. Volcker senior fellow for international economics at the Council on Foreign Relations (CFR), and contributing columnist at The Washington Post.",
-    "photoUrl": null,
+    "photoUrl": "/authors/sebastian-mallaby.jpg",
     "birthYear": "1964",
     "olKey": "OL609423A",
     "olUrl": "https://openlibrary.org/authors/OL609423A",
@@ -402,7 +402,7 @@
   "Camille Peri": {
     "name": "Camille Peri",
     "bio": null,
-    "photoUrl": null,
+    "photoUrl": "/authors/camille-peri.jpg",
     "birthYear": null,
     "olKey": "OL2630056A",
     "olUrl": "https://openlibrary.org/authors/OL2630056A"
@@ -428,7 +428,7 @@
   "Richard Cockett": {
     "name": "Richard Cockett",
     "bio": "Richard Cockett (born 1961) is a British historian, journalist and author. He is a regional editor of The Economist, with experience in Mexico, Central America, Africa and Singapore, and was previously a senior lecturer in politics and history at Royal Holloway, University of London.",
-    "photoUrl": null,
+    "photoUrl": "/authors/richard-cockett.jpg",
     "birthYear": "1961",
     "olKey": "OL508779A",
     "olUrl": "https://openlibrary.org/authors/OL508779A",
@@ -455,7 +455,7 @@
   "Annaka Harris": {
     "name": "Annaka Harris",
     "bio": "Annaka Harris is an American writer. Her work touches on neuroscience, meditation, philosophy of mind and consciousness. She is the author of the New York Times bestseller Conscious: A Brief Guide to the Fundamental Mystery of the Mind (2019) and the children's book I Wonder (2013).",
-    "photoUrl": null,
+    "photoUrl": "/authors/annaka-harris.jpg",
     "birthYear": null,
     "olKey": "OL7416672A",
     "olUrl": "https://openlibrary.org/authors/OL7416672A",
@@ -518,7 +518,7 @@
   "Allison Pugh": {
     "name": "Allison J. Pugh",
     "bio": null,
-    "photoUrl": null,
+    "photoUrl": "/authors/allison-pugh.jpg",
     "birthYear": null,
     "olKey": "OL5207448A",
     "olUrl": "https://openlibrary.org/authors/OL5207448A"
@@ -607,7 +607,7 @@
   "Michael Finkel": {
     "name": "Michael Finkel",
     "bio": "Michael Finkel is a journalist and memoirist, who has written non-fiction books about criminals and marginals.",
-    "photoUrl": null,
+    "photoUrl": "/authors/michael-finkel.jpg",
     "birthYear": null,
     "olKey": "OL1394530A",
     "olUrl": "https://openlibrary.org/authors/OL1394530A",
@@ -812,7 +812,7 @@
   "Michael Spitzer": {
     "name": "Michael Spitzer",
     "bio": "Michael Spitzer is a British musicologist and academic.",
-    "photoUrl": null,
+    "photoUrl": "/authors/michael-spitzer.jpg",
     "birthYear": null,
     "olKey": "OL5209610A",
     "olUrl": "https://openlibrary.org/authors/OL5209610A",
@@ -864,7 +864,7 @@
   "Tim Mackintosh-Smith": {
     "name": "Tim Mackintosh-Smith",
     "bio": "Tim Mackintosh-Smith is a British Arabist, writer, traveller, lecturer and translator. He has written numerous books on the Middle East, won several awards and has presented a major BBC television series.",
-    "photoUrl": null,
+    "photoUrl": "/authors/tim-mackintosh-smith.jpg",
     "birthYear": null,
     "olKey": "OL7393814A",
     "olUrl": "https://openlibrary.org/authors/OL7393814A",
@@ -1121,7 +1121,7 @@
   "Jan Swafford": {
     "name": "Jan Swafford",
     "bio": "Jan Swafford is an American author and composer. He earned his Bachelor of Arts magna cum laude from Harvard College and his M.M.A. and D.M.A. from the Yale School of Music. His teachers included Earl Kim at Harvard, Jacob Druckman at Yale, and Betsy Jolas at Tanglewood.",
-    "photoUrl": null,
+    "photoUrl": "/authors/jan-swafford.jpg",
     "birthYear": "1946",
     "olKey": "OL394571A",
     "olUrl": "https://openlibrary.org/authors/OL394571A",
@@ -1184,7 +1184,7 @@
   "Kevin Bethune": {
     "name": "Kevin G. Bethune",
     "bio": null,
-    "photoUrl": null,
+    "photoUrl": "/authors/kevin-bethune.jpg",
     "birthYear": null,
     "olKey": "OL9798428A",
     "olUrl": "https://openlibrary.org/authors/OL9798428A"
@@ -1211,7 +1211,7 @@
   "Marjorie Ingall": {
     "name": "Marjorie Ingall",
     "bio": "Marjorie Ingall is an American writer of non-fiction. Her work has focused on topics including parenting, Jewish culture, women's health, and humor.",
-    "photoUrl": null,
+    "photoUrl": "/authors/marjorie-ingall.jpg",
     "birthYear": null,
     "olKey": "OL536387A",
     "olUrl": "https://openlibrary.org/authors/OL536387A",
@@ -1319,12 +1319,12 @@
   },
   "Ernest Davis": {
     "name": "Ernest Davis",
-    "bio": "Annabel Davis-Goff is an Irish novelist, academic, screenwriter and advocate, active in the United States.",
-    "photoUrl": null,
+    "bio": "Ernest Davis is a professor of computer science at New York University’s Courant Institute of Mathematical Sciences. With the cognitive scientist Gary Marcus he wrote Rebooting AI: Building Artificial Intelligence We Can Trust, and his research centers on commonsense reasoning and representing knowledge about the everyday physical world.",
+    "photoUrl": "/authors/ernest-davis.jpg",
     "birthYear": null,
     "olKey": null,
     "olUrl": null,
-    "wikiUrl": "https://en.wikipedia.org/wiki/Annabel_Davis-Goff"
+    "wikiUrl": null
   },
   "Ted Chiang": {
     "name": "Ted Chiang",
@@ -1481,7 +1481,7 @@
   "Priya Parker": {
     "name": "Priya Parker",
     "bio": null,
-    "photoUrl": null,
+    "photoUrl": "/authors/priya-parker.jpg",
     "birthYear": null,
     "olKey": "OL5208147A",
     "olUrl": "https://openlibrary.org/authors/OL5208147A"
@@ -1576,7 +1576,7 @@
   },
   "Adam Grant": {
     "name": "Adam Grant",
-    "bio": "Playwright / Scholastic Press writer. Not sure if this is one or two authors, but definitely not the same as business writer who they were conflated with.",
+    "bio": "Adam Grant is an organizational psychologist at the Wharton School, where he has been a top-rated professor, and the author of books including Give and Take, Originals, Think Again, and Hidden Potential. He hosts the TED podcast WorkLife and writes widely on motivation and the science of work.",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Adam_Grant_at_the_2023_World_Economic_Forum_%2852693537938%29.jpg/330px-Adam_Grant_at_the_2023_World_Economic_Forum_%2852693537938%29.jpg",
     "birthYear": "1981",
     "olKey": "OL7863819A",
@@ -1722,7 +1722,7 @@
   "Kieran Setiya": {
     "name": "Kieran Setiya",
     "bio": "Kieran Setiya is a professor of philosophy at the Massachusetts Institute of Technology. He was born in Hull, UK and educated at Hymers College. He is known for his work in ethics, epistemology, and the philosophy of mind. Setiya is a co-editor of Philosophers' Imprint.",
-    "photoUrl": null,
+    "photoUrl": "/authors/kieran-setiya.jpg",
     "birthYear": null,
     "olKey": "OL2770165A",
     "olUrl": "https://openlibrary.org/authors/OL2770165A",
@@ -1740,7 +1740,7 @@
   "Oliver Roeder": {
     "name": "Oliver Roeder",
     "bio": null,
-    "photoUrl": null,
+    "photoUrl": "/authors/oliver-roeder.jpg",
     "birthYear": null,
     "olKey": "OL7996858A",
     "olUrl": "https://openlibrary.org/authors/OL7996858A"
@@ -1757,7 +1757,7 @@
   "BJ Miller": {
     "name": "BJ Miller",
     "bio": "Bruce L. Miller Jr. is an American physician, author, and speaker. He is a practicing hospice and palliative medicine physician and is best known for his 2015 TED Talk, \"What Really Matters at the End of Life\". Miller has been on the teaching faculty at UCSF School of Medicine since 2007.",
-    "photoUrl": null,
+    "photoUrl": "/authors/bj-miller.jpg",
     "birthYear": null,
     "olKey": "OL7498022A",
     "olUrl": "https://openlibrary.org/authors/OL7498022A",
@@ -1836,7 +1836,7 @@
   "Brad Stulberg": {
     "name": "Brad Stulberg",
     "bio": null,
-    "photoUrl": null,
+    "photoUrl": "/authors/brad-stulberg.jpg",
     "birthYear": null,
     "olKey": "OL7520972A",
     "olUrl": "https://openlibrary.org/authors/OL7520972A"
@@ -1878,11 +1878,11 @@
   },
   "Jeremy Smith": {
     "name": "Jeremy Smith",
-    "bio": "Jeremy Adam Smith is the editor of Greater Good magazine, which is published by the UC Berkeley Greater Good Science Center. He is also the author or co-editor of five books, founding editor of Shareable.net, and an investigative journalist and essayist whose work focuses on education, family, and community life.",
-    "photoUrl": null,
+    "bio": "Jeremy N. Smith is an American author based in Missoula, Montana. He wrote Epic Measures: One Doctor. Seven Billion Patients., about the researcher Christopher Murray and the global effort to measure the health of everyone on earth, as well as Breaking and Entering. His writing has appeared in The Atlantic, Discover, and other publications.",
+    "photoUrl": "/authors/jeremy-smith.jpg",
     "birthYear": null,
-    "olKey": "OL2642542A",
-    "olUrl": "https://openlibrary.org/authors/OL2642542A",
-    "wikiUrl": "https://en.wikipedia.org/wiki/Jeremy_Adam_Smith"
+    "olKey": null,
+    "olUrl": null,
+    "wikiUrl": null
   }
 }
