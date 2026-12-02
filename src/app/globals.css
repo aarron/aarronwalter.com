@@ -4025,6 +4025,7 @@ body {
    ───────────────────────────────────────────────────────────────────────── */
 .bm-overlay {
   --bm-fg: #F2EFE8;
+  --bm-body: rgb(242 239 232 / 0.82);
   --bm-muted: rgb(242 239 232 / 0.58);
   --bm-line: rgb(242 239 232 / 0.14);
   --bm-accent: #85D2FF;
@@ -4154,7 +4155,7 @@ body {
   font-family: "aktiv-grotesk", sans-serif;
   font-size: 0.75rem;
   font-weight: 700;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--bm-muted);
   margin: 0 0 1rem;
@@ -4168,12 +4169,12 @@ body {
   color: var(--bm-fg);
   margin: 0;
 }
-.bm-author { font-size: 1.125rem; margin: 0.7rem 0 0; color: var(--bm-fg); opacity: 0.85; }
+.bm-author { font-size: 1.125rem; font-weight: 500; margin: 0.7rem 0 0; color: var(--bm-body); }
 
 .bm-overview {
   font-size: 1.0625rem;
   line-height: 1.7;
-  color: rgb(242 239 232 / 0.86);
+  color: var(--bm-body);
   margin: 1.6rem 0 0;
   max-width: 40rem;
 }
@@ -4185,7 +4186,7 @@ body {
   padding: 0.25rem 0.65rem;
   border: 1px solid var(--bm-line);
   border-radius: 2rem;
-  color: rgb(242 239 232 / 0.82);
+  color: var(--bm-body);
   text-transform: capitalize;
 }
 
@@ -4214,6 +4215,9 @@ body {
 .bm-author-photo {
   width: 92px;
   height: 124px;
+  /* Nudge down so the photo's top edge meets the first line's cap-height,
+     not the line box (which starts ~5px higher because of the leading). */
+  margin-top: 0.3rem;
   border-radius: 4px;
   object-fit: cover;
   object-position: top;
@@ -4222,8 +4226,8 @@ body {
   background: #1A1C21;
 }
 .bm-author-body { min-width: 0; }
-.bm-author-name { font-weight: 700; margin: 0 0 0.85rem; line-height: 1.25; color: var(--bm-fg); }
-.bm-author-bio { font-size: 0.9375rem; line-height: 1.65; color: rgb(242 239 232 / 0.8); margin: 0.5rem 0 0; }
+.bm-author-name { font-size: 1.0625rem; font-weight: 700; margin: 0 0 1.1rem; line-height: 1.25; color: var(--bm-fg); }
+.bm-author-bio { font-size: 0.9375rem; line-height: 1.65; color: var(--bm-body); margin: 0; }
 .bm-author-link { display: inline-block; margin-top: 0.6rem; color: var(--bm-accent); font-size: 0.8125rem; font-weight: 700; text-decoration: none; }
 .bm-author-link:hover { text-decoration: underline; }
 .bm-muted { color: var(--bm-muted); font-weight: 400; }

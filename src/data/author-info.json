@@ -44,7 +44,7 @@
   },
   "Peter Ames Carlin": {
     "name": "Peter Ames Carlin",
-    "bio": "American journalist, critic and biographer",
+    "bio": "Peter Ames Carlin is an American journalist, critic and biographer who has written for publications such as People magazine, The New York Times Magazine, The Los Angeles Times Magazine, and The Oregonian.",
     "photoUrl": null,
     "birthYear": "1963",
     "olKey": "OL2956079A",
@@ -115,11 +115,12 @@
   },
   "Bruce Springsteen": {
     "name": "Bruce Springsteen",
-    "bio": "American rock musician",
+    "bio": "Bruce Frederick Joseph Springsteen is an American singer, songwriter, and musician. Nicknamed \"the Boss\", Springsteen has released 21 studio albums spanning six decades; most feature the E Street Band, his backing band since 1972.",
     "photoUrl": "https://covers.openlibrary.org/a/id/14415500-L.jpg",
     "birthYear": "1949",
     "olKey": "OL233264A",
-    "olUrl": "https://openlibrary.org/authors/OL233264A"
+    "olUrl": "https://openlibrary.org/authors/OL233264A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Bruce_Springsteen"
   },
   "Peter Guralnick": {
     "name": "Peter Guralnick",
@@ -141,11 +142,12 @@
   },
   "Christopher Buehlman": {
     "name": "Christopher Buehlman",
-    "bio": "American writer",
+    "bio": "Christopher Buehlman is an American novelist, comedian, playwright, and poet from St. Petersburg, Florida.",
     "photoUrl": "https://covers.openlibrary.org/a/id/14852095-L.jpg",
     "birthYear": "1969",
     "olKey": "OL6937989A",
-    "olUrl": "https://openlibrary.org/authors/OL6937989A"
+    "olUrl": "https://openlibrary.org/authors/OL6937989A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Christopher_Buehlman"
   },
   "Cormac McCarthy": {
     "name": "Cormac McCarthy",
@@ -211,7 +213,7 @@
   },
   "Maggie Haberman": {
     "name": "Maggie Haberman",
-    "bio": "American journalist",
+    "bio": "Maggie Lindsy Haberman is an American journalist, a White House correspondent for The New York Times, and a political analyst for CNN. She previously worked as a political reporter for the New York Post, the New York Daily News, and Politico.",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Pulitzer2018-maggie-haberman-20180530-wp.jpg/330px-Pulitzer2018-maggie-haberman-20180530-wp.jpg",
     "birthYear": "1973",
     "olKey": "OL1397630A",
@@ -246,11 +248,12 @@
   },
   "Kim Stanley Robinson": {
     "name": "Kim Stanley Robinson",
-    "bio": "American science fiction writer",
+    "bio": "Kim Stanley Robinson is an American science fiction writer best known for his Mars trilogy of novels. Many of his novels and stories have ecological, cultural, and political themes, featuring scientists as heroes.",
     "photoUrl": "https://covers.openlibrary.org/a/id/14855819-L.jpg",
     "birthYear": "1952",
     "olKey": "OL19986A",
-    "olUrl": "https://openlibrary.org/authors/OL19986A"
+    "olUrl": "https://openlibrary.org/authors/OL19986A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Kim_Stanley_Robinson"
   },
   "Sebastian Mallaby": {
     "name": "Sebastian Mallaby",
@@ -355,7 +358,7 @@
   },
   "Dan Jones": {
     "name": "Dan Jones",
-    "bio": "British historian and journalist",
+    "bio": "Daniel Gwynne Jones is a British popular historian, novelist, television presenter, and journalist. He attended Pembroke College, Cambridge.",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Dan_Jones%2C_Waterstones%2C_Piccadilly%2C_London%2C_4_December_2025.jpg/330px-Dan_Jones%2C_Waterstones%2C_Piccadilly%2C_London%2C_4_December_2025.jpg",
     "birthYear": "1981",
     "olKey": "OL7163768A",
@@ -424,7 +427,7 @@
   },
   "Richard Cockett": {
     "name": "Richard Cockett",
-    "bio": "Richard Cockett is a British historian, journalist and author.",
+    "bio": "Richard Cockett (born 1961) is a British historian, journalist and author. He is a regional editor of The Economist, with experience in Mexico, Central America, Africa and Singapore, and was previously a senior lecturer in politics and history at Royal Holloway, University of London.",
     "photoUrl": null,
     "birthYear": "1961",
     "olKey": "OL508779A",
@@ -460,11 +463,12 @@
   },
   "Stephen Chbosky": {
     "name": "Stephen Chbosky",
-    "bio": "Photo source: https://www.simonandschuster.com/authors/Stephen-Chbosky/1843916",
+    "bio": "Stephen Chbosky is an American film director, screenwriter, and author. He is best known for writing the bestselling coming-of-age novel The Perks of Being a Wallflower (1999), and writing and directing its 2012 film adaptation. He also directed the drama Wonder (2017) and the 2021 film adaptation of Dear Evan Hansen.",
     "photoUrl": "https://covers.openlibrary.org/a/id/8347418-L.jpg",
     "birthYear": "1970",
     "olKey": "OL76675A",
-    "olUrl": "https://openlibrary.org/authors/OL76675A"
+    "olUrl": "https://openlibrary.org/authors/OL76675A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Stephen_Chbosky"
   },
   "Lev Grossman": {
     "name": "Lev Grossman",
@@ -566,12 +570,13 @@
   },
   "Joseph Heller": {
     "name": "Joseph Heller",
-    "bio": "An American satirical novelist, short story writer and playwright.",
+    "bio": "Joseph Heller was an American author of novels, short stories, plays, and screenplays. His best-known work is his debut novel Catch-22 (1961), a satire on war and bureaucracy, whose title has become a synonym for an absurd or contradictory choice. He was nominated for the Nobel Prize in Literature twice, in 1972 and 1975.",
     "photoUrl": "https://covers.openlibrary.org/a/id/6742410-L.jpg",
     "birthYear": "1923",
     "olKey": "OL33512A",
     "olUrl": "https://openlibrary.org/authors/OL33512A",
-    "deathYear": "1999"
+    "deathYear": "1999",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Joseph_Heller"
   },
   "David Quammen": {
     "name": "David Quammen",
@@ -751,7 +756,7 @@
   },
   "Kara Swisher": {
     "name": "Kara Swisher",
-    "bio": "American journalist who has covered the business of the internet since 1994.",
+    "bio": "Kara Anne Swisher is an American journalist. She has covered the business of the internet since 1994. As of 2023, Swisher was a contributing editor at New York Magazine, the host of On with Kara Swisher, and co-host of the Pivot podcast.",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Kara_Swisher_crop.jpg/330px-Kara_Swisher_crop.jpg",
     "birthYear": "1962",
     "olKey": "OL401194A",
@@ -834,7 +839,7 @@
   "Sy Montgomery": {
     "name": "Sy Montgomery",
     "bio": "Sy Montgomery is an American naturalist, author, and scriptwriter who writes for children as well as adults.",
-    "photoUrl": null,
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Sy_Montgomery_2018.jpg/500px-Sy_Montgomery_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "birthYear": "1958",
     "olKey": "OL218131A",
     "olUrl": "https://openlibrary.org/authors/OL218131A",
@@ -904,10 +909,11 @@
   "Susan Magsamen": {
     "name": "Susan Magsamen",
     "bio": "Susan Magsamen is the founder and director of the International Arts + Mind Lab, the Center for Applied Neuroaesthetics at Johns Hopkins University School of Medicine, and co-director of the NeuroArts Blueprint. Her work applies arts-based approaches to health, child development, education, and social equity.",
-    "photoUrl": null,
-    "birthYear": null,
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/SandraMagsamen2019-127_2_copy.jpg/330px-SandraMagsamen2019-127_2_copy.jpg",
+    "birthYear": "1959",
     "olKey": "OL3690591A",
-    "olUrl": "https://openlibrary.org/authors/OL3690591A"
+    "olUrl": "https://openlibrary.org/authors/OL3690591A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Sandra_Magsamen"
   },
   "Isak Dinesen": {
     "name": "Isak Dinesen",
@@ -957,11 +963,12 @@
   },
   "Nana Kwame Adjei-Brenyah": {
     "name": "Nana Kwame Adjei-Brenyah",
-    "bio": "American speculative fiction author",
+    "bio": "Nana Kwame Adjei-Brenyah is an American speculative fiction author who wrote the short-story collection Friday Black (2018) and the novel Chain-Gang All-Stars (2023). He was named a \"5 under 35\" honoree by the National Book Foundation in 2018 and won the PEN/Jean Stein Book Award in 2019.",
     "photoUrl": "https://covers.openlibrary.org/a/id/14534029-L.jpg",
     "birthYear": "1991",
     "olKey": "OL7544392A",
-    "olUrl": "https://openlibrary.org/authors/OL7544392A"
+    "olUrl": "https://openlibrary.org/authors/OL7544392A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Nana_Kwame_Adjei-Brenyah"
   },
   "Tara Westover": {
     "name": "Tara Westover",
@@ -1135,7 +1142,8 @@
     "photoUrl": "https://covers.openlibrary.org/a/id/7283031-L.jpg",
     "birthYear": null,
     "olKey": "OL133986A",
-    "olUrl": "https://openlibrary.org/authors/OL133986A"
+    "olUrl": "https://openlibrary.org/authors/OL133986A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Marcus_Aurelius"
   },
   "Dale Carnegie": {
     "name": "Dale Carnegie",
@@ -1159,9 +1167,10 @@
     "name": "Katherine May",
     "bio": "Katherine May is an internationally renowned writer, podcaster and speaker whose work touches on nature, spirituality, slow living and neurodivergence. Her hybrid memoir Wintering was a global bestseller, adapted as BBC Radio 4’s Book of the Week, and shortlisted for the Porchlight and Barnes & Noble Book of the Year.",
     "photoUrl": "https://covers.openlibrary.org/a/id/15160821-L.jpg",
-    "birthYear": null,
+    "birthYear": "1977",
     "olKey": "OL235838A",
-    "olUrl": "https://openlibrary.org/authors/OL235838A"
+    "olUrl": "https://openlibrary.org/authors/OL235838A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Katherine_May"
   },
   "E.M. Forster": {
     "name": "E. M. Forster",
@@ -1191,7 +1200,7 @@
   },
   "Miles Davis": {
     "name": "Miles Davis",
-    "bio": "Highly influential jazz trumpeter, bandleader, composer and innovator.",
+    "bio": "Miles Dewey Davis III was an American trumpeter, bandleader, composer, and painter. He is among the most influential and acclaimed figures in the history of jazz and 20th-century music.",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Miles_Davis_by_Palumbo_cropped.jpg/330px-Miles_Davis_by_Palumbo_cropped.jpg",
     "birthYear": "1926",
     "olKey": "OL4359245A",
@@ -1301,7 +1310,7 @@
   },
   "Gretchen Rubin": {
     "name": "Gretchen Rubin",
-    "bio": "Gretchen Craft Rubin is an American author, blogger and speaker.",
+    "bio": "Gretchen Craft Rubin (born December 14, 1965) is an American author, blogger and speaker.",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/9.21.14GretchenRubinByLuigiNovi1.jpg/330px-9.21.14GretchenRubinByLuigiNovi1.jpg",
     "birthYear": "1965",
     "olKey": "OL2747599A",
@@ -1319,19 +1328,21 @@
   },
   "Ted Chiang": {
     "name": "Ted Chiang",
-    "bio": "American science fiction writer",
+    "bio": "Ted Chiang is an American science fiction writer, whose work has won four Nebula awards, four Hugo awards, the John W. Campbell Award for Best New Writer, and six Locus awards. He has published the short story collections Stories of Your Life and Others (2002) and Exhalation: Stories (2019).",
     "photoUrl": "https://covers.openlibrary.org/a/id/14853116-L.jpg",
     "birthYear": "1967",
     "olKey": "OL1604887A",
-    "olUrl": "https://openlibrary.org/authors/OL1604887A"
+    "olUrl": "https://openlibrary.org/authors/OL1604887A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Ted_Chiang"
   },
   "David Sedaris": {
     "name": "David Sedaris",
-    "bio": "David Raymond Sedaris is an American humorist, comedian, author, and radio contributor",
+    "bio": "David Raymond Sedaris is an American humorist, comedian, author, and radio contributor. He was publicly recognized in 1992 when National Public Radio broadcast his essay \"Santaland Diaries\". He published his first collection of essays and short stories, Barrel Fever, in 1994.",
     "photoUrl": "https://covers.openlibrary.org/a/id/5792418-L.jpg",
     "birthYear": "1956",
     "olKey": "OL393550A",
-    "olUrl": "https://openlibrary.org/authors/OL393550A"
+    "olUrl": "https://openlibrary.org/authors/OL393550A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/David_Sedaris"
   },
   "Ed Catmull": {
     "name": "Ed Catmull",
@@ -1408,9 +1419,10 @@
     "name": "Neil Howe",
     "bio": "Neil Howe is a historian, economist, and demographer who writes and speaks frequently on generations, the economy, and social change. He is the nation’s leading thinker on who today’s generations are, what motivates them, and how they will shape America’s future.",
     "photoUrl": "https://covers.openlibrary.org/a/id/8401689-L.jpg",
-    "birthYear": null,
+    "birthYear": "1951",
     "olKey": "OL841448A",
-    "olUrl": "https://openlibrary.org/authors/OL841448A"
+    "olUrl": "https://openlibrary.org/authors/OL841448A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Neil_Howe"
   },
   "Virginia Woolf": {
     "name": "Virginia Woolf",
@@ -1529,12 +1541,13 @@
   },
   "Robert Wright": {
     "name": "Robert Wright",
-    "bio": null,
-    "photoUrl": null,
+    "bio": "Richard Nathaniel Wright was an American author of novels, short stories, poems, and non-fiction. Much of his literature concerns racial themes, especially related to the plight of African Americans during the late 19th to mid 20th centuries suffering discrimination and violence.",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Richard_Wright.jpg/330px-Richard_Wright.jpg",
     "birthYear": null,
     "olKey": "OL2757469A",
     "olUrl": "https://openlibrary.org/authors/OL2757469A",
-    "deathYear": "1626"
+    "deathYear": "1626",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Richard_Wright_(author)"
   },
   "Paulo Coelho": {
     "name": "Paulo Coelho",
@@ -1554,7 +1567,7 @@
   },
   "Heather Morris": {
     "name": "Heather Morris",
-    "bio": "New Zealand author, now living in Australia. Also worked as screenwriter",
+    "bio": "Heather Elizabeth Morris is an American actress, dancer, and singer. She played the role of Brittany S. Pierce in the Fox musical comedy-drama series Glee.",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Heather_Morris_by_Gage_Skidmore.jpg/330px-Heather_Morris_by_Gage_Skidmore.jpg",
     "birthYear": "1953",
     "olKey": "OL7538938A",
@@ -1609,7 +1622,7 @@
   },
   "Oliver Burkeman": {
     "name": "Oliver Burkeman",
-    "bio": "British author and journalist",
+    "bio": "Oliver Burkeman is a British author and journalist, formerly writing the weekly column \"This Column Will Change Your Life\" for the newspaper The Guardian. In 2021, he published Four Thousand Weeks: Time Management for Mortals, a self-help book on the philosophy and psychology of time management and happiness.",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Brainwash_Festival_2015_-_Oliver_Burkeman_%284%29.jpg/330px-Brainwash_Festival_2015_-_Oliver_Burkeman_%284%29.jpg",
     "birthYear": "1975",
     "olKey": "OL7143549A",
@@ -1664,11 +1677,12 @@
   },
   "Ray Dalio": {
     "name": "Ray Dalio",
-    "bio": "American Investor and founder of Bridgewater",
+    "bio": "Raymond Thomas Dalio is an American billionaire investor and founder of Bridgewater Associates, one of the world's largest hedge funds.",
     "photoUrl": "https://covers.openlibrary.org/a/id/8092280-L.jpg",
-    "birthYear": null,
+    "birthYear": "1949",
     "olKey": "OL7402633A",
-    "olUrl": "https://openlibrary.org/authors/OL7402633A"
+    "olUrl": "https://openlibrary.org/authors/OL7402633A",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Ray_Dalio"
   },
   "Anonymous": {
     "name": "Anonymous",
