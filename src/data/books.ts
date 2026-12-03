@@ -78,7 +78,7 @@ export const books: Book[] = [
   { title: 'Erasure', author: 'Percival Everett', year: 2025, favorite: true },
   { title: 'The Last Human Job', author: 'Allison Pugh', year: 2025, favorite: false },
   { title: "The Devil's Hand", author: 'Jack Carr', year: 2025, favorite: false },
-  { title: 'The Hobbit', author: 'J.R.R. Tolkien', year: 2025, favorite: false },
+  { title: 'The Hobbit', author: 'J.R.R. Tolkien', year: 2025, favorite: true },
   { title: 'East of Eden', author: 'John Steinbeck', year: 2025, favorite: true },
   { title: 'In the Blood', author: 'Jack Carr', year: 2025, favorite: false },
   { title: 'The Bourne Supremacy', author: 'Robert Ludlum', year: 2025, favorite: false },
