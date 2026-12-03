@@ -12,11 +12,10 @@ type BookWithMeta = Book & { meta: BookMeta }
 // Lowercase and strip accents so "miserables" matches "Les Misérables".
 const fold = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
 
-const SearchIcon = () => (
-  <svg width={14} height={14} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" aria-hidden>
-    <circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" />
-  </svg>
-)
+// Small inline icons (stroke follows the text colour) — same as ListeningGrid
+const iconProps = { width: 14, height: 14, viewBox: '0 0 24 24', fill: 'none', stroke: 'currentColor', strokeWidth: 2, strokeLinecap: 'round' as const, strokeLinejoin: 'round' as const, 'aria-hidden': true }
+const FilterIcon = () => <svg {...iconProps}><path d="M3 5h18l-7 8.5V19l-4 2v-7.5z" /></svg>
+const SearchIcon = () => <svg {...iconProps}><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
 
 interface Props {
   booksByYear: Record<number, BookWithMeta[]>
@@ -121,60 +120,58 @@ export default function ReadingGrid({ booksByYear, years, initialSlug }: Props) 
   const current = modal ? bySlug.get(modal.slug) : undefined
   const navIndex = modal ? modal.nav.indexOf(modal.slug) : -1
 
-  const matchCount = ordered.length
+  const totalBooks = useMemo(() => years.reduce((n, y) => n + booksByYear[y].length, 0), [years, booksByYear])
+  const filtering = favOnly || activeYear !== null || !!query
 
   return (
     <>
-      {/* ── Search ── */}
-      <div className="reading-search">
-        <label className="record-search-wrap">
-          <SearchIcon />
-          <input
-            type="search"
-            className="record-search reading-search-input"
-            placeholder="Search title or author…"
-            value={search}
-            onChange={e => setSearch(e.target.value)}
-            onKeyDown={e => { if (e.key === 'Escape') setSearch('') }}
-            aria-label="Search books"
-          />
-        </label>
-        {query && (
-          <p className="reading-search-count" role="status">
-            {matchCount === 0
-              ? <>No books match “{search.trim()}”.</>
-              : <><strong>{matchCount}</strong> {matchCount === 1 ? 'book matches' : 'books match'} “{search.trim()}”</>}
-          </p>
-        )}
+      {/* ── Toolbar: labelled Filter group (menus + search), same pattern as Listening ── */}
+      <div className="record-toolbar">
+        <div className="record-toolbar-group record-toolbar-group--filter" role="group" aria-labelledby="reading-filter-label">
+          <span id="reading-filter-label" className="record-toolbar-label"><FilterIcon /> Filter</span>
+          <div className="record-toolbar-row">
+            <label className={`record-menu${activeYear !== null ? ' is-set' : ''}`}>
+              <span className="sr-only">Year</span>
+              <select value={activeYear ?? ''} onChange={e => setActiveYear(e.target.value ? Number(e.target.value) : null)}>
+                <option value="">All years</option>
+                {years.map(y => <option key={y} value={y}>{y}</option>)}
+              </select>
+            </label>
+            <label className={`record-menu${favOnly ? ' is-set' : ''}`}>
+              <span className="sr-only">Favorites</span>
+              <select value={favOnly ? 'fav' : 'all'} onChange={e => setFavOnly(e.target.value === 'fav')}>
+                <option value="all">All books</option>
+                <option value="fav">★ Favorites</option>
+              </select>
+            </label>
+            <label className="record-search-wrap">
+              <SearchIcon />
+              <input
+                type="search"
+                className="record-search"
+                placeholder="Search title or author…"
+                value={search}
+                onChange={e => setSearch(e.target.value)}
+                onKeyDown={e => { if (e.key === 'Escape') setSearch('') }}
+                aria-label="Search books"
+              />
+            </label>
+            {filtering && (
+              <button
+                type="button"
+                className="record-clear"
+                onClick={() => { setActiveYear(null); setFavOnly(false); setSearch('') }}
+              >Clear</button>
+            )}
+          </div>
+        </div>
       </div>
 
-      {/* ── Filters ── */}
-      <div className="page-filter-nav">
-        <button
-          className={`page-filter-btn page-fav-btn${favOnly ? ' is-active' : ''}`}
-          onClick={() => { setFavOnly(v => !v); setActiveYear(null) }}
-        >
-          ★ Favorites
-        </button>
-
-        <span className="page-filter-divider" aria-hidden>|</span>
-
-        <button
-          className={`page-filter-btn${activeYear === null ? ' is-active' : ''}`}
-          onClick={() => setActiveYear(null)}
-        >
-          All years
-        </button>
-        {years.map(y => (
-          <button
-            key={y}
-            className={`page-filter-btn${activeYear === y ? ' is-active' : ''}`}
-            onClick={() => setActiveYear(activeYear === y ? null : y)}
-          >
-            {y}
-          </button>
-        ))}
-      </div>
+      <p className="record-count" role="status">
+        <strong>{ordered.length}</strong> {ordered.length === 1 ? 'book' : 'books'}
+        {ordered.length !== totalBooks && <span className="record-count-total"> of {totalBooks}</span>}
+        {ordered.length === 0 && query && <> match “{search.trim()}”</>}
+      </p>
 
       {/* ── Grids by year ── */}
       {sections.map(([year, booksInYear]) => (
