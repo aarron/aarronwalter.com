@@ -45,7 +45,7 @@ export const books: Book[] = [
   { title: 'Maintenance of Everything', author: 'Stewart Brand', year: 2026, favorite: true, coverUrl:'https://covers.openlibrary.org/b/id/15227296-L.jpg' },
   { title: 'The Coming Wave', author: 'Mustafa Suleyman', year: 2026, favorite: false, coverUrl:'https://images-na.ssl-images-amazon.com/images/P/0593593952.01.LZZZZZZZ.jpg' },
   { title: 'True Grit', author: 'Charles Portis', year: 2026, favorite: true, coverUrl:'https://covers.openlibrary.org/b/id/10191683-L.jpg' },
-  { title: 'The Sisters Brothers', author: 'Patrick deWitt', year: 2026, favorite: false, coverUrl:'https://covers.openlibrary.org/b/isbn/9780062041265-L.jpg', description: 'Oregon, 1851. Eli and Charlie Sisters, hired killers in the employ of a man known as the Commodore, ride south to California to find and kill a prospector named Hermann Kermit Warm. Along the way, Eli begins to question the work and the brother he does it with.' },
+  { title: 'The Sisters Brothers', author: 'Patrick deWitt', year: 2026, favorite: false, coverUrl:'https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/87/b0/32/87b032ca-572f-67ca-cb98-b88f2c553db2/9780062041272.jpg/1200x1200bb.jpg' },
 
   // ── 2025 ────────────────────────────────────────────────
   { title: 'Pride and Prejudice', author: 'Jane Austen', year: 2025, favorite: false, coverUrl:'https://m.media-amazon.com/images/I/41K1F3Thx4L._SY445_SX342_QL70_FMwebp_.jpg' },

@@ -3266,5 +3266,19 @@
   },
   "Lights On::Annaka Harris": {
     "coverUrl": "/book-covers/lights-on.jpg"
+  },
+  "The Sisters Brothers::Patrick deWitt": {
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/87/b0/32/87b032ca-572f-67ca-cb98-b88f2c553db2/9780062041272.jpg/1200x1200bb.jpg",
+    "description": "Hermann Kermit Warm is going to die. The enigmatic and powerful man known only as the Commodore has ordered it, and his henchmen, Eli and Charlie Sisters, will make sure of it. Though Eli doesn’t share his brother’s appetite for whiskey and killing, he’s never known anything else. But their prey isn’t an easy mark, and on the road from Oregon City to Warm’s gold-mining claim outside Sacramento, Eli begins to question what he does for a living—and whom he does it for.",
+    "subjects": [
+      "Murder for hire",
+      "Brothers",
+      "Frontier and pioneer life",
+      "Gold mines and mining",
+      "Gunfights",
+      "Western fiction"
+    ],
+    "firstPublished": 2011,
+    "pageCount": 333
   }
 }
