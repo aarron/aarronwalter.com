@@ -9,6 +9,15 @@ import { authorsForBook } from '@/data/authors'
 
 type BookWithMeta = Book & { meta: BookMeta }
 
+// Lowercase and strip accents so "miserables" matches "Les Misérables".
+const fold = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+
+const SearchIcon = () => (
+  <svg width={14} height={14} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+    <circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" />
+  </svg>
+)
+
 interface Props {
   booksByYear: Record<number, BookWithMeta[]>
   years: number[]
@@ -20,6 +29,7 @@ export default function ReadingGrid({ booksByYear, years, initialSlug }: Props) 
   const [modal, setModal] = useState<{ slug: string; nav: string[] } | null>(null)
   const [activeYear, setActiveYear] = useState<number | null>(null)
   const [favOnly, setFavOnly] = useState(false)
+  const [search, setSearch] = useState('')
   const [mounted, setMounted] = useState(false)
 
   useEffect(() => { setMounted(true) }, [])
@@ -27,10 +37,14 @@ export default function ReadingGrid({ booksByYear, years, initialSlug }: Props) 
   const visibleYears = activeYear ? [activeYear] : years
 
   // Sections, in on-screen order, after the favorites / year filters.
+  const query = fold(search.trim())
   const sections = useMemo(() => visibleYears
-    .map(year => [year, booksByYear[year].filter(b => (favOnly ? b.favorite : true))] as const)
+    .map(year => [year, booksByYear[year].filter(b =>
+      (favOnly ? b.favorite : true) &&
+      (!query || fold(b.title).includes(query) || fold(b.author).includes(query))
+    )] as const)
     .filter(([, list]) => list.length > 0),
-    [visibleYears, booksByYear, favOnly])
+    [visibleYears, booksByYear, favOnly, query])
 
   // Flat list of every book currently shown, in order — used for prev/next.
   const ordered = useMemo(() => sections.flatMap(([, list]) => list), [sections])
@@ -107,8 +121,33 @@ export default function ReadingGrid({ booksByYear, years, initialSlug }: Props) 
   const current = modal ? bySlug.get(modal.slug) : undefined
   const navIndex = modal ? modal.nav.indexOf(modal.slug) : -1
 
+  const matchCount = ordered.length
+
   return (
     <>
+      {/* ── Search ── */}
+      <div className="reading-search">
+        <label className="record-search-wrap">
+          <SearchIcon />
+          <input
+            type="search"
+            className="record-search reading-search-input"
+            placeholder="Search title or author…"
+            value={search}
+            onChange={e => setSearch(e.target.value)}
+            onKeyDown={e => { if (e.key === 'Escape') setSearch('') }}
+            aria-label="Search books"
+          />
+        </label>
+        {query && (
+          <p className="reading-search-count" role="status">
+            {matchCount === 0
+              ? <>No books match “{search.trim()}”.</>
+              : <><strong>{matchCount}</strong> {matchCount === 1 ? 'book matches' : 'books match'} “{search.trim()}”</>}
+          </p>
+        )}
+      </div>
+
       {/* ── Filters ── */}
       <div className="page-filter-nav">
         <button
