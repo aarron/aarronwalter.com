@@ -2870,19 +2870,18 @@
     "firstPublished": 1985,
     "pageCount": 354
   },
-  "Run::Ann Patchett": {
-    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Publication/14/12/75/mzi.pmhmyhpd.jpg/1200x1200bb.jpg",
-    "description": "Since their mother's death, Tip and Teddy Doyle have been raised by their loving, possessive, and ambitious father. As the former mayor of Boston, Bernard Doyle wants to see his sons in politics, a dream the boys have never shared. But when an argument in a blinding New England snowstorm inadvertently causes an accident that involves a stranger and her child, all Bernard Doyle cares about is his ability to keep his children—all his children—safe.",
+  "Run: Book One::John Lewis and Andrew Aydin": {
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9781419730696-L.jpg",
+    "description": "The sequel to the graphic novel trilogy March picks up after the 1965 march from Selma to Montgomery and the passage of the Voting Rights Act. John Lewis, then chairman of the Student Nonviolent Coordinating Committee, faces a movement fracturing over nonviolence, the rise of Black Power and the war in Vietnam. Written by Lewis and Andrew Aydin, with art by L. Fury and Nate Powell.",
     "subjects": [
-      "Fiction",
-      "Family secrets",
-      "Literature",
-      "Family relationships",
-      "Adopted children",
-      "Domestic fiction"
+      "Graphic novels",
+      "Nonfiction",
+      "Civil rights movements",
+      "Biography",
+      "History"
     ],
-    "firstPublished": 2007,
-    "pageCount": 304
+    "firstPublished": 2021,
+    "pageCount": null
   },
   "The Sun Also Rises::Ernest Hemingway": {
     "coverUrl": "https://covers.openlibrary.org/b/id/78741-M.jpg",

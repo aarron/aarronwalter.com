@@ -270,7 +270,7 @@ export const books: Book[] = [
 
   // ── 2021 ────────────────────────────────────────────────
   { title: 'Blood Meridian', author: 'Cormac McCarthy', year: 2021, favorite: true },
-  { title: 'Run', author: 'Ann Patchett', year: 2021, favorite: false },
+  { title: 'Run: Book One', author: 'John Lewis and Andrew Aydin', year: 2021, favorite: false },
   { title: 'The Sun Also Rises', author: 'Ernest Hemingway', year: 2021, favorite: false },
   { title: 'The Old Man and the Sea', author: 'Ernest Hemingway', year: 2021, favorite: false },
   { title: 'Beloved', author: 'Toni Morrison', year: 2021, favorite: true },

@@ -1763,13 +1763,24 @@
     "olUrl": "https://openlibrary.org/authors/OL7498022A",
     "wikiUrl": "https://en.wikipedia.org/wiki/BJ_Miller"
   },
-  "Ann Patchett": {
-    "name": "Ann Patchett",
-    "bio": "Ann Patchett was born in Los Angeles, California, and moved with her family to Nashville, Tennessee at age six. She attended Sarah Lawrence College and the University of Iowa Writers' Workshop.",
-    "photoUrl": "https://covers.openlibrary.org/a/id/6257655-L.jpg",
-    "birthYear": "1963",
-    "olKey": "OL248608A",
-    "olUrl": "https://openlibrary.org/authors/OL248608A"
+  "John Lewis": {
+    "name": "John Lewis",
+    "bio": "John Lewis was born in Troy, Alabama, in 1940. A leader of the civil rights movement, he chaired the Student Nonviolent Coordinating Committee, spoke at the 1963 March on Washington and led the 1965 march across the Edmund Pettus Bridge in Selma. He represented Georgia in the U.S. House of Representatives from 1987 until his death in 2020.",
+    "photoUrl": null,
+    "birthYear": "1940",
+    "deathYear": "2020",
+    "olKey": null,
+    "olUrl": null,
+    "wikiUrl": "https://en.wikipedia.org/wiki/John_Lewis"
+  },
+  "Andrew Aydin": {
+    "name": "Andrew Aydin",
+    "bio": "Andrew Aydin worked on John Lewis's congressional staff and co-wrote the graphic novels March and Run with him.",
+    "photoUrl": null,
+    "birthYear": null,
+    "olKey": null,
+    "olUrl": null,
+    "wikiUrl": "https://en.wikipedia.org/wiki/Andrew_Aydin"
   },
   "David Brooks": {
     "name": "David Brooks",

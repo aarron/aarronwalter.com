@@ -3185,6 +3185,13 @@ body {
   border-color: rgb(from var(--signal) r g b / 0.5);
 }
 
+/* Reading page: search field on its own row below the filter pills */
+.reading-search { flex-basis: 100%; }
+.reading-search .record-search { height: 2.25rem; padding-left: 2.25rem; }
+@media (max-width: 640px) {
+  .reading-search, .reading-search .record-search { width: 100%; }
+}
+
 /* Divider between favorites and year filters */
 .page-filter-divider {
   color: rgb(from var(--ink) r g b / 0.6);
