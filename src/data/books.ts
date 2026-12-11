@@ -11,7 +11,6 @@ export interface Book {
 
 export const books: Book[] = [
   // ── 2026 ────────────────────────────────────────────────
-  { title: 'News of the World', author: 'Paulette Jiles', year: 2026, favorite: false },
   { title: 'The Three-Body Problem', author: 'Cixin Liu', year: 2026, favorite: false, coverUrl:'https://covers.openlibrary.org/b/isbn/9780765382030-M.jpg' },
   { title: 'The Dark Forest', author: 'Cixin Liu', year: 2026, favorite: false },
   { title: '1984: The Graphic Novel', author: 'George Orwell and Fido Nesti', year: 2026, favorite: false },
@@ -47,6 +46,7 @@ export const books: Book[] = [
   { title: 'The Coming Wave', author: 'Mustafa Suleyman', year: 2026, favorite: false, coverUrl:'https://images-na.ssl-images-amazon.com/images/P/0593593952.01.LZZZZZZZ.jpg' },
   { title: 'True Grit', author: 'Charles Portis', year: 2026, favorite: true, coverUrl:'https://covers.openlibrary.org/b/id/10191683-L.jpg' },
   { title: 'The Sisters Brothers', author: 'Patrick deWitt', year: 2026, favorite: false, coverUrl:'https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/87/b0/32/87b032ca-572f-67ca-cb98-b88f2c553db2/9780062041272.jpg/1200x1200bb.jpg' },
+  { title: 'News of the World', author: 'Paulette Jiles', year: 2026, favorite: false },
 
   // ── 2025 ────────────────────────────────────────────────
   { title: 'Pride and Prejudice', author: 'Jane Austen', year: 2025, favorite: false, coverUrl:'https://m.media-amazon.com/images/I/41K1F3Thx4L._SY445_SX342_QL70_FMwebp_.jpg' },
