@@ -26881,5 +26881,48 @@
     ],
     "originalYear": 1979,
     "genreSource": "master"
+  },
+  "39040460": {
+    "cover": "https://i.discogs.com/b7Drq-11FVM6WIPcGkEBIQIZDhvToEzHz7GZGxwOlSg/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDQw/NDYwLTE3OTU2MzUx/ODYtNjY1OC5wbmc.jpeg",
+    "thumb": "https://i.discogs.com/e49nh6OuAHgq0SGlKXupkhG9GSnfysUtoQmNwuM4HDU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDQw/NDYwLTE3OTU2MzUx/ODYtNjY1OC5wbmc.jpeg",
+    "genres": [
+      "Jazz"
+    ],
+    "styles": [],
+    "country": null,
+    "tracklist": [
+      {
+        "position": "A1",
+        "title": "After All",
+        "duration": ""
+      },
+      {
+        "position": "A2",
+        "title": "Love Is A Many Splendored Thing",
+        "duration": ""
+      },
+      {
+        "position": "A3",
+        "title": "Chop Shop",
+        "duration": ""
+      },
+      {
+        "position": "B1",
+        "title": "Borrowed Light",
+        "duration": ""
+      },
+      {
+        "position": "B2",
+        "title": "The Builders",
+        "duration": ""
+      },
+      {
+        "position": "B3",
+        "title": "The Star-Crossed Lovers",
+        "duration": ""
+      }
+    ],
+    "originalYear": 2026,
+    "genreSource": "release"
   }
 }

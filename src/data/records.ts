@@ -59,6 +59,7 @@ export const records: VinylRecord[] = [
   { artist: 'Miles Davis', title: 'Volume 1', label: 'Blue Note', format: 'LP, Comp, Mono, Ltd, RE', rating: 4, released: 1994, releaseId: 7251433 },
   { artist: 'Cannonball Adderley', title: 'Somethin\' Else', label: 'Blue Note', format: 'LP, Album, RE, DMM', rating: 5, released: 1985, releaseId: 399639 },
   { artist: 'Dexter Gordon', title: 'Our Man In Paris', label: 'Blue Note', format: 'LP, Album, Mono, Ltd, RE', rating: 5, released: 2013, releaseId: 6805168 },
+  { artist: 'Julian Lage', title: 'The Reservoir Sessions', label: 'Blue Note', format: '12", EP, Ltd, RSD, Transparent Orange', rating: 4, released: 2026, releaseId: 39040460 },
   { artist: 'Professor Longhair', title: 'Rock \'N\' Roll Gumbo', label: 'Blue Star', format: 'LP, Album, Mono', rating: 4, released: 1974, releaseId: 2780500 },
   { artist: 'Kraftwerk', title: 'Radio-Activity', label: 'Capitol Records', format: 'LP, Album, RE', rating: 4, released: 1979, releaseId: 5828247 },
   { artist: 'Crowded House', title: 'Crowded House', label: 'Capitol Records', format: 'LP, Album, All', rating: 2, released: 1986, releaseId: 747153 },
