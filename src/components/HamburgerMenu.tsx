@@ -19,6 +19,7 @@ const TOP_LINKS = [
   { label: 'Listening', href: '/listening' },
   { label: 'Feed',      href: '/feed' },
   { label: 'About',     href: '/about' },
+  { label: 'Résumé',    href: '/resume' },
   { label: 'Contact',   href: '/contact' },
   { label: 'Colophon',  href: '/colophon' },
 ]

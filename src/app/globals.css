@@ -5760,3 +5760,195 @@ body {
   .project.has-image { grid-template-columns: 1fr; grid-template-areas: "shot" "head" "body"; }
   .project-more li { grid-template-columns: 1fr; }
 }
+
+/* ─── Résumé ──────────────────────────────────────────── */
+
+.resume-summary {
+  max-width: 68ch;
+  margin-bottom: clamp(3rem, 6vw, 5rem);
+}
+
+.resume-summary p {
+  font-family: "aktiv-grotesk", sans-serif;
+  font-size: clamp(1rem, 1.35vw, 1.1875rem);
+  line-height: 1.7;
+  letter-spacing: 0.004em;
+  color: rgb(from var(--ink) r g b / 0.82);
+  margin: 0 0 1.1rem;
+}
+
+.resume-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.5rem;
+  margin-top: clamp(1.5rem, 3vw, 2.25rem);
+}
+
+.resume-download {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--signal);
+  color: var(--on-signal);
+  font-family: "aktiv-grotesk", sans-serif;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  text-decoration: none;
+  padding: 0.75rem 1.25rem;
+  border-radius: 6px;
+  transition: background 0.18s ease, transform 0.18s ease;
+}
+
+.resume-download:hover {
+  background: var(--signal-strong);
+  transform: translateY(-1px);
+}
+
+.resume-download:focus-visible {
+  outline: 2px solid var(--signal);
+  outline-offset: 3px;
+}
+
+.resume-availability {
+  font-family: "aktiv-grotesk", sans-serif;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  letter-spacing: 0.01em;
+  color: rgb(from var(--ink) r g b / 0.6);
+  max-width: 34ch;
+}
+
+.resume-entries {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.resume-entry {
+  padding-bottom: clamp(1.5rem, 3vw, 2.25rem);
+  margin-bottom: clamp(1.5rem, 3vw, 2.25rem);
+  border-bottom: 1px solid rgb(from var(--ink) r g b / 0.08);
+}
+
+.resume-entry:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.resume-entry-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 1.5rem;
+}
+
+.resume-entry-name {
+  font-family: 'Lineca', sans-serif;
+  font-size: clamp(1.3rem, 2.1vw, 1.75rem);
+  font-weight: 400;
+  letter-spacing: -0.015em;
+  line-height: 1.1;
+  color: var(--ink);
+  margin: 0;
+}
+
+.resume-entry-role {
+  font-family: "aktiv-grotesk", sans-serif;
+  font-size: 0.9375rem;
+  font-weight: 400;
+  letter-spacing: 0;
+  color: rgb(from var(--ink) r g b / 0.55);
+}
+
+.resume-entry-years {
+  font-family: "aktiv-grotesk", sans-serif;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: rgb(from var(--ink) r g b / 0.5);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.resume-entry-desc {
+  font-family: "aktiv-grotesk", sans-serif;
+  font-size: clamp(0.9375rem, 1.1vw, 1.0625rem);
+  line-height: 1.65;
+  color: rgb(from var(--ink) r g b / 0.8);
+  max-width: 74ch;
+  margin: 0.75rem 0 0;
+}
+
+.resume-bullets {
+  list-style: none;
+  margin: 0.75rem 0 0;
+  padding: 0;
+  max-width: 78ch;
+}
+
+.resume-bullets li {
+  position: relative;
+  padding-left: 1.375rem;
+  margin-bottom: 0.5rem;
+  font-family: "aktiv-grotesk", sans-serif;
+  font-size: clamp(0.9375rem, 1.1vw, 1.0625rem);
+  line-height: 1.6;
+  color: rgb(from var(--ink) r g b / 0.8);
+}
+
+.resume-bullets li:last-child {
+  margin-bottom: 0;
+}
+
+.resume-bullets li::before {
+  content: '—';
+  position: absolute;
+  left: 0;
+  top: 0.05em;
+  color: var(--signal);
+  font-size: 0.75em;
+}
+
+.resume-skills {
+  margin: 0;
+  display: grid;
+  gap: clamp(1.25rem, 2.5vw, 1.75rem);
+}
+
+.resume-skill-group {
+  display: grid;
+  grid-template-columns: minmax(10rem, 14rem) 1fr;
+  gap: 0.35rem clamp(1.5rem, 4vw, 3rem);
+  align-items: baseline;
+}
+
+.resume-skill-label {
+  font-family: "aktiv-grotesk", sans-serif;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--ink);
+}
+
+.resume-skill-body {
+  margin: 0;
+  font-family: "aktiv-grotesk", sans-serif;
+  font-size: clamp(0.9375rem, 1.1vw, 1.0625rem);
+  line-height: 1.6;
+  color: rgb(from var(--ink) r g b / 0.8);
+  max-width: 62ch;
+}
+
+@media (max-width: 560px) {
+  .resume-skill-group {
+    grid-template-columns: 1fr;
+    gap: 0.35rem;
+  }
+}
