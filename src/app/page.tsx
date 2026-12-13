@@ -172,9 +172,12 @@ export default async function Home() {
           <p className="t-body hero-intro">
             I&rsquo;m the co-founder of <a href="https://designbetter.com" target="_blank" rel="noopener noreferrer" className="hero-intro-link">Design Better</a>, and for two decades I&rsquo;ve shaped how
             the tech industry thinks about design&mdash;building the UX practice at Mailchimp, advising
-            the White House and WHO, and leading design and product teams. Today I&rsquo;m hands-on again:
-            I set product strategy, run the research, design the product, and write the production code.
-            I take on a select number of contract, fractional, and part-time engagements each year.
+            the White House and WHO, and leading design and product teams.
+          </p>
+
+          <p className="t-body hero-intro">
+            I&rsquo;m taking on a select number of contract, fractional, and part-time engagements this
+            year. <a href="/contact" className="hero-intro-link">Get in touch</a>.
           </p>
 
           <ul className="hero-links">
