@@ -47,6 +47,7 @@ export const books: Book[] = [
   { title: 'True Grit', author: 'Charles Portis', year: 2026, favorite: true, coverUrl:'https://covers.openlibrary.org/b/id/10191683-L.jpg' },
   { title: 'The Sisters Brothers', author: 'Patrick deWitt', year: 2026, favorite: false, coverUrl:'https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/87/b0/32/87b032ca-572f-67ca-cb98-b88f2c553db2/9780062041272.jpg/1200x1200bb.jpg' },
   { title: 'News of the World', author: 'Paulette Jiles', year: 2026, favorite: false },
+  { title: 'Theo of Golden', author: 'Allen Levi', year: 2026, favorite: false },
 
   // ── 2025 ────────────────────────────────────────────────
   { title: 'Pride and Prejudice', author: 'Jane Austen', year: 2025, favorite: false, coverUrl:'https://m.media-amazon.com/images/I/41K1F3Thx4L._SY445_SX342_QL70_FMwebp_.jpg' },
