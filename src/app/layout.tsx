@@ -46,6 +46,19 @@ export default function RootLayout({
   return (
     <html lang="en" data-palette="midnight">
       <head>
+        {/* Preconnect to Adobe Fonts so the render-blocking stylesheet + font
+            files resolve faster (saves a DNS+TLS round-trip on first paint) */}
+        <link rel="preconnect" href="https://use.typekit.net" crossOrigin="anonymous" />
+        <link rel="preconnect" href="https://p.typekit.net" crossOrigin="anonymous" />
+        {/* Preload the hero display weight (Lineca regular) — the LCP text —
+            so it's ready before first paint */}
+        <link
+          rel="preload"
+          href="/fonts/lineca-regular.otf"
+          as="font"
+          type="font/otf"
+          crossOrigin="anonymous"
+        />
         {/* Aktiv Grotesk via Adobe Fonts */}
         <link rel="stylesheet" href="https://use.typekit.net/xui7gpv.css" />
       </head>

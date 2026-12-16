@@ -96,7 +96,7 @@ export default function RTSLPage() {
           <BrowserFrame>
             <div style={{ height: '720px', overflowY: 'auto' }}>
               <img
-                src="/portfolio/rtsl/africa-cdc/africacdchotspotdb.png"
+                src="/portfolio/rtsl/africa-cdc/africacdchotspotdb.webp"
                 alt="Africa CDC COVID Hotspot Dashboard"
                 style={{ width: '100%', height: 'auto', display: 'block' }}
               />
@@ -117,7 +117,7 @@ export default function RTSLPage() {
           panel={
             <BrowserFrame>
               <img
-                src="/portfolio/rtsl/product-overview-2.png"
+                src="/portfolio/rtsl/product-overview-2.webp"
                 alt="WHO Vaccine Credentials overview"
                 style={{ width: '100%', height: 'auto', display: 'block' }}
               />
@@ -146,13 +146,13 @@ export default function RTSLPage() {
               quote: 'Aarron brought structured thinking to problem solving, was a great team leader and collaborator — a rare combination of someone who is skillful at work and wise in life too.',
               name: 'Rahul Mullick',
               role: 'Senior Vice President of Technology, Resolve to Save Lives',
-              avatar: '/portfolio/rtsl/rahul-mullick.jpg',
+              avatar: '/portfolio/rtsl/rahul-mullick.webp',
             },
             {
               quote: 'Aarron brought a calm, empathic style. He managed to direct the team and rally partners to achieve excellent design and product outcomes.',
               name: 'Daniel Burka',
               role: 'Director of Product and Design, Resolve to Save Lives',
-              avatar: '/portfolio/rtsl/daniel-burka.jpg',
+              avatar: '/portfolio/rtsl/daniel-burka.webp',
             },
           ]}
         />
@@ -197,19 +197,19 @@ export default function RTSLPage() {
           </div>
           <BrowserFrameGrid className="browser-frame-masonry">
             <BrowserFrame>
-              <img src="/portfolio/rtsl/zebra/dashboard-modal.png" alt="Dashboard modal" />
+              <img src="/portfolio/rtsl/zebra/dashboard-modal.webp" alt="Dashboard modal" />
             </BrowserFrame>
             <BrowserFrame>
-              <img src="/portfolio/rtsl/zebra/incident-action-plan-with-data.png" alt="Incident Action Plan with data" />
+              <img src="/portfolio/rtsl/zebra/incident-action-plan-with-data.webp" alt="Incident Action Plan with data" />
             </BrowserFrame>
             <BrowserFrame>
-              <img src="/portfolio/rtsl/zebra/incident-action-plan-edit-2.png" alt="Incident Action Plan edit" />
+              <img src="/portfolio/rtsl/zebra/incident-action-plan-edit-2.webp" alt="Incident Action Plan edit" />
             </BrowserFrame>
             <BrowserFrame>
-              <img src="/portfolio/rtsl/zebra/im-team-builder-modal.png" alt="IM Team Builder modal" />
+              <img src="/portfolio/rtsl/zebra/im-team-builder-modal.webp" alt="IM Team Builder modal" />
             </BrowserFrame>
             <BrowserFrame>
-              <img src="/portfolio/rtsl/zebra/epi-tracker-risk-unknown.png" alt="Epi Tracker — risk unknown" />
+              <img src="/portfolio/rtsl/zebra/epi-tracker-risk-unknown.webp" alt="Epi Tracker — risk unknown" />
             </BrowserFrame>
           </BrowserFrameGrid>
         </div>

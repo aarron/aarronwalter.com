@@ -98,7 +98,7 @@ export default function BooksPage() {
           panel={
             <div style={{ marginTop: 'clamp(2rem, 3.5vw, 3rem)' }}>
               <a href="https://designbetter.com/books/designing-for-emotion" target="_blank" rel="noopener noreferrer" className="book-cover-link">
-                <BookFrame src="/portfolio/other/designing-for-emotion.png" alt="Designing for Emotion — book cover" />
+                <BookFrame src="/portfolio/other/designing-for-emotion.webp" alt="Designing for Emotion — book cover" />
               </a>
             </div>
           }
@@ -135,13 +135,13 @@ export default function BooksPage() {
               quote: 'Emotion can be a fuzzy word, but with Aarron Walter\u2019s expertise and insight, you\u2019ll learn how to turn it into an advantage for your business.',
               name: 'Jake Knapp',
               role: 'New York Times bestselling author of Sprint',
-              avatar: '/portfolio/other/jake-knapp.jpg',
+              avatar: '/portfolio/other/jake-knapp.webp',
             },
             {
               quote: 'Chock-full of simple yet powerful concepts and relatable examples, this book will have you feeling more inspired and capable of making wonderful things.',
               name: 'Julie Zhuo',
               role: 'Author of The Making of a Manager',
-              avatar: '/portfolio/other/julie-zhuo.jpg',
+              avatar: '/portfolio/other/julie-zhuo.webp',
             },
           ]}
         />
@@ -152,7 +152,7 @@ export default function BooksPage() {
               quote: 'We\u2019ve seen by now that digital experiences not only delight and empower people, but can also destroy and depress them. Aarron\u2019s reboot addresses these darker concerns while still exhibiting the unfettered optimism he\u2019s brought to the intersection of creative expression and business.',
               name: 'John Maeda',
               url: 'https://maedastudio.com/',
-              avatar: '/portfolio/other/john-maeda.jpg',
+              avatar: '/portfolio/other/john-maeda.webp',
             },
           ]}
         />
@@ -170,7 +170,7 @@ export default function BooksPage() {
           panel={
             <div style={{ marginTop: 'clamp(2rem, 3.5vw, 3rem)' }}>
               <a href="https://designbetter.com/books/principles-of-product-design" target="_blank" rel="noopener noreferrer" className="book-cover-link">
-                <BookFrame src="/portfolio/other/principles-of-product-design.png" alt="Principles of Product Design — book cover" />
+                <BookFrame src="/portfolio/other/principles-of-product-design.webp" alt="Principles of Product Design — book cover" />
               </a>
             </div>
           }
@@ -212,7 +212,7 @@ export default function BooksPage() {
           panel={
             <div style={{ marginTop: 'clamp(2rem, 3.5vw, 3rem)' }}>
               <a href="https://designbetter.com/books/design-leadership-handbook" target="_blank" rel="noopener noreferrer" className="book-cover-link">
-                <BookFrame src="/portfolio/other/design-leadership-handbook.png" alt="Design Leadership Handbook — book cover" />
+                <BookFrame src="/portfolio/other/design-leadership-handbook.webp" alt="Design Leadership Handbook — book cover" />
               </a>
             </div>
           }

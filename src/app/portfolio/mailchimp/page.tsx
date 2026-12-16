@@ -66,7 +66,7 @@ export default function MailchimpPage() {
         {/* ── Full-bleed team photo ── */}
         <div className="pf-full-bleed">
           <img
-            src="/portfolio/mailchimp/redesign/redesign-process-photo.jpeg"
+            src="/portfolio/mailchimp/redesign/redesign-process-photo.webp"
             alt="Mailchimp design team collaborating"
           />
         </div>
@@ -108,13 +108,13 @@ export default function MailchimpPage() {
               quote: 'Aarron was an exceptional people manager and leader for our product team. Everyone relied on Aarron to be our signal in a sea of noise — for every day he brought a wellspring of perspective and insight to our projects. Aarron is quite simply one of the most brilliant, empathetic people I’ve ever had the pleasure of working with.',
               name: 'Todd Dominey',
               role: 'Senior Director of Design, Mailchimp',
-              avatar: '/portfolio/mailchimp/todd-dominey.jpg',
+              avatar: '/portfolio/mailchimp/todd-dominey.webp',
             },
             {
               quote: 'From a front row seat, I’ve seen how Aarron’s love of teaching and storytelling gains organizational support for projects and ideas large and small. He has a rare combination of solid research chops, killer design skills, and a gift for communication. There’s no better UX pro out there.',
               name: 'Gregg Bernstein',
               role: 'Research Manager, Mailchimp',
-              avatar: '/portfolio/mailchimp/gregg-bernstein.jpg',
+              avatar: '/portfolio/mailchimp/gregg-bernstein.webp',
             },
           ]}
         />
@@ -128,10 +128,10 @@ export default function MailchimpPage() {
           meta={[{ label: 'My role', value: 'Director of UX' }]}
           panel={
             <PortfolioPanel items={[
-              { src: '/portfolio/mailchimp/redesign/design-system/baseline.png', alt: 'Mailchimp design system — baseline grid' },
-              { src: '/portfolio/mailchimp/redesign/design-system/icons.png', alt: 'Mailchimp design system — icon set' },
-              { src: '/portfolio/mailchimp/redesign/design-system/forms.png', alt: 'Mailchimp design system — form components' },
-              { src: '/portfolio/mailchimp/redesign/design-system/menus.png', alt: 'Mailchimp design system — navigation menus' },
+              { src: '/portfolio/mailchimp/redesign/design-system/baseline.webp', alt: 'Mailchimp design system — baseline grid' },
+              { src: '/portfolio/mailchimp/redesign/design-system/icons.webp', alt: 'Mailchimp design system — icon set' },
+              { src: '/portfolio/mailchimp/redesign/design-system/forms.webp', alt: 'Mailchimp design system — form components' },
+              { src: '/portfolio/mailchimp/redesign/design-system/menus.webp', alt: 'Mailchimp design system — navigation menus' },
             ]} />
           }
         >
@@ -153,10 +153,10 @@ export default function MailchimpPage() {
         {/* Personas — 2×2 image grid left, copy right (bespoke layout kept as-is) */}
         <div className="persona-split">
           <div className="persona-split__images">
-            <LightboxImage src="/portfolio/mailchimp/personas/pr-manager-final.jpg" alt="PR Manager — Eliza" />
-            <LightboxImage src="/portfolio/mailchimp/personas/receptionist-final.jpg" alt="Receptionist — Ada" />
-            <LightboxImage src="/portfolio/mailchimp/personas/developer-final.jpg" alt="Developer — Andre" />
-            <LightboxImage src="/portfolio/mailchimp/personas/studio-consultant-final.jpg" alt="Studio Consultant — Mario" />
+            <LightboxImage src="/portfolio/mailchimp/personas/pr-manager-final.webp" alt="PR Manager — Eliza" />
+            <LightboxImage src="/portfolio/mailchimp/personas/receptionist-final.webp" alt="Receptionist — Ada" />
+            <LightboxImage src="/portfolio/mailchimp/personas/developer-final.webp" alt="Developer — Andre" />
+            <LightboxImage src="/portfolio/mailchimp/personas/studio-consultant-final.webp" alt="Studio Consultant — Mario" />
           </div>
           <div className="persona-split__text">
             <p className="pf-label">Case Study · 2012</p>
@@ -209,16 +209,16 @@ export default function MailchimpPage() {
         <div className="pf-panel-wrap">
           <BrowserFrameGrid>
             <BrowserFrame>
-              <img src="/portfolio/mailchimp/gemini/gemini-inbox.png" alt="Gemini — unified multi-account inbox" />
+              <img src="/portfolio/mailchimp/gemini/gemini-inbox.webp" alt="Gemini — unified multi-account inbox" />
             </BrowserFrame>
             <BrowserFrame>
-              <img src="/portfolio/mailchimp/gemini/gemini-message-view.png" alt="Gemini — email message thread view" />
+              <img src="/portfolio/mailchimp/gemini/gemini-message-view.webp" alt="Gemini — email message thread view" />
             </BrowserFrame>
             <BrowserFrame>
-              <img src="/portfolio/mailchimp/gemini/gemini-tagging.png" alt="Gemini — message tagging interface" />
+              <img src="/portfolio/mailchimp/gemini/gemini-tagging.webp" alt="Gemini — message tagging interface" />
             </BrowserFrame>
             <BrowserFrame>
-              <img src="/portfolio/mailchimp/gemini/gemini-filters.png" alt="Gemini — conversation filters panel" />
+              <img src="/portfolio/mailchimp/gemini/gemini-filters.webp" alt="Gemini — conversation filters panel" />
             </BrowserFrame>
           </BrowserFrameGrid>
         </div>
@@ -236,7 +236,7 @@ export default function MailchimpPage() {
           style={{ marginTop: 'clamp(3rem, 8vw, 7rem)' }}
           panel={
             <BrowserFrame>
-              <img src="/portfolio/mailchimp/redesign/homepage.png" alt="Mailchimp redesign homepage" />
+              <img src="/portfolio/mailchimp/redesign/homepage.webp" alt="Mailchimp redesign homepage" />
             </BrowserFrame>
           }
         >
@@ -252,10 +252,10 @@ export default function MailchimpPage() {
         <div className="pf-panel-wrap">
           <BrowserFrameGrid>
             <BrowserFrame>
-              <img src="/portfolio/mailchimp/redesign/list-view.png" alt="Mailchimp lists redesign" />
+              <img src="/portfolio/mailchimp/redesign/list-view.webp" alt="Mailchimp lists redesign" />
             </BrowserFrame>
             <BrowserFrame>
-              <img src="/portfolio/mailchimp/redesign/neapolitan.jpeg" alt="Neapolitan design system" />
+              <img src="/portfolio/mailchimp/redesign/neapolitan.webp" alt="Neapolitan design system" />
             </BrowserFrame>
           </BrowserFrameGrid>
         </div>
@@ -308,16 +308,16 @@ export default function MailchimpPage() {
           </div>
           <BrowserFrameGrid>
             <BrowserFrame>
-              <img src="/portfolio/mailchimp/voice-and-tone/voice-tone3.png" alt="Voice and Tone guide — tone examples" />
+              <img src="/portfolio/mailchimp/voice-and-tone/voice-tone3.webp" alt="Voice and Tone guide — tone examples" />
             </BrowserFrame>
             <BrowserFrame>
-              <img src="/portfolio/mailchimp/voice-and-tone/voice-tone1.png" alt="Voice and Tone guide — brand voice overview" />
+              <img src="/portfolio/mailchimp/voice-and-tone/voice-tone1.webp" alt="Voice and Tone guide — brand voice overview" />
             </BrowserFrame>
             <BrowserFrame>
-              <img src="/portfolio/mailchimp/voice-and-tone/voice-tone2.png" alt="Voice and Tone guide — emotional tone mapping" />
+              <img src="/portfolio/mailchimp/voice-and-tone/voice-tone2.webp" alt="Voice and Tone guide — emotional tone mapping" />
             </BrowserFrame>
             <BrowserFrame>
-              <img src="/portfolio/mailchimp/voice-and-tone/voice-tone4.png" alt="Voice and Tone guide — writing samples" />
+              <img src="/portfolio/mailchimp/voice-and-tone/voice-tone4.webp" alt="Voice and Tone guide — writing samples" />
             </BrowserFrame>
           </BrowserFrameGrid>
         </div>

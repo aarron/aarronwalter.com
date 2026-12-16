@@ -57,7 +57,7 @@ export default function CuriousPage() {
         <div className="pf-panel-wrap curious-hero-shot">
           <BrowserFrame>
             <img
-              src="/portfolio/curious/live-interview.png"
+              src="/portfolio/curious/live-interview.webp"
               alt="Curious running a live interview — the prep doc, question queue, live signals, and team chat"
             />
           </BrowserFrame>
@@ -72,7 +72,7 @@ export default function CuriousPage() {
           meta={[{ label: 'My role', value: 'Design + engineering' }]}
           panel={
             <BrowserFrame>
-              <img src="/portfolio/curious/dossier.png" alt="A Curious guest dossier — bio snapshot, recent work, and books" />
+              <img src="/portfolio/curious/dossier.webp" alt="A Curious guest dossier — bio snapshot, recent work, and books" />
             </BrowserFrame>
           }
         >
@@ -100,7 +100,7 @@ export default function CuriousPage() {
           flip
           panel={
             <BrowserFrame>
-              <img src="/portfolio/curious/question-pool.png" alt="A researched question pool in Curious — questions by topic, each with source links" />
+              <img src="/portfolio/curious/question-pool.webp" alt="A researched question pool in Curious — questions by topic, each with source links" />
             </BrowserFrame>
           }
         >
@@ -126,7 +126,7 @@ export default function CuriousPage() {
           heading="Ask questions only you could ask"
           panel={
             <BrowserFrame>
-              <img src="/portfolio/curious/voice.png" alt="Tuning the voice of your interview questions in Curious" />
+              <img src="/portfolio/curious/voice.webp" alt="Tuning the voice of your interview questions in Curious" />
             </BrowserFrame>
           }
         >
@@ -153,7 +153,7 @@ export default function CuriousPage() {
           flip
           panel={
             <BrowserFrame>
-              <img src="/portfolio/curious/collab-panel.png" alt="The live interview panel — signals, up-next queue, and team chat" />
+              <img src="/portfolio/curious/collab-panel.webp" alt="The live interview panel — signals, up-next queue, and team chat" />
             </BrowserFrame>
           }
         >
@@ -177,7 +177,7 @@ export default function CuriousPage() {
           heading="A coach&rsquo;s read on every interview"
           panel={
             <BrowserFrame>
-              <img src="/portfolio/curious/review-panel.png" alt="The retrospective — a coach's read on the interview" />
+              <img src="/portfolio/curious/review-panel.webp" alt="The retrospective — a coach's read on the interview" />
             </BrowserFrame>
           }
         >

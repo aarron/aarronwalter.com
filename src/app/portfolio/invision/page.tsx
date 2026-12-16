@@ -126,13 +126,13 @@ export default function InVisionPage() {
               quote: 'The most important thing to know about Aarron Walter is that if he\'s in your corner, you\'re psyched. The work will be great. The team will be lit-up and cared for. When Aarron\'s in the room, so is inspiration.',
               name: 'Susan Kaplow',
               role: 'VP of Content, InVision',
-              avatar: '/portfolio/other/susan-kaplow.jpg',
+              avatar: '/portfolio/other/susan-kaplow.webp',
             },
             {
               quote: 'Personally, Aarron has been one of my most trusted mentors, and his guidance and feedback have been critical to the growth of my career over the past six years. He has a practical, honest leadership style that opens doors for the best creativity from his team members.',
               name: 'Eli Woolery',
               role: 'Senior Director of Design Education, InVision',
-              avatar: '/portfolio/other/eli-woolery.jpg',
+              avatar: '/portfolio/other/eli-woolery.webp',
             },
           ]}
         />
@@ -196,7 +196,7 @@ export default function InVisionPage() {
           <div className="browser-frame-grid">
             <video
               src="https://uvaqsta1kpufxwnn.public.blob.vercel-storage.com/portfolio/invision/john-maeda-trust-in-design.mp4"
-              poster="/portfolio/invision/interviews/john-maeda-trust-in-design.jpg"
+              poster="/portfolio/invision/interviews/john-maeda-trust-in-design.webp"
               controls
               playsInline
               aria-label="John Maeda — Trust in Design"
@@ -204,7 +204,7 @@ export default function InVisionPage() {
             />
             <video
               src="https://uvaqsta1kpufxwnn.public.blob.vercel-storage.com/portfolio/invision/katie-dill-design-critiques.mp4"
-              poster="/portfolio/invision/interviews/katie-dill-design-critiques.jpg"
+              poster="/portfolio/invision/interviews/katie-dill-design-critiques.webp"
               controls
               playsInline
               aria-label="Katie Dill — Design Critiques"
@@ -212,7 +212,7 @@ export default function InVisionPage() {
             />
             <video
               src="https://uvaqsta1kpufxwnn.public.blob.vercel-storage.com/portfolio/invision/lori-kaplan-apple-hig-story.mp4"
-              poster="/portfolio/invision/interviews/lori-kaplan-apple-hig-story.jpg"
+              poster="/portfolio/invision/interviews/lori-kaplan-apple-hig-story.webp"
               controls
               playsInline
               aria-label="Lori Kaplan — Apple HIG Story"
@@ -220,7 +220,7 @@ export default function InVisionPage() {
             />
             <video
               src="https://uvaqsta1kpufxwnn.public.blob.vercel-storage.com/portfolio/invision/design-sprints-at-google.mp4"
-              poster="/portfolio/invision/interviews/design-sprints-at-google.jpg"
+              poster="/portfolio/invision/interviews/design-sprints-at-google.webp"
               controls
               playsInline
               aria-label="Design Sprints at Google"
@@ -228,7 +228,7 @@ export default function InVisionPage() {
             />
             <video
               src="https://uvaqsta1kpufxwnn.public.blob.vercel-storage.com/portfolio/invision/twitter-horizons.mp4"
-              poster="/portfolio/invision/interviews/twitter-horizons.jpg"
+              poster="/portfolio/invision/interviews/twitter-horizons.webp"
               controls
               playsInline
               aria-label="Twitter Horizons"
@@ -236,7 +236,7 @@ export default function InVisionPage() {
             />
             <video
               src="https://uvaqsta1kpufxwnn.public.blob.vercel-storage.com/portfolio/invision/john-maeda-design-thinking.mp4"
-              poster="/portfolio/invision/interviews/john-maeda-design-thinking.jpg"
+              poster="/portfolio/invision/interviews/john-maeda-design-thinking.webp"
               controls
               playsInline
               aria-label="John Maeda — Design Thinking"

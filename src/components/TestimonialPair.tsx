@@ -4,7 +4,7 @@ export interface TestimonialItem {
   quote: string
   name: string
   role?: string
-  /** Absolute path from /public, e.g. "/portfolio/mailchimp/todd-dominey.jpg". Without one, initials are shown. */
+  /** Absolute path from /public, e.g. "/portfolio/mailchimp/todd-dominey.webp". Without one, initials are shown. */
   avatar?: string
   /** Optional link for the person's name */
   url?: string
