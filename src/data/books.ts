@@ -47,7 +47,7 @@ export const books: Book[] = [
   { title: 'True Grit', author: 'Charles Portis', year: 2026, favorite: true, coverUrl:'/covers/books/true-grit.webp' },
   { title: 'The Sisters Brothers', author: 'Patrick deWitt', year: 2026, favorite: false, coverUrl:'/covers/books/the-sisters-brothers.webp' },
   { title: 'News of the World', author: 'Paulette Jiles', year: 2026, favorite: false },
-  { title: 'Theo of Golden', author: 'Allen Levi', year: 2026, favorite: false, coverUrl:'/covers/books/theo-of-golden.webp' },
+  { title: 'Theo of Golden', author: 'Allen Levi', year: 2026, favorite: true, coverUrl:'/covers/books/theo-of-golden.webp' },
 
   // ── 2025 ────────────────────────────────────────────────
   { title: 'Pride and Prejudice', author: 'Jane Austen', year: 2025, favorite: false, coverUrl:'/covers/books/pride-and-prejudice.webp' },
