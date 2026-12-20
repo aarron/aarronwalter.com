@@ -4019,64 +4019,6 @@
 "originalYear": 1986,
 "genreSource": "master"
 },
-"813168": {
-"cover": "/covers/records/813168.webp",
-"thumb": "/covers/records/813168.webp",
-"genres": [
-"Rock",
-"Funk / Soul"
-],
-"styles": [
-"Psychedelic",
-"Funk",
-"Soul"
-],
-"country": "US",
-"tracklist": [
-{
-"position": "A1",
-"title": "Stand!",
-"duration": "3:08"
-},
-{
-"position": "A2",
-"title": "Don't Call Me Nigger, Whitey",
-"duration": "5:59"
-},
-{
-"position": "A3",
-"title": "I Want To Take You Higher",
-"duration": "5:22"
-},
-{
-"position": "A4",
-"title": "Somebody's Watching You",
-"duration": "3:19"
-},
-{
-"position": "A5",
-"title": "Sing A Simple Song",
-"duration": "3:55"
-},
-{
-"position": "B1",
-"title": "Everyday People",
-"duration": "2:20"
-},
-{
-"position": "B2",
-"title": "Sex Machine",
-"duration": "13:48"
-},
-{
-"position": "B3",
-"title": "You Can Make It If You Try",
-"duration": "3:39"
-}
-],
-"originalYear": 1969,
-"genreSource": "master"
-},
 "851610": {
 "cover": "/covers/records/851610.webp",
 "thumb": "/covers/records/851610.webp",
@@ -5723,148 +5665,6 @@
 }
 ],
 "originalYear": 1965,
-"genreSource": "master"
-},
-"1207335": {
-"cover": "/covers/records/1207335.webp",
-"thumb": "/covers/records/1207335.webp",
-"genres": [
-"Jazz",
-"Rock",
-"Funk / Soul"
-],
-"styles": [
-"Rhythm & Blues",
-"Rock & Roll",
-"Twist"
-],
-"country": "US",
-"tracklist": [
-{
-"position": "A1",
-"title": "Tell Me How Do You Feel",
-"duration": "2:38"
-},
-{
-"position": "A2",
-"title": "I Got A Woman",
-"duration": "6:07"
-},
-{
-"position": "A3",
-"title": "Heartbreaker",
-"duration": "2:50"
-},
-{
-"position": "A4",
-"title": "Tell The Truth",
-"duration": "3:12"
-},
-{
-"position": "B1",
-"title": "What'd I Say",
-"duration": "6:25"
-},
-{
-"position": "B2",
-"title": "Talkin' 'Bout You",
-"duration": "4:12"
-},
-{
-"position": "B3",
-"title": "You Be My Baby",
-"duration": "2:25"
-},
-{
-"position": "B4",
-"title": "Leave My Woman Alone",
-"duration": "2:37"
-},
-{
-"position": "B5",
-"title": "I'm Movin' On",
-"duration": "2:13"
-}
-],
-"originalYear": 1961,
-"genreSource": "master"
-},
-"1218116": {
-"cover": "/covers/records/1218116.webp",
-"thumb": "/covers/records/1218116.webp",
-"genres": [
-"Rock",
-"Funk / Soul"
-],
-"styles": [
-"Funk",
-"Soul",
-"Psychedelic Rock"
-],
-"country": "US",
-"tracklist": [
-{
-"position": "A1",
-"title": "I Want To Take You Higher",
-"duration": "5:22"
-},
-{
-"position": "A2",
-"title": "Everybody Is A Star",
-"duration": "3:00"
-},
-{
-"position": "A3",
-"title": "Stand!",
-"duration": "3:08"
-},
-{
-"position": "A4",
-"title": "Life",
-"duration": "2:58"
-},
-{
-"position": "A5",
-"title": "Fun",
-"duration": "2:20"
-},
-{
-"position": "A6",
-"title": "You Can Make It If You Try",
-"duration": "3:39"
-},
-{
-"position": "B1",
-"title": "Dance To The Music",
-"duration": "2:58"
-},
-{
-"position": "B2",
-"title": "Everyday People",
-"duration": "2:20"
-},
-{
-"position": "B3",
-"title": "Hot Fun In The Summertime",
-"duration": "2:37"
-},
-{
-"position": "B4",
-"title": "M'lady",
-"duration": "2:44"
-},
-{
-"position": "B5",
-"title": "Sing A Simple Song",
-"duration": "4:47"
-},
-{
-"position": "B6",
-"title": "Thank You (Falettinme Be Mice Elf Agin)",
-"duration": "3:55"
-}
-],
-"originalYear": 1970,
 "genreSource": "master"
 },
 "1222645": {
@@ -7707,68 +7507,6 @@
 "originalYear": 1975,
 "genreSource": "master"
 },
-"1480717": {
-"cover": "/covers/records/1480717.webp",
-"thumb": "/covers/records/1480717.webp",
-"genres": [
-"Rock",
-"Funk / Soul"
-],
-"styles": [
-"Soul",
-"Funk"
-],
-"country": "US",
-"tracklist": [
-{
-"position": "A1",
-"title": "Dance To The Music",
-"duration": "2:58"
-},
-{
-"position": "A2",
-"title": "Higher",
-"duration": "2:46"
-},
-{
-"position": "A3",
-"title": "I Ain't Got Nobody (For Real)",
-"duration": "4:25"
-},
-{
-"position": "A4",
-"title": "Dance To The Medley (Music Is Alive, Dance In, Music Lover)",
-"duration": "12:15"
-},
-{
-"position": "B1",
-"title": "Ride The Rhythm",
-"duration": "2:46"
-},
-{
-"position": "B2",
-"title": "Color Me True",
-"duration": "3:08"
-},
-{
-"position": "B3",
-"title": "Are You Ready",
-"duration": "2:48"
-},
-{
-"position": "B4",
-"title": "Don't Burn Baby",
-"duration": "3:12"
-},
-{
-"position": "B5",
-"title": "I'll Never Fall In Love Again",
-"duration": "3:25"
-}
-],
-"originalYear": 1968,
-"genreSource": "master"
-},
 "1486272": {
 "cover": "/covers/records/1486272.webp",
 "thumb": "/covers/records/1486272.webp",
@@ -8287,73 +8025,6 @@
 "originalYear": 1971,
 "genreSource": "master"
 },
-"1561782": {
-"cover": "/covers/records/1561782.webp",
-"thumb": "/covers/records/1561782.webp",
-"genres": [
-"Jazz",
-"Funk / Soul"
-],
-"styles": [
-"Jazz-Funk",
-"Disco"
-],
-"country": "US",
-"tracklist": [
-{
-"position": "A1",
-"title": "Aquarius / Let The Sunshine In",
-"duration": "5:47"
-},
-{
-"position": "A2",
-"title": "Wearin' It Out",
-"duration": "3:19"
-},
-{
-"position": "A3",
-"title": "I Just Can't Give You Up",
-"duration": "4:23"
-},
-{
-"position": "A4",
-"title": "Every Chance I Get (I'm Gonna Love You)",
-"duration": "3:09"
-},
-{
-"position": "B1",
-"title": "Dancin'",
-"duration": "6:55"
-},
-{
-"position": "B2",
-"title": "I'll Always Dream About You",
-"duration": "3:14"
-},
-{
-"position": "B3",
-"title": "Medley: Intermezzo",
-"duration": "0:22"
-},
-{
-"position": "B4a",
-"title": "Spanoletta",
-"duration": ""
-},
-{
-"position": "B4b",
-"title": "Don't Cry For Me Argentina",
-"duration": ""
-},
-{
-"position": "B5",
-"title": "Intermezzo",
-"duration": "1:16"
-}
-],
-"originalYear": 1979,
-"genreSource": "master"
-},
 "1570878": {
 "cover": "/covers/records/1570878.webp",
 "thumb": "/covers/records/1570878.webp",
@@ -8852,54 +8523,6 @@
 ],
 "originalYear": 1980,
 "genreSource": "release"
-},
-"1794866": {
-"cover": "/covers/records/1794866.webp",
-"thumb": "/covers/records/1794866.webp",
-"genres": [
-"Jazz"
-],
-"styles": [],
-"country": "US",
-"tracklist": [
-{
-"position": "A1",
-"title": "Mr. Bojangles",
-"duration": "8:27"
-},
-{
-"position": "A2",
-"title": "The World Is A Ghetto",
-"duration": "6:55"
-},
-{
-"position": "A3",
-"title": "Killing Me Softly With His Song",
-"duration": "4:41"
-},
-{
-"position": "B1",
-"title": "Blue Monsoon",
-"duration": "5:06"
-},
-{
-"position": "B2",
-"title": "Got To Be There",
-"duration": "3:35"
-},
-{
-"position": "B3",
-"title": "Fifty Per Cent",
-"duration": "3:37"
-},
-{
-"position": "B4",
-"title": "Ben",
-"duration": "4:55"
-}
-],
-"originalYear": 1973,
-"genreSource": "master"
 },
 "1800734": {
 "cover": "/covers/records/1800734.webp",
@@ -10031,122 +9654,6 @@
 "originalYear": 1968,
 "genreSource": "master"
 },
-"2102311": {
-"cover": "/covers/records/2102311.webp",
-"thumb": "/covers/records/2102311.webp",
-"genres": [
-"Funk / Soul"
-],
-"styles": [
-"Soul",
-"Disco"
-],
-"country": "US",
-"tracklist": [
-{
-"position": "A1",
-"title": "Love's In Need Of Love Today",
-"duration": "7:05"
-},
-{
-"position": "A2",
-"title": "Have A Talk With God",
-"duration": "2:42"
-},
-{
-"position": "A3",
-"title": "Village Ghetto Land",
-"duration": "3:25"
-},
-{
-"position": "A4",
-"title": "Contusion",
-"duration": "3:45"
-},
-{
-"position": "A5",
-"title": "Sir Duke",
-"duration": "3:52"
-},
-{
-"position": "B1",
-"title": "I Wish",
-"duration": "4:12"
-},
-{
-"position": "B2",
-"title": "Knocks Me Off My Feet",
-"duration": "3:35"
-},
-{
-"position": "B3",
-"title": "Pastime Paradise",
-"duration": "3:20"
-},
-{
-"position": "B4",
-"title": "Summer Soft",
-"duration": "4:16"
-},
-{
-"position": "B5",
-"title": "Ordinary Pain",
-"duration": "6:22"
-},
-{
-"position": "C1",
-"title": "Isn't She Lovely",
-"duration": "6:33"
-},
-{
-"position": "C2",
-"title": "Joy Inside My Tears",
-"duration": "6:29"
-},
-{
-"position": "C3",
-"title": "Black Man",
-"duration": "8:29"
-},
-{
-"position": "D1",
-"title": "Ngiculela - Es Una Historia - I Am Singing",
-"duration": "3:48"
-},
-{
-"position": "D2",
-"title": "If It's Magic",
-"duration": "3:11"
-},
-{
-"position": "D3",
-"title": "As",
-"duration": "7:07"
-},
-{
-"position": "D4",
-"title": "Another Star",
-"duration": "8:19"
-},
-{
-"position": "",
-"title": "A Something's Extra Bonus Record",
-"duration": ""
-},
-{
-"position": "E1",
-"title": "Saturn",
-"duration": "4:54"
-},
-{
-"position": "E2",
-"title": "Ebony Eyes",
-"duration": "4:10"
-}
-],
-"originalYear": 1976,
-"genreSource": "master"
-},
 "2130849": {
 "cover": "/covers/records/2130849.webp",
 "thumb": "/covers/records/2130849.webp",
@@ -10218,72 +9725,6 @@
 }
 ],
 "originalYear": 1978,
-"genreSource": "master"
-},
-"2154267": {
-"cover": "/covers/records/2154267.webp",
-"thumb": "/covers/records/2154267.webp",
-"genres": [
-"Funk / Soul",
-"Blues"
-],
-"styles": [
-"Rhythm & Blues"
-],
-"country": "US",
-"tracklist": [
-{
-"position": "A1",
-"title": "Hallelujah I Love Her So",
-"duration": ""
-},
-{
-"position": "A2",
-"title": "Ain't That Love",
-"duration": ""
-},
-{
-"position": "A3",
-"title": "Don't You Know",
-"duration": ""
-},
-{
-"position": "A4",
-"title": "The Masquerade",
-"duration": ""
-},
-{
-"position": "A5",
-"title": "Frankie & Johnny",
-"duration": ""
-},
-{
-"position": "B1",
-"title": "Drown In My Own Tears",
-"duration": ""
-},
-{
-"position": "B2",
-"title": "Come Back Baby",
-"duration": ""
-},
-{
-"position": "B3",
-"title": "Mary Ann",
-"duration": ""
-},
-{
-"position": "B4",
-"title": "Sunset",
-"duration": ""
-},
-{
-"position": "B5",
-"title": "My Baby's Gone",
-"duration": ""
-}
-],
-"originalYear": 1962,
 "genreSource": "master"
 },
 "2155159": {
@@ -10887,57 +10328,6 @@
 }
 ],
 "originalYear": 1961,
-"genreSource": "master"
-},
-"2341281": {
-"cover": "/covers/records/2341281.webp",
-"thumb": "/covers/records/2341281.webp",
-"genres": [
-"Funk / Soul"
-],
-"styles": [
-"Funk",
-"Disco"
-],
-"country": null,
-"tracklist": [
-{
-"position": "A1",
-"title": "Funky Drummer",
-"duration": ""
-},
-{
-"position": "A2",
-"title": "Catch A Groove",
-"duration": ""
-},
-{
-"position": "A3",
-"title": "Smokin' Cheeba Cheeba",
-"duration": ""
-},
-{
-"position": "A4",
-"title": "Use Me",
-"duration": ""
-},
-{
-"position": "B1",
-"title": "Dove",
-"duration": ""
-},
-{
-"position": "B2",
-"title": "Sophisticated Cissy",
-"duration": ""
-},
-{
-"position": "B3",
-"title": "Watch Dog",
-"duration": ""
-}
-],
-"originalYear": 1979,
 "genreSource": "master"
 },
 "2341292": {
@@ -12002,93 +11392,6 @@
 "originalYear": 1971,
 "genreSource": "master"
 },
-"2622872": {
-"cover": "/covers/records/2622872.webp",
-"thumb": "/covers/records/2622872.webp",
-"genres": [
-"Jazz"
-],
-"styles": [
-"Swing",
-"Bop",
-"Big Band"
-],
-"country": "Italy",
-"tracklist": [
-{
-"position": "A1",
-"title": "This Subdues My Passion",
-"duration": "2:50"
-},
-{
-"position": "A2",
-"title": "Honey Take A Chance With Me",
-"duration": "3:12"
-},
-{
-"position": "A3",
-"title": "Story Of Love",
-"duration": "2:52"
-},
-{
-"position": "A4",
-"title": "He's Gone",
-"duration": "3:31"
-},
-{
-"position": "A5",
-"title": "Precognition",
-"duration": "2:45"
-},
-{
-"position": "A6",
-"title": "Portrait",
-"duration": "3:13"
-},
-{
-"position": "B1",
-"title": "Cello Again",
-"duration": "2:37"
-},
-{
-"position": "B2",
-"title": "Ah Dee Dong Blues",
-"duration": "2:30"
-},
-{
-"position": "B3",
-"title": "Sonny Boy",
-"duration": "2:52"
-},
-{
-"position": "B4",
-"title": "I'm Beginning To See The Light",
-"duration": "2:50"
-},
-{
-"position": "B5",
-"title": "No Good Woman Blues",
-"duration": "3:03"
-},
-{
-"position": "B6",
-"title": "Bow Legged Woman",
-"duration": "3:08"
-},
-{
-"position": "B7",
-"title": "Bama Lama Lam",
-"duration": "2:52"
-},
-{
-"position": "B8",
-"title": "Spooky Boogie",
-"duration": "3:05"
-}
-],
-"originalYear": 1986,
-"genreSource": "release"
-},
 "2622962": {
 "cover": "/covers/records/2622962.webp",
 "thumb": "/covers/records/2622962.webp",
@@ -12350,71 +11653,6 @@
 }
 ],
 "originalYear": 1991,
-"genreSource": "master"
-},
-"2703864": {
-"cover": "/covers/records/2703864.webp",
-"thumb": "/covers/records/2703864.webp",
-"genres": [
-"Jazz"
-],
-"styles": [
-"Easy Listening"
-],
-"country": "US",
-"tracklist": [
-{
-"position": "A1",
-"title": "California Dreaming",
-"duration": "3:08"
-},
-{
-"position": "A2",
-"title": "Sun Down",
-"duration": "6:00"
-},
-{
-"position": "A3",
-"title": "Oh You Crazy Moon",
-"duration": "3:40"
-},
-{
-"position": "A4",
-"title": "More, More, Amor",
-"duration": "2:50"
-},
-{
-"position": "A5",
-"title": "Without You",
-"duration": "3:00"
-},
-{
-"position": "B1",
-"title": "Winds Of Barcelona",
-"duration": "3:07"
-},
-{
-"position": "B2",
-"title": "Sunny",
-"duration": "4:00"
-},
-{
-"position": "B3",
-"title": "Green Peppers",
-"duration": "2:25"
-},
-{
-"position": "B4",
-"title": "Mr. Walker",
-"duration": "3:25"
-},
-{
-"position": "B5",
-"title": "South Of The Border",
-"duration": "3:15"
-}
-],
-"originalYear": 1967,
 "genreSource": "master"
 },
 "2714251": {
@@ -13467,79 +12705,6 @@
 "originalYear": 1958,
 "genreSource": "master"
 },
-"3055220": {
-"cover": "/covers/records/3055220.webp",
-"thumb": "/covers/records/3055220.webp",
-"genres": [
-"Rock",
-"Pop"
-],
-"styles": [
-"Leftfield",
-"Pop Rock",
-"Experimental"
-],
-"country": "US",
-"tracklist": [
-{
-"position": "A1",
-"title": "Hard Act To Follow",
-"duration": "3:17"
-},
-{
-"position": "A2",
-"title": "One Step Ahead",
-"duration": "2:52"
-},
-{
-"position": "A3",
-"title": "I Don't Wanna Dance",
-"duration": "3:34"
-},
-{
-"position": "A4",
-"title": "Iris",
-"duration": "2:50"
-},
-{
-"position": "A5",
-"title": "Wail",
-"duration": "2:49"
-},
-{
-"position": "A6",
-"title": "Clumsy",
-"duration": "3:29"
-},
-{
-"position": "B1",
-"title": "History Never Repeats",
-"duration": "3:00"
-},
-{
-"position": "B2",
-"title": "Walking Through The Ruins",
-"duration": "4:15"
-},
-{
-"position": "B3",
-"title": "Ships",
-"duration": "3:01"
-},
-{
-"position": "B4",
-"title": "Ghost Girl",
-"duration": "4:26"
-},
-{
-"position": "B5",
-"title": "Albert Of India",
-"duration": "4:03"
-}
-],
-"originalYear": 1981,
-"genreSource": "master"
-},
 "3056253": {
 "cover": "/covers/records/3056253.webp",
 "thumb": "/covers/records/3056253.webp",
@@ -14236,83 +13401,6 @@
 "originalYear": 1965,
 "genreSource": "master"
 },
-"3442922": {
-"cover": "/covers/records/3442922.webp",
-"thumb": "/covers/records/3442922.webp",
-"genres": [
-"Rock"
-],
-"styles": [
-"Surf",
-"Rock & Roll",
-"Pop Rock"
-],
-"country": "US",
-"tracklist": [
-{
-"position": "A1",
-"title": "Green Grass",
-"duration": "1:50"
-},
-{
-"position": "A2",
-"title": "Ginza Lights",
-"duration": "2:04"
-},
-{
-"position": "A3",
-"title": "These Boots Are Made For Walkin'",
-"duration": "2:30"
-},
-{
-"position": "A4",
-"title": "Frankie And Johnny",
-"duration": "2:18"
-},
-{
-"position": "A5",
-"title": "Ad-Venture",
-"duration": "2:08"
-},
-{
-"position": "A6",
-"title": "Monday, Monday",
-"duration": "2:40"
-},
-{
-"position": "B1",
-"title": "Good Lovin'",
-"duration": "2:30"
-},
-{
-"position": "B2",
-"title": "Eight Miles High",
-"duration": "2:43"
-},
-{
-"position": "B3",
-"title": "Escape",
-"duration": "2:19"
-},
-{
-"position": "B4",
-"title": "Sloop John B",
-"duration": "2:30"
-},
-{
-"position": "B5",
-"title": "Go",
-"duration": "2:30"
-},
-{
-"position": "B6",
-"title": "California Dreamin'",
-"duration": "2:33"
-}
-],
-"originalYear": 1966,
-"genreSource": "master"
-},
 "3451639": {
 "cover": "/covers/records/3451639.webp",
 "thumb": "/covers/records/3451639.webp",
@@ -14927,79 +14015,6 @@
 }
 ],
 "originalYear": 2012,
-"genreSource": "master"
-},
-"3606693": {
-"cover": "/covers/records/3606693.webp",
-"thumb": "/covers/records/3606693.webp",
-"genres": [
-"Jazz"
-],
-"styles": [],
-"country": "US",
-"tracklist": [
-{
-"position": "A1",
-"title": "But Beautiful",
-"duration": "2:48"
-},
-{
-"position": "A2",
-"title": "Swingin On A Star",
-"duration": "2:50"
-},
-{
-"position": "A3",
-"title": "I Could Have Told You",
-"duration": "2:47"
-},
-{
-"position": "A4",
-"title": "It Could Happen To You",
-"duration": "2:04"
-},
-{
-"position": "A5",
-"title": "Oh You Crazy Moon",
-"duration": "2:32"
-},
-{
-"position": "A6",
-"title": "I Thought About You",
-"duration": "2:10"
-},
-{
-"position": "B1",
-"title": "Deep In A Dream",
-"duration": "2:47"
-},
-{
-"position": "B2",
-"title": "So Help Me",
-"duration": "2:50"
-},
-{
-"position": "B3",
-"title": "Nancy",
-"duration": "3:11"
-},
-{
-"position": "B4",
-"title": "Polka Dots And Moon Beams",
-"duration": "2:41"
-},
-{
-"position": "B5",
-"title": "Darn That Dream",
-"duration": "3:28"
-},
-{
-"position": "B6",
-"title": "Imagination",
-"duration": "2:33"
-}
-],
-"originalYear": 1955,
 "genreSource": "master"
 },
 "3628483": {
@@ -16098,68 +15113,6 @@
 }
 ],
 "originalYear": 1959,
-"genreSource": "master"
-},
-"4122185": {
-"cover": "/covers/records/4122185.webp",
-"thumb": "/covers/records/4122185.webp",
-"genres": [
-"Jazz",
-"Blues"
-],
-"styles": [
-"Soul-Jazz",
-"Rhythm & Blues"
-],
-"country": "US",
-"tracklist": [
-{
-"position": "A1",
-"title": "Fingertips",
-"duration": ""
-},
-{
-"position": "A2",
-"title": "Square",
-"duration": ""
-},
-{
-"position": "A3",
-"title": "Soul Bongo",
-"duration": ""
-},
-{
-"position": "A4",
-"title": "Manhattan At Six",
-"duration": ""
-},
-{
-"position": "A5",
-"title": "Paulsby",
-"duration": ""
-},
-{
-"position": "B1",
-"title": "Some Other Time",
-"duration": ""
-},
-{
-"position": "B2",
-"title": "Wondering",
-"duration": ""
-},
-{
-"position": "B3",
-"title": "Session Number 112",
-"duration": ""
-},
-{
-"position": "B4",
-"title": "Bam",
-"duration": ""
-}
-],
-"originalYear": 1963,
 "genreSource": "master"
 },
 "4142125": {
@@ -22625,117 +21578,6 @@
 "originalYear": 1961,
 "genreSource": "master"
 },
-"7282845": {
-"cover": "/covers/records/7282845.webp",
-"thumb": "/covers/records/7282845.webp",
-"genres": [
-"Pop"
-],
-"styles": [
-"Calypso",
-"Vocal"
-],
-"country": "US",
-"tracklist": [
-{
-"position": "A1",
-"title": "Introduction Darlin' Cora",
-"duration": ""
-},
-{
-"position": "A2",
-"title": "Sylvie",
-"duration": ""
-},
-{
-"position": "A3",
-"title": "Cotton Fields",
-"duration": ""
-},
-{
-"position": "A4",
-"title": "John Henry",
-"duration": ""
-},
-{
-"position": "A5",
-"title": "Take My Mother Home",
-"duration": ""
-},
-{
-"position": "B1",
-"title": "The Marching Saints",
-"duration": ""
-},
-{
-"position": "B2",
-"title": "Day O",
-"duration": ""
-},
-{
-"position": "B3",
-"title": "Jamaica Farewell",
-"duration": ""
-},
-{
-"position": "B4",
-"title": "Man Piaba",
-"duration": ""
-},
-{
-"position": "B5",
-"title": "All My Trials",
-"duration": ""
-},
-{
-"position": "C1",
-"title": "Mama Look A Boo Boo",
-"duration": ""
-},
-{
-"position": "C2",
-"title": "Come Back Liza",
-"duration": ""
-},
-{
-"position": "C3",
-"title": "Man Smart (Woman Smarter)",
-"duration": ""
-},
-{
-"position": "C4",
-"title": "Hava Nageela",
-"duration": ""
-},
-{
-"position": "C5",
-"title": "Danny Boy",
-"duration": ""
-},
-{
-"position": "C6",
-"title": "Merci Bon Dieu (From The \"Haitian Suite\")",
-"duration": ""
-},
-{
-"position": "D1",
-"title": "Cu Cu Ru Cu Cu Paloma",
-"duration": ""
-},
-{
-"position": "D2",
-"title": "Shenandoah",
-"duration": ""
-},
-{
-"position": "D3",
-"title": "Matilda",
-"duration": ""
-}
-],
-"originalYear": 1959,
-"genreSource": "master"
-},
 "7358324": {
 "cover": "/covers/records/7358324.webp",
 "thumb": "/covers/records/7358324.webp",
@@ -26274,46 +25116,6 @@
 "originalYear": 1957,
 "genreSource": "master"
 },
-"24840110": {
-"cover": "/covers/records/24840110.webp",
-"thumb": "/covers/records/24840110.webp",
-"genres": [
-"Jazz"
-],
-"styles": [
-"Hard Bop"
-],
-"country": "US",
-"tracklist": [
-{
-"position": "A1",
-"title": "Good Bait",
-"duration": ""
-},
-{
-"position": "A2",
-"title": "I Want To Talk About You",
-"duration": ""
-},
-{
-"position": "B1",
-"title": "You Say You Care",
-"duration": ""
-},
-{
-"position": "B2",
-"title": "Theme For Ernie",
-"duration": ""
-},
-{
-"position": "B3",
-"title": "Russian Lullaby",
-"duration": ""
-}
-],
-"originalYear": 1958,
-"genreSource": "master"
-},
 "25279990": {
 "cover": "/covers/records/25279990.webp",
 "thumb": "/covers/records/25279990.webp",
@@ -26873,6 +25675,82 @@
 }
 ],
 "originalYear": 2026,
+"genreSource": "release"
+},
+"2014587": {
+"cover": "/covers/records/2014587.webp",
+"thumb": "/covers/records/2014587.webp",
+"genres": [
+"Jazz"
+],
+"styles": [
+"Bop",
+"Swing"
+],
+"country": "US",
+"tracklist": [
+{
+"position": "A1",
+"title": "Laura",
+"duration": "2:44"
+},
+{
+"position": "A2",
+"title": "Indiana (Back Home Again In Indiana)",
+"duration": "2:03"
+},
+{
+"position": "A3",
+"title": "I'm In The Mood For Love",
+"duration": "3:35"
+},
+{
+"position": "A4",
+"title": "The Way You Look Tonight - From \"Swingtime\"",
+"duration": "3:40"
+},
+{
+"position": "A5",
+"title": "Penthouse Serenade (When We're Alone)",
+"duration": "2:53"
+},
+{
+"position": "A6",
+"title": "Frenesi (Cancion Tropical)",
+"duration": "3:34"
+},
+{
+"position": "B1",
+"title": "Play, Piano, Play",
+"duration": "2:21"
+},
+{
+"position": "B2",
+"title": "Body And Soul - From Show \"Three's A Crowd\"",
+"duration": "2:54"
+},
+{
+"position": "B3",
+"title": "I Cover The Waterfront",
+"duration": "3:36"
+},
+{
+"position": "B4",
+"title": "Oh, Lady Be Good! - From Show \"Lady Be Good\"",
+"duration": "3:28"
+},
+{
+"position": "B5",
+"title": "Mean To Me",
+"duration": "3:09"
+},
+{
+"position": "B6",
+"title": "Easy To Love - From \"Born To Dance\"",
+"duration": "2:46"
+}
+],
+"originalYear": 1954,
 "genreSource": "release"
 }
 }
