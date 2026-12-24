@@ -25752,5 +25752,76 @@
 ],
 "originalYear": 1954,
 "genreSource": "release"
+},
+"1112974": {
+"cover": "/covers/records/1112974.webp",
+"thumb": "/covers/records/1112974.webp",
+"genres": [
+"Rock"
+],
+"styles": [
+"Alternative Rock",
+"Pop Rock"
+],
+"country": "US",
+"tracklist": [
+{
+"position": "A1",
+"title": "Where The Streets Have No Name",
+"duration": "5:37"
+},
+{
+"position": "A2",
+"title": "I Still Haven't Found What I'm Looking For",
+"duration": "4:37"
+},
+{
+"position": "A3",
+"title": "With Or Without You",
+"duration": "4:56"
+},
+{
+"position": "A4",
+"title": "Bullet The Blue Sky",
+"duration": "4:32"
+},
+{
+"position": "A5",
+"title": "Running To Stand Still",
+"duration": "4:18"
+},
+{
+"position": "B1",
+"title": "Red Hill Mining Town",
+"duration": "4:52"
+},
+{
+"position": "B2",
+"title": "In God's Country",
+"duration": "2:57"
+},
+{
+"position": "B3",
+"title": "Trip Through Your Wires",
+"duration": "3:32"
+},
+{
+"position": "B4",
+"title": "One Tree Hill",
+"duration": "5:23"
+},
+{
+"position": "B5",
+"title": "Exit",
+"duration": "4:13"
+},
+{
+"position": "B6",
+"title": "Mothers Of The Disappeared",
+"duration": "5:14"
+}
+],
+"originalYear": 1987,
+"genreSource": "release"
 }
 }
