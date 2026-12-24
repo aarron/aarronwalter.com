@@ -387,5 +387,5 @@ export const records: VinylRecord[] = [
   { artist: 'Ahmad Jamal', title: 'Ahmad Jamal\'s Alhambra', label: 'Argo', format: 'LP, Album, Mono', rating: 4, released: 1961, releaseId: 2235757 },
   { artist: 'Ahmad Jamal', title: 'Chamber Music Of The New Jazz', label: 'Argo', format: 'LP, Album, RE', rating: 5, released: 1955, releaseId: 2599279 },
   { artist: 'Erroll Garner', title: 'Gems', label: 'Columbia', format: 'LP, Album, Mono', rating: 4, released: 1954, releaseId: 2014587 },
-  { artist: 'U2', title: 'The Joshua Tree', label: 'Island Records', format: 'LP, Album', rating: 4, released: 1987, releaseId: 1112974 },
+  { artist: 'U2', title: 'The Joshua Tree', label: 'Island Records', format: 'LP, Album', rating: 5, released: 1987, releaseId: 1112974 },
 ]
