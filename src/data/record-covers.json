@@ -25823,5 +25823,264 @@
 ],
 "originalYear": 1987,
 "genreSource": "release"
+},
+"8684705": {
+"cover": "/covers/records/8684705.webp",
+"thumb": "/covers/records/8684705.webp",
+"genres": [
+"Electronic",
+"Rock"
+],
+"styles": [
+"Art Rock",
+"Indie Rock",
+"Experimental"
+],
+"country": "USA, Canada & Europe",
+"tracklist": [
+{
+"position": "A1",
+"title": "Burn The Witch",
+"duration": ""
+},
+{
+"position": "A2",
+"title": "Daydreaming",
+"duration": ""
+},
+{
+"position": "B1",
+"title": "Decks Dark",
+"duration": ""
+},
+{
+"position": "B2",
+"title": "Desert Island Disk",
+"duration": ""
+},
+{
+"position": "B3",
+"title": "Ful Stop",
+"duration": ""
+},
+{
+"position": "C1",
+"title": "Glass Eyes",
+"duration": ""
+},
+{
+"position": "C2",
+"title": "Identikit",
+"duration": ""
+},
+{
+"position": "C3",
+"title": "The Numbers",
+"duration": ""
+},
+{
+"position": "D1",
+"title": "Present Tense",
+"duration": ""
+},
+{
+"position": "D2",
+"title": "Tinker Tailor Soldier Sailor Rich Man Poor Man Beggar Man Thief",
+"duration": ""
+},
+{
+"position": "D3",
+"title": "True Love Waits",
+"duration": ""
+}
+],
+"originalYear": 2016,
+"genreSource": "release"
+},
+"38001420": {
+"cover": "/covers/records/38001420.webp",
+"thumb": "/covers/records/38001420.webp",
+"genres": [
+"Latin",
+"Funk / Soul",
+"Folk, World, & Country"
+],
+"styles": [],
+"country": "US",
+"tracklist": [
+{
+"position": "A1",
+"title": "Mesa Redonda",
+"duration": ""
+},
+{
+"position": "A2",
+"title": "Western Bronco",
+"duration": ""
+},
+{
+"position": "A3",
+"title": "Recuerdos",
+"duration": ""
+},
+{
+"position": "A4",
+"title": "Hijos Del Sol",
+"duration": ""
+},
+{
+"position": "A5",
+"title": "Agua Roja",
+"duration": ""
+},
+{
+"position": "B1",
+"title": "Nuevo Mundo",
+"duration": ""
+},
+{
+"position": "B2",
+"title": "Rain God",
+"duration": ""
+},
+{
+"position": "B3",
+"title": "Sonora",
+"duration": ""
+},
+{
+"position": "B4",
+"title": "Railroad Vista",
+"duration": ""
+},
+{
+"position": "B5",
+"title": "Calixta",
+"duration": ""
+}
+],
+"originalYear": 2020,
+"genreSource": "release"
+},
+"507725": {
+"cover": "/covers/records/507725.webp",
+"thumb": "/covers/records/507725.webp",
+"genres": [
+"Rock"
+],
+"styles": [
+"Pop Rock",
+"Alternative Rock"
+],
+"country": "US",
+"tracklist": [
+{
+"position": "A1",
+"title": "A Sort Of Homecoming",
+"duration": "5:26"
+},
+{
+"position": "A2",
+"title": "Pride (In The Name Of Love)",
+"duration": "3:46"
+},
+{
+"position": "A3",
+"title": "Wire",
+"duration": "4:15"
+},
+{
+"position": "A4",
+"title": "The Unforgettable Fire",
+"duration": "4:55"
+},
+{
+"position": "A5",
+"title": "Promenade",
+"duration": "2:30"
+},
+{
+"position": "B1",
+"title": "4th Of July",
+"duration": "2:11"
+},
+{
+"position": "B2",
+"title": "Bad",
+"duration": "6:07"
+},
+{
+"position": "B3",
+"title": "Indian Summer Sky",
+"duration": "4:15"
+},
+{
+"position": "B4",
+"title": "Elvis Presley And America",
+"duration": "6:24"
+},
+{
+"position": "B5",
+"title": "MLK",
+"duration": "2:30"
+}
+],
+"originalYear": 1984,
+"genreSource": "release"
+},
+"12174543": {
+"cover": "/covers/records/12174543.webp",
+"thumb": "/covers/records/12174543.webp",
+"genres": [
+"Jazz"
+],
+"styles": [
+"Bossa Nova"
+],
+"country": "US",
+"tracklist": [
+{
+"position": "A1",
+"title": "Samba De Orpheus",
+"duration": "5:37"
+},
+{
+"position": "A2",
+"title": "Manha De Carnaval",
+"duration": "5:45"
+},
+{
+"position": "A3",
+"title": "O Nosso Amor",
+"duration": "4:52"
+},
+{
+"position": "A4",
+"title": "Generique",
+"duration": "4:44"
+},
+{
+"position": "B1",
+"title": "Cast Your Fate To The Wind",
+"duration": "3:05"
+},
+{
+"position": "B2",
+"title": "Moon River",
+"duration": "5:16"
+},
+{
+"position": "B3",
+"title": "Alma-Ville",
+"duration": "5:58"
+},
+{
+"position": "B4",
+"title": "Since I Fell For You",
+"duration": "4:20"
+}
+],
+"originalYear": 1962,
+"genreSource": "release"
 }
 }

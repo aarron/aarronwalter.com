@@ -388,4 +388,8 @@ export const records: VinylRecord[] = [
   { artist: 'Ahmad Jamal', title: 'Chamber Music Of The New Jazz', label: 'Argo', format: 'LP, Album, RE', rating: 5, released: 1955, releaseId: 2599279 },
   { artist: 'Erroll Garner', title: 'Gems', label: 'Columbia', format: 'LP, Album, Mono', rating: 4, released: 1954, releaseId: 2014587 },
   { artist: 'U2', title: 'The Joshua Tree', label: 'Island Records', format: 'LP, Album', rating: 5, released: 1987, releaseId: 1112974 },
+  { artist: 'Radiohead', title: 'A Moon Shaped Pool', label: 'XL Recordings', format: '2xLP, Album', rating: 4, released: 2016, releaseId: 8684705 },
+  { artist: 'U2', title: 'The Unforgettable Fire', label: 'Island Records', format: 'LP, Album', rating: 4, released: 1984, releaseId: 507725 },
+  { artist: 'Vince Guaraldi Trio', title: 'Jazz Impressions Of Black Orpheus', label: 'Fantasy', format: 'LP, Album, RE, Mono', rating: 4, released: 1962, releaseId: 12174543 },
+  { artist: 'Hermanos Gutiérrez', title: 'Hijos Del Sol', label: 'Discos G', format: 'LP, Album, RE', rating: 4, released: 2020, releaseId: 38001420 },
 ]
