@@ -392,4 +392,5 @@ export const records: VinylRecord[] = [
   { artist: 'U2', title: 'The Unforgettable Fire', label: 'Island Records', format: 'LP, Album', rating: 4, released: 1984, releaseId: 507725 },
   { artist: 'Vince Guaraldi Trio', title: 'Jazz Impressions Of Black Orpheus', label: 'Fantasy', format: 'LP, Album, RE, Mono', rating: 4, released: 1962, releaseId: 12174543 },
   { artist: 'Hermanos Gutiérrez', title: 'Hijos Del Sol', label: 'Discos G', format: 'LP, Album, RE', rating: 4, released: 2020, releaseId: 38001420 },
+  { artist: 'Grant Green', title: 'Nigeria', label: 'Blue Note', format: 'LP, Album, RE, Stereo', rating: 4, released: 2020, releaseId: 14829759 },
 ]

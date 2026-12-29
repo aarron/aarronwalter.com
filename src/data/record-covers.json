@@ -26082,5 +26082,45 @@
 ],
 "originalYear": 1962,
 "genreSource": "release"
+},
+"14829759": {
+"cover": "/covers/records/14829759.webp",
+"thumb": "/covers/records/14829759.webp",
+"genres": [
+"Jazz"
+],
+"styles": [
+"Hard Bop"
+],
+"country": "Worldwide",
+"tracklist": [
+{
+"position": "A1",
+"title": "Airegin",
+"duration": ""
+},
+{
+"position": "A2",
+"title": "It Ain't Necessarily So",
+"duration": ""
+},
+{
+"position": "B1",
+"title": "I Concentrate On You",
+"duration": ""
+},
+{
+"position": "B2",
+"title": "The Things We Did Last Summer",
+"duration": ""
+},
+{
+"position": "B3",
+"title": "The Song Is You",
+"duration": ""
+}
+],
+"originalYear": 1980,
+"genreSource": "release"
 }
 }
