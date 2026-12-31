@@ -46,7 +46,8 @@ export default function HitoPage() {
           <p className="pf-body">
             When you connect a Google account, Hito reads your contacts, your mail and your calendar
             so it can list the people you correspond and meet with. What it reads, what it keeps and
-            where that goes is set out in the <Link href="/hito/privacy">privacy policy</Link>.
+            where that goes is set out in the <Link href="/hito/privacy">privacy policy</Link>. The{' '}
+            <Link href="/hito/terms">terms of service</Link> are short.
           </p>
           <p className="pf-body">
             Questions can go through the <Link href="/contact">contact page</Link>.
