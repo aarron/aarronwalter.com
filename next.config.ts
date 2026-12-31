@@ -51,6 +51,12 @@ const nextConfig: NextConfig = {
 
   async headers() {
     return [
+      // Hito's pages are unlisted (see src/app/hito/layout.tsx): keep them out of search.
+      {
+        source: '/hito/:path*',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow, noarchive' }],
+      },
+      { source: '/hito-icon.png', headers: [{ key: 'X-Robots-Tag', value: 'noindex' }] },
       {
         source: '/(.*)',
         headers: [
